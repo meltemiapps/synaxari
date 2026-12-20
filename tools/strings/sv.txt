@@ -6,6 +6,7 @@ Alla helgon, platser och helgdagar finns i appen och fungerar offline.
 Bebådelsen
 Apostlar och evangelister
 Appversion
+Konstnärlig skildring, inte en historisk ikon
 Biskopar och lärare
 Född här
 Bysantinsk stad
@@ -90,8 +91,8 @@ Gemensam högtid
 Gemensamma högtider
 Visa i Apple Kartor
 Källor
-Synaxari samlar inte in något.
-Synaxari är fri programvara. Du får använda, studera, dela och ändra den enligt GNU General Public License, version 3 eller senare.
+Orthodox Saints samlar inte in något.
+Orthodox Saints är fri programvara. Du får använda, studera, dela och ändra den enligt GNU General Public License, version 3 eller senare.
 Synaxis
 Datumet beror på Pascha
 Bara kartan använder internet. Apple får då veta vilket område du tittar på.

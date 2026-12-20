@@ -6,6 +6,7 @@ Kaikki pyhät, paikat ja juhlapäivät on tallennettu appiin, ja ne toimivat ilm
 Neitsyt Marian ilmestys
 Apostolit ja evankelistat
 Apin versio
+Taiteellinen kuvaus, ei historiallinen ikoni
 Piispat ja opettajat
 Syntynyt täällä
 Bysanttilainen kaupunki
@@ -90,8 +91,8 @@ Yhteinen juhla
 Yhteiset juhlat
 Näytä Applen Kartoissa
 Lähteet
-Synaxari ei kerää mitään.
-Synaxari on vapaa ohjelmisto. Saat käyttää, tutkia, jakaa ja muuttaa sitä GNU General Public License -lisenssin version 3 tai uudemman mukaisesti.
+Orthodox Saints ei kerää mitään.
+Orthodox Saints on vapaa ohjelmisto. Saat käyttää, tutkia, jakaa ja muuttaa sitä GNU General Public License -lisenssin version 3 tai uudemman mukaisesti.
 Synaksis
 Päivä riippuu pääsiäisestä
 Vain kartta käyttää internetiä. Apple saa silloin tiedon alueesta, jota katsot.

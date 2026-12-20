@@ -32,7 +32,7 @@ struct RootView: View {
             if width == .regular {
                 NavigationSplitView {
                     List(selection: $section) {
-                        HStack(spacing: 12) { LogoView(size: 44); Text(verbatim: "Synaxari").font(.system(.title2, design: .serif).bold()) }.listRowBackground(Color.clear).accessibilityElement(children: .combine)
+                        HStack(spacing: 12) { LogoView(size: 44); Text(verbatim: "Orthodox Saints").font(.system(.title2, design: .serif).bold()) }.listRowBackground(Color.clear).accessibilityElement(children: .combine)
                         ForEach(Section.allCases) { s in Label { Text(s.title).foregroundStyle(.white) } icon: { Image(systemName: s.symbol).foregroundStyle(Settings.shared.look().accent) }.tag(s).accessibilityIdentifier("go-\(s.rawValue)") }
                     }
                     .tint(Settings.shared.look().deep)          // the chosen row: gold and white on a dark pane
@@ -99,13 +99,14 @@ struct EventRow: View {
     @Environment(\.look) private var look
     var body: some View {
         NavigationLink(value: event.saint.map { Route.saint($0.id) } ?? .celebration(event.celebration?.id ?? "")) {
-            Row(symbol: Texts.symbol(event), title: Texts.title(event), detail: showsDay ? "\(Texts.medium(event.day)) · \(Texts.detail(event))" : Texts.detail(event), badge: event.celebration?.publicHoliday == true ? L("Public holiday") : nil)
+            Row(symbol: Texts.symbol(event), saint: event.saint, title: Texts.title(event), detail: showsDay ? "\(Texts.medium(event.day)) · \(Texts.detail(event))" : Texts.detail(event), badge: event.celebration?.publicHoliday == true ? L("Public holiday") : nil)
         }
         .buttonStyle(.plain)
     }
 }
 struct Row: View {
     let symbol: String
+    var saint: Saint? = nil
     let title: String
     let detail: String
     var badge: String?
@@ -114,7 +115,7 @@ struct Row: View {
     var body: some View {
         let layout = size.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: 8)) : AnyLayout(HStackLayout(spacing: 14))
         layout {
-            Medallion(symbol: symbol, size: 46)
+            SaintBadge(saint: saint, symbol: symbol, size: 46)
             VStack(alignment: .leading, spacing: 3) {
                 Text(title).font(.headline).multilineTextAlignment(.leading)
                 Text(detail).font(.subheadline).foregroundStyle(Color.soft).multilineTextAlignment(.leading)

@@ -6,6 +6,7 @@ Tá na naoimh, na háiteanna agus na féilte go léir stóráilte san aip agus o
 Teachtaireacht an Aingil
 Aspail agus soiscéalaithe
 Leagan na haipe
+Léiriú ealaíne, ní deilbhín stairiúil
 Easpaig agus múinteoirí
 Rugadh anseo
 Cathair Bhiosántach
@@ -90,8 +91,8 @@ Féile chomónta
 Féilte comónta
 Taispeáin ar Léarscáileanna Apple
 Foinsí
-Ní bhailíonn Synaxari aon rud.
-Is bogearra saor é Synaxari. Is féidir leat é a úsáid, a scrúdú, a roinnt agus a athrú faoin GNU General Public License, leagan 3 nó níos déanaí.
+Ní bhailíonn Orthodox Saints aon rud.
+Is bogearra saor é Orthodox Saints. Is féidir leat é a úsáid, a scrúdú, a roinnt agus a athrú faoin GNU General Public License, leagan 3 nó níos déanaí.
 Sionacsas
 Braitheann an dáta ar an gCáisc
 Is í an léarscáil an t-aon chuid a úsáideann an t-idirlíon. Faigheann Apple an ceantar a bhfuil tú ag féachaint air ansin.

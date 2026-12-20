@@ -6,6 +6,7 @@ Il-qaddisin, il-postijiet u l-festi kollha huma maħżuna fl-app u jaħdmu ming�
 Tħabbira
 Appostli u evanġelisti
 Verżjoni tal-app
+Rappreżentazzjoni artistika, mhux ikona storika
 Isqfijiet u għalliema
 Twieled hawn
 Belt Biżantina
@@ -90,8 +91,8 @@ Festa komuni
 Festi komuni
 Uri fuq Apple Maps
 Sorsi
-Synaxari ma jiġbor xejn.
-Synaxari huwa softwer ħieles. Tista' tużah, tistudjah, taqsmu u tibdlu skont il-GNU General Public License, verżjoni 3 jew aktar tard.
+Orthodox Saints ma jiġbor xejn.
+Orthodox Saints huwa softwer ħieles. Tista' tużah, tistudjah, taqsmu u tibdlu skont il-GNU General Public License, verżjoni 3 jew aktar tard.
 Sinassi
 Id-data tiddependi mill-Għid
 Il-mappa biss tuża l-internet. Apple mbagħad tirċievi ż-żona li qed tara.

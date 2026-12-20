@@ -6,6 +6,7 @@ Minden szent, hely és ünnep az appban van, és internet nélkül is működik.
 Örömhírvétel
 Apostolok és evangélisták
 Appverzió
+Művészi ábrázolás, nem történelmi ikon
 Püspökök és tanítók
 Itt született
 Bizánci város
@@ -90,8 +91,8 @@ Közös ünnep
 Közös ünnepek
 Megjelenítés az Apple Térképen
 Források
-A Synaxari semmit sem gyűjt.
-A Synaxari szabad szoftver. A GNU General Public License 3-as vagy újabb verziója szerint használhatod, tanulmányozhatod, megoszthatod és módosíthatod.
+A Orthodox Saints semmit sem gyűjt.
+A Orthodox Saints szabad szoftver. A GNU General Public License 3-as vagy újabb verziója szerint használhatod, tanulmányozhatod, megoszthatod és módosíthatod.
 Szünaxisz
 A dátum húsvéttól függ
 Csak a térkép használja az internetet. Az Apple ilyenkor megkapja a nézett területet.

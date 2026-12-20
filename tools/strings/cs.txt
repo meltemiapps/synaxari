@@ -6,6 +6,7 @@ Všichni světci, místa a svátky jsou uloženi v aplikaci a fungují offline.
 Zvěstování
 Apoštolové a evangelisté
 Verze aplikace
+Umělecké ztvárnění, nikoli historická ikona
 Biskupové a učitelé
 Zde se narodil
 Byzantské město
@@ -90,8 +91,8 @@ Společný svátek
 Společné svátky
 Zobrazit v Mapách Apple
 Zdroje
-Synaxari nic neshromažďuje.
-Synaxari je svobodný software. Můžete ho používat, studovat, sdílet a měnit podle GNU General Public License, verze 3 nebo novější.
+Orthodox Saints nic neshromažďuje.
+Orthodox Saints je svobodný software. Můžete ho používat, studovat, sdílet a měnit podle GNU General Public License, verze 3 nebo novější.
 Synaxe
 Datum závisí na Pasše
 Internet používá jen mapa. Apple pak obdrží oblast, kterou si prohlížíte.

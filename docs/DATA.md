@@ -60,6 +60,8 @@ One JSON object per line. There is no picture in the sample, because none has be
 {"saint": "nicholas", "type": "photo", "file": "nicholas.jpg", "sha256": "…", "credit": "Author, museum", "licence": "CC0-1.0", "source": "https://commons.wikimedia.org/wiki/File:…"}
 ```
 
+**Saint artwork** (`"type": "art"`, licence `OWN`) is modern artwork by Meltemi Apps in the app's Liquid Glass style. The app shows it on the saint's page, in lists, widgets and on the Watch, always with the line "Artistic depiction, not a historical icon". To add some, put the picture in `Design/saints/<saint id>.jpg` and run `python3 tools/add_art.py`, then `python3 tools/ingest.py`. Prompts for the saints that have none yet are in `docs/ARTWORK.md`.
+
 Put the file in `SynaxariCore/Sources/SynaxariCore/Resources/Media/`. Allowed licences: CC0-1.0, PD, CC BY 3.0 and 4.0, CC BY-SA 3.0 and 4.0. An `https://` address instead of a file name is offered as a link only and opens in the browser; the app does not download it. Remember that an old icon is out of copyright but a new photograph of it may not be.
 
 ## Adding a saint

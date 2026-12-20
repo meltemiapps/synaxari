@@ -6,6 +6,7 @@ Alle heiligen, plaatsen en feestdagen staan in de app en werken offline.
 Verkondiging
 Apostelen en evangelisten
 App-versie
+Artistieke weergave, geen historische icoon
 Bisschoppen en leraren
 Hier geboren
 Byzantijnse stad
@@ -90,8 +91,8 @@ Gedeeld feest
 Gedeelde feesten
 Toon in Apple Kaarten
 Bronnen
-Synaxari verzamelt niets.
-Synaxari is vrije software. Je mag het gebruiken, bestuderen, delen en aanpassen onder de GNU General Public License, versie 3 of later.
+Orthodox Saints verzamelt niets.
+Orthodox Saints is vrije software. Je mag het gebruiken, bestuderen, delen en aanpassen onder de GNU General Public License, versie 3 of later.
 Synaxis
 De datum hangt af van Pascha
 Alleen de kaart gebruikt internet. Apple ontvangt dan het gebied dat je bekijkt.

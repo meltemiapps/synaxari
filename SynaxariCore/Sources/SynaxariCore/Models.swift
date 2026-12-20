@@ -32,7 +32,8 @@ public struct Feast: Codable, Hashable, Sendable {
 }
 
 public struct Media: Codable, Hashable, Sendable {
-    public enum Kind: String, Codable, Sendable { case photo, video }
+    /// art: a modern artistic depiction by Meltemi Apps, never presented as a historical icon.
+    public enum Kind: String, Codable, Sendable { case photo, video, art }
     public let type: Kind
     /// A file name in Resources/Media, or an https address that the app never loads by itself.
     public let file: String
@@ -46,6 +47,11 @@ public struct Media: Codable, Hashable, Sendable {
         guard let url = Seed.resources?.appending(path: "Media/\(file)"), FileManager.default.fileExists(atPath: url.path(percentEncoded: false)) else { return .missing }
         return .bundled(url)
     }
+}
+
+public extension Saint {
+    /// The bundled artwork for this saint, if there is one.
+    var art: URL? { media.lazy.compactMap { m -> URL? in if m.type == .art, case .bundled(let u) = m.availability { u } else { nil } }.first }
 }
 
 public struct Saint: Codable, Hashable, Identifiable, Sendable {

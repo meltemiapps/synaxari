@@ -6,6 +6,7 @@ Alle Heiligen, Orte und Feiertage sind in der App gespeichert und offline verfü
 Verkündigung
 Apostel und Evangelisten
 App-Version
+Künstlerische Darstellung, keine historische Ikone
 Bischöfe und Lehrer
 Hier geboren
 Byzantinische Stadt
@@ -90,8 +91,8 @@ Gemeinsames Fest
 Gemeinsame Feste
 In Apple Karten zeigen
 Quellen
-Synaxari sammelt nichts.
-Synaxari ist freie Software. Du darfst sie unter der GNU General Public License, Version 3 oder neuer, nutzen, untersuchen, weitergeben und ändern.
+Orthodox Saints sammelt nichts.
+Orthodox Saints ist freie Software. Du darfst sie unter der GNU General Public License, Version 3 oder neuer, nutzen, untersuchen, weitergeben und ändern.
 Synaxis
 Das Datum richtet sich nach Pascha
 Nur die Karte nutzt das Internet. Apple erfährt dann, welches Gebiet du ansiehst.

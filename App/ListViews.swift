@@ -15,7 +15,7 @@ struct SaintsView: View {
             ForEach(found) { s in
                 NavigationLink(value: Route.saint(s.id)) {
                     let next = s.feasts.compactMap { $0.date.next(from: Clock.today, style: style) }.min()
-                    Row(symbol: Texts.symbol(s.kind), title: Texts.name(s), detail: ([next.map(Texts.short)] + [Seed.shared.home(of: s).map(Texts.name)]).compactMap { $0 }.joined(separator: " · "))
+                    Row(symbol: Texts.symbol(s.kind), saint: s, title: Texts.name(s), detail: ([next.map(Texts.short)] + [Seed.shared.home(of: s).map(Texts.name)]).compactMap { $0 }.joined(separator: " · "))
                         .glassCard(padding: 12, radius: 20)
                 }
                 .buttonStyle(.plain).accessibilityIdentifier("saint-\(s.id)")

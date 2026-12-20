@@ -6,6 +6,7 @@ Visi svētie, vietas un svētki ir saglabāti lietotnē un darbojas bezsaistē.
 Pasludināšana
 Apustuļi un evaņģēlisti
 Lietotnes versija
+Māksliniecisks attēlojums, nevis vēsturiska ikona
 Bīskapi un skolotāji
 Šeit dzimis
 Bizantijas pilsēta
@@ -90,8 +91,8 @@ Kopīgi svētki
 Kopīgie svētki
 Rādīt Apple kartēs
 Avoti
-Synaxari neko nevāc.
-Synaxari ir brīva programmatūra. To var lietot, pētīt, kopīgot un mainīt saskaņā ar GNU General Public License 3. vai jaunāku versiju.
+Orthodox Saints neko nevāc.
+Orthodox Saints ir brīva programmatūra. To var lietot, pētīt, kopīgot un mainīt saskaņā ar GNU General Public License 3. vai jaunāku versiju.
 Sinakse
 Datums ir atkarīgs no Lieldienām
 Internetu izmanto tikai karte. Apple tad saņem apgabalu, kuru skatāt.

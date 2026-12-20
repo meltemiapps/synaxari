@@ -875,7 +875,15 @@
     "Georgia"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "george-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Saint_George"
   ],
@@ -1242,7 +1250,15 @@
     "Helen"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "constantine-helen-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Constantine_the_Great"
   ],
@@ -3074,7 +3090,15 @@
     "Nikoleta"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "nicholas-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Saint_Nicholas"
   ],

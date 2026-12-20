@@ -6,6 +6,7 @@ Vsi svetniki, kraji in prazniki so shranjeni v aplikaciji in delujejo brez povez
 Oznanjenje
 Apostoli in evangelisti
 Različica aplikacije
+Umetniška upodobitev, ne zgodovinska ikona
 Škofje in učitelji
 Rojen tukaj
 Bizantinsko mesto
@@ -90,8 +91,8 @@ Skupni praznik
 Skupni prazniki
 Prikaži v aplikaciji Apple Maps
 Viri
-Synaxari ne zbira ničesar.
-Synaxari je prosto programje. Lahko ga uporabljate, preučujete, delite in spreminjate pod pogoji GNU General Public License, različica 3 ali novejša.
+Orthodox Saints ne zbira ničesar.
+Orthodox Saints je prosto programje. Lahko ga uporabljate, preučujete, delite in spreminjate pod pogoji GNU General Public License, različica 3 ali novejša.
 Sinaksa
 Datum je odvisen od pashe
 Internet uporablja samo zemljevid. Apple takrat prejme območje, ki ga gledate.

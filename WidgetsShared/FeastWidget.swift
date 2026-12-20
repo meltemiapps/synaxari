@@ -40,7 +40,7 @@ struct FeastWidgetView: View {
 
     var body: some View {
         let seed = Seed.shared, settings = Settings.shared, next = seed.nextSaint(from: entry.day, style: settings.style)
-        let name = next.map(Texts.title) ?? "Synaxari", isToday = next?.day == entry.day, when = next.map { isToday ? L("Today") : Texts.short($0.day) } ?? ""
+        let name = next.map(Texts.title) ?? "Orthodox Saints", isToday = next?.day == entry.day, when = next.map { isToday ? L("Today") : Texts.short($0.day) } ?? ""
         let symbol = next.map(Texts.symbol) ?? "book.fill", look = settings.look(for: next?.saint), local = seed.nextLocal(from: entry.day, place: settings.place)
         Group {
             switch family {
@@ -53,8 +53,8 @@ struct FeastWidgetView: View {
                 VStack(alignment: .leading, spacing: 1) { Label(when, systemImage: symbol).font(.caption.bold()).widgetAccentable(); Text(name).font(.headline).lineLimit(2).minimumScaleFactor(0.7) }.frame(maxWidth: .infinity, alignment: .leading)
             #if os(iOS)
             case .systemSmall:
-                VStack(alignment: .leading, spacing: 6) { Medallion(symbol: symbol, size: 46); Spacer(minLength: 0); Text(when).font(.caption.bold()).foregroundStyle(look.accent); Text(name).font(.system(.subheadline, design: .serif).bold()).lineLimit(3).minimumScaleFactor(0.7) }.frame(maxWidth: .infinity, alignment: .leading)
-            case .systemMedium: HStack(spacing: 16) { Medallion(symbol: symbol, size: 84); VStack(alignment: .leading, spacing: 4) { headline(when, name, look); if let local { Divider(); line(local, look) } } }
+                VStack(alignment: .leading, spacing: 6) { SaintBadge(saint: next?.saint, symbol: symbol, size: 46); Spacer(minLength: 0); Text(when).font(.caption.bold()).foregroundStyle(look.accent); Text(name).font(.system(.subheadline, design: .serif).bold()).lineLimit(3).minimumScaleFactor(0.7) }.frame(maxWidth: .infinity, alignment: .leading)
+            case .systemMedium: HStack(spacing: 16) { SaintBadge(saint: next?.saint, symbol: symbol, size: 84); VStack(alignment: .leading, spacing: 4) { headline(when, name, look); if let local { Divider(); line(local, look) } } }
             case .systemLarge:
                 VStack(alignment: .leading, spacing: 10) {
                     HStack(spacing: 14) { LogoView(size: 56); headline(when, name, look) }

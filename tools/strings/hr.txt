@@ -6,6 +6,7 @@ Svi sveci, mjesta i blagdani spremljeni su u aplikaciji i rade bez interneta.
 Navještenje
 Apostoli i evanđelisti
 Verzija aplikacije
+Umjetnički prikaz, ne povijesna ikona
 Biskupi i učitelji
 Rođen ovdje
 Bizantski grad
@@ -90,8 +91,8 @@ Zajednički blagdan
 Zajednički blagdani
 Prikaži u Apple Kartama
 Izvori
-Synaxari ne prikuplja ništa.
-Synaxari je slobodan softver. Možete ga koristiti, proučavati, dijeliti i mijenjati prema GNU General Public License, verzija 3 ili novija.
+Orthodox Saints ne prikuplja ništa.
+Orthodox Saints je slobodan softver. Možete ga koristiti, proučavati, dijeliti i mijenjati prema GNU General Public License, verzija 3 ili novija.
 Sinaksa
 Datum ovisi o Pashi
 Samo karta koristi internet. Apple tada prima područje koje gledate.

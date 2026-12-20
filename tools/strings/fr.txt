@@ -6,6 +6,7 @@ Tous les saints, lieux et fêtes sont enregistrés dans l'app et fonctionnent ho
 Annonciation
 Apôtres et évangélistes
 Version de l'app
+Représentation artistique, pas une icône historique
 Évêques et docteurs
 Né ici
 Ville byzantine
@@ -90,8 +91,8 @@ Fête commune
 Fêtes communes
 Afficher dans Apple Plans
 Sources
-Synaxari ne collecte rien.
-Synaxari est un logiciel libre. Vous pouvez l'utiliser, l'étudier, le partager et le modifier selon la GNU General Public License, version 3 ou ultérieure.
+Orthodox Saints ne collecte rien.
+Orthodox Saints est un logiciel libre. Vous pouvez l'utiliser, l'étudier, le partager et le modifier selon la GNU General Public License, version 3 ou ultérieure.
 Synaxe
 La date dépend de Pâques
 Seule la carte utilise Internet. Apple reçoit alors la zone que vous regardez.

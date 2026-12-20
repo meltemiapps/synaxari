@@ -48,7 +48,7 @@ struct SaintView: View {
                 VStack(alignment: .leading, spacing: 14) {
                     Heading(L("Linked saints"))
                     ForEach(saint.links, id: \.self) { l in
-                        if let s = seed.saint(l.saint) { NavigationLink(value: Route.saint(s.id)) { Row(symbol: Texts.symbol(s.kind), title: Texts.name(s), detail: Texts.relation(l.relation)) }.buttonStyle(.plain).accessibilityIdentifier("link-\(s.id)") }
+                        if let s = seed.saint(l.saint) { NavigationLink(value: Route.saint(s.id)) { Row(symbol: Texts.symbol(s.kind), saint: s, title: Texts.name(s), detail: Texts.relation(l.relation)) }.buttonStyle(.plain).accessibilityIdentifier("link-\(s.id)") }
                     }
                 }
                 .glassCard()
@@ -80,15 +80,17 @@ private struct Gallery: View {
             let shown = saint.media.filter { if case .bundled = $0.availability { true } else { false } }
             if shown.isEmpty {
                 Medallion(symbol: Texts.symbol(saint.kind), size: 150)
-                if !saint.media.contains(where: { $0.type == .photo }) { Text(L("No licensed picture yet")).font(.caption).foregroundStyle(Color.soft).accessibilityIdentifier("no-picture") }
+                if !saint.media.contains(where: { $0.type != .video }) { Text(L("No licensed picture yet")).font(.caption).foregroundStyle(Color.soft).accessibilityIdentifier("no-picture") }
             }
             ForEach(shown, id: \.self) { m in
                 if case .bundled(let url) = m.availability {
                     switch m.type {
                     case .photo: if let i = UIImage(contentsOfFile: url.path(percentEncoded: false)) { Image(uiImage: i).resizable().scaledToFit().frame(maxHeight: 380).clipShape(.rect(cornerRadius: 22, style: .continuous)).overlay { RoundedRectangle(cornerRadius: 22, style: .continuous).strokeBorder(look.rim) }.accessibilityLabel(Texts.name(saint)) }
                     case .video: Film(url: url)
+                    case .art: if let i = UIImage(contentsOfFile: url.path(percentEncoded: false)) { Image(uiImage: i).resizable().scaledToFit().frame(width: 300, height: 300).clipShape(.rect(cornerRadius: 60, style: .continuous)).shadow(color: .black.opacity(0.3), radius: 14, y: 6).accessibilityLabel(Texts.name(saint)).accessibilityIdentifier("saint-art") }
                     }
-                    Text("\(m.credit) · \(m.licence)").font(.caption2).foregroundStyle(Color.soft)
+                    if m.type == .art { Text(L("Artistic depiction, not a historical icon")).font(.caption).foregroundStyle(Color.soft).multilineTextAlignment(.center).accessibilityIdentifier("art-note") }
+                    else { Text("\(m.credit) · \(m.licence)").font(.caption2).foregroundStyle(Color.soft) }
                 }
             }
             ForEach(saint.media, id: \.self) { m in
@@ -142,7 +144,7 @@ struct PlaceView: View {
             if !saints.isEmpty {
                 VStack(alignment: .leading, spacing: 14) {
                     Heading(L("Saints"))
-                    ForEach(saints) { s in NavigationLink(value: Route.saint(s.id)) { Row(symbol: Texts.symbol(s.kind), title: Texts.name(s), detail: s.places.first { $0.place == place.id }.map { Texts.role($0.role) } ?? "") }.buttonStyle(.plain) }
+                    ForEach(saints) { s in NavigationLink(value: Route.saint(s.id)) { Row(symbol: Texts.symbol(s.kind), saint: s, title: Texts.name(s), detail: s.places.first { $0.place == place.id }.map { Texts.role($0.role) } ?? "") }.buttonStyle(.plain) }
                 }
                 .glassCard()
             }
@@ -169,7 +171,7 @@ struct CelebrationView: View {
                 if c.publicHoliday { Label(L("Public holiday"), systemImage: "checkmark.seal.fill").font(.headline) }
             }
             .glassCard()
-            if let saint { NavigationLink(value: Route.saint(saint.id)) { Row(symbol: Texts.symbol(saint.kind), title: Texts.name(saint), detail: Texts.kind(saint.kind)).glassCard() }.buttonStyle(.plain) }
+            if let saint { NavigationLink(value: Route.saint(saint.id)) { Row(symbol: Texts.symbol(saint.kind), saint: saint, title: Texts.name(saint), detail: Texts.kind(saint.kind)).glassCard() }.buttonStyle(.plain) }
             if let place { NavigationLink(value: Route.place(place.id)) { Row(symbol: "mappin.and.ellipse", title: Texts.name(place), detail: Lang.shared.country(place.country)).glassCard() }.buttonStyle(.plain) }
             Sources(links: c.sources)
         }

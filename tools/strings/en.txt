@@ -6,6 +6,7 @@ All saints, places and holidays are stored in the app and work offline.
 Annunciation
 Apostles and evangelists
 App version
+Artistic depiction, not a historical icon
 Bishops and teachers
 Born here
 Byzantine city
@@ -90,8 +91,8 @@ Shared feast
 Shared feasts
 Show on Apple Maps
 Sources
-Synaxari collects nothing.
-Synaxari is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later.
+Orthodox Saints collects nothing.
+Orthodox Saints is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later.
 Synaxis
 The date depends on Pascha
 The map is the only part that uses the internet. Apple then receives the area you look at.

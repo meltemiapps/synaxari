@@ -18,8 +18,8 @@ final class WidgetTests: XCTestCase {
         let add = board.buttons["Add Widget"].firstMatch
         XCTAssertTrue(add.waitForExistence(timeout: 5)); add.tap()
         let search = board.searchFields.firstMatch
-        XCTAssertTrue(search.waitForExistence(timeout: 10)); search.tap(); search.typeText("Synaxari"); sleep(2); shot("gallery")
-        let row = board.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Synaxari' AND elementType != %d", XCUIElement.ElementType.searchField.rawValue)).allElementsBoundByIndex.last { $0.isHittable }
+        XCTAssertTrue(search.waitForExistence(timeout: 10)); search.tap(); search.typeText("Orthodox Saints"); sleep(2); shot("gallery")
+        let row = board.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Orthodox Saints' AND elementType != %d", XCUIElement.ElementType.searchField.rawValue)).allElementsBoundByIndex.last { $0.isHittable }
         try XCTUnwrap(row).tap(); sleep(4)
         for n in 1...3 { shot("widget-\(n)"); board.swipeLeft(); sleep(2) }
         XCUIDevice.shared.press(.home)

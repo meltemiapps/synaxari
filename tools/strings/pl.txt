@@ -6,6 +6,7 @@ Wszyscy święci, miejsca i święta są zapisane w aplikacji i działają bez i
 Zwiastowanie
 Apostołowie i ewangeliści
 Wersja aplikacji
+Przedstawienie artystyczne, nie historyczna ikona
 Biskupi i nauczyciele
 Miejsce urodzenia
 Miasto bizantyjskie
@@ -90,8 +91,8 @@ Wspólne święto
 Wspólne święta
 Pokaż w Mapach Apple
 Źródła
-Synaxari niczego nie zbiera.
-Synaxari to wolne oprogramowanie. Możesz go używać, badać je, udostępniać i zmieniać na zasadach GNU General Public License w wersji 3 lub nowszej.
+Orthodox Saints niczego nie zbiera.
+Orthodox Saints to wolne oprogramowanie. Możesz go używać, badać je, udostępniać i zmieniać na zasadach GNU General Public License w wersji 3 lub nowszej.
 Sobór świętego
 Data zależy od Paschy
 Tylko mapa korzysta z internetu. Apple otrzymuje wtedy obszar, który oglądasz.

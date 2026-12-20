@@ -12,7 +12,7 @@ ROLES = "born lived martyred relics patron honoured".split()
 RELATIONS = "companion family tradition contemporary sharedFeast".split()
 CELEBRATIONS = "national liberation memorial patron religious school local".split()
 THEMES = "aegean ionian athos byzantine cyprus desert".split()
-LICENCES = {"CC0-1.0", "PD", "CC-BY-4.0", "CC-BY-3.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0"}
+LICENCES = {"OWN", "CC0-1.0", "PD", "CC-BY-4.0", "CC-BY-3.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0"}
 SOURCES = {"holidays": "https://en.wikipedia.org/wiki/Public_holidays_in_Greece", "holidays-cy": "https://en.wikipedia.org/wiki/Public_holidays_in_Cyprus",
            "el-patrons": "https://el.wikipedia.org/wiki/Κατάλογος_ελληνικών_πόλεων_και_πολιούχων_αγίων", "local-holidays": "https://www.provlima.gr/front/category/196",
            "national-days": "https://en.wikipedia.org/wiki/List_of_national_independence_days"}
@@ -85,7 +85,7 @@ for line in (R / "data/media.jsonl").read_text().splitlines() if (R / "data/medi
     m = json.loads(line); missing = [k for k in ("saint", "type", "file", "credit", "licence", "source") if not m.get(k)]
     if missing: err("media", m.get("file"), "lacks", missing); continue
     if m["saint"] not in S: err("media for an unknown saint", m["saint"]); continue
-    if m["type"] not in ("photo", "video"): err("media type", m["type"])
+    if m["type"] not in ("photo", "video", "art"): err("media type", m["type"])
     if m["licence"] not in LICENCES: err(m["file"], "licence", m["licence"], "is not on the list")
     if not m["file"].startswith("https://"):
         p = MEDIA / m["file"]

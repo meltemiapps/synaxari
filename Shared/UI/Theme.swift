@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Meltemi Apps Ltd
+import ImageIO
 import SwiftUI
 import SynaxariCore
 
@@ -73,6 +74,29 @@ struct LogoView: View {
 }
 
 /// Stands in for a picture: a gold halo with the sign of the saint's calling. It never pretends to be a portrait.
+/// The saint's artwork in its glass tile when the app has one, otherwise the gold medallion.
+struct SaintBadge: View {
+    let saint: Saint?
+    let symbol: String
+    var size: CGFloat = 52
+    var body: some View {
+        if let url = saint?.art, let image = Thumbnail.make(url, pixels: Int(size * 3)) {
+            Image(decorative: image, scale: 1).resizable().scaledToFill().frame(width: size, height: size)
+                .clipShape(.rect(cornerRadius: size * 0.2, style: .continuous)).accessibilityHidden(true)
+        } else {
+            Medallion(symbol: symbol, size: size)
+        }
+    }
+}
+/// Small, memory-friendly copies for lists, widgets and the Watch.
+enum Thumbnail {
+    static func make(_ url: URL, pixels: Int) -> CGImage? {
+        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil) else { return nil }
+        let options = [kCGImageSourceCreateThumbnailFromImageAlways: true, kCGImageSourceThumbnailMaxPixelSize: pixels, kCGImageSourceCreateThumbnailWithTransform: true] as CFDictionary
+        return CGImageSourceCreateThumbnailAtIndex(source, 0, options)
+    }
+}
+
 struct Medallion: View {
     let symbol: String
     var size: CGFloat = 52

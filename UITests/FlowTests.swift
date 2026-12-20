@@ -73,16 +73,17 @@ final class FlowTests: XCTestCase {
         tap("place-thessaloniki"); see(id("place-name")); XCTAssertTrue(id("show-map").exists); shot("place")
         back(); see(id("saint-name"))
         tap("link-george"); see(id("saint-name")); XCTAssertTrue(id("saint-name").label.contains("George"))
+        see(id("saint-art")); XCTAssertTrue(id("art-note").exists); XCTAssertFalse(id("no-picture").exists); shot("saint-art")
     }
     func testLinksFromWidgetsOpenTheSaint() throws { launch(); app.open(try XCTUnwrap(URL(string: "synaxari://saint/nicholas"))); see(id("saint-name")); XCTAssertTrue(id("saint-name").label.contains("Nicholas")) }
     func testPaschaInTheCalendar() { launch(); go("calendar"); _ = find("pascha"); XCTAssertTrue(id("pascha").label.contains("12 April 2026") || id("pascha").label.contains("April 12, 2026"), id("pascha").label) }
 
     func testDeviceLanguageIsUsedWhenSupported() {
-        for (language, text) in [("el", "Το Synaxari δεν συλλέγει τίποτα."), ("de", "Synaxari sammelt nichts."), ("bg", "Synaxari не събира нищо."), ("ga", "Ní bhailíonn Synaxari aon rud."), ("mt", "Synaxari ma jiġbor xejn."), ("sv", "Synaxari samlar inte in något.")] {
+        for (language, text) in [("el", "Η εφαρμογή Orthodox Saints δεν συλλέγει τίποτα."), ("de", "Orthodox Saints sammelt nichts."), ("bg", "Orthodox Saints не събира нищо."), ("ga", "Ní bhailíonn Orthodox Saints aon rud."), ("mt", "Orthodox Saints ma jiġbor xejn."), ("sv", "Orthodox Saints samlar inte in något.")] {
             launch(language); go("settings"); tap("privacy"); see(id("collects-nothing")); XCTAssertEqual(id("collects-nothing").label, text, language); app.terminate()
         }
     }
-    func testUnsupportedLanguageFallsBackToEnglish() { launch("ja"); go("settings"); tap("privacy"); see(id("collects-nothing")); XCTAssertEqual(id("collects-nothing").label, "Synaxari collects nothing.") }
+    func testUnsupportedLanguageFallsBackToEnglish() { launch("ja"); go("settings"); tap("privacy"); see(id("collects-nothing")); XCTAssertEqual(id("collects-nothing").label, "Orthodox Saints collects nothing.") }
     func testOtherLanguagesSayThatTheStoryIsInGreekAndEnglish() { launch("fr"); see(id("today-demetrios")); id("today-demetrios").tap(); _ = find("content-language") }
     func testLanguageCanBeChangedInTheApp() { launch(); go("settings"); choose("language", "Ελληνικά"); see(app.navigationBars["Ρυθμίσεις"]); shot("settings-greek") }
     func testOldCalendarMovesTheFeastButNotTheNationalDay() {
@@ -111,7 +112,7 @@ final class FlowTests: XCTestCase {
     func testSampleScreensInGreekAndEnglish() {
         for l in ["el", "en"] {
             launch(l); for s in sections { go(s); sleep(1); shot("\(l)-\(s)") }; app.terminate()
-            for (saint, day) in [("demetrios", "2026-10-26"), ("spyridon", "2026-12-12"), ("barnabas", "2026-06-11"), ("catherine", "2026-11-25")] {
+            for (saint, day) in [("demetrios", "2026-10-26"), ("nicholas", "2026-12-06"), ("spyridon", "2026-12-12"), ("barnabas", "2026-06-11"), ("catherine", "2026-11-25")] {
                 launch(l, now: day); let e = id("today-\(saint)"); see(e); e.tap(); see(id("saint-name")); sleep(1); shot("\(l)-saint-\(saint)"); app.terminate()
             }
         }

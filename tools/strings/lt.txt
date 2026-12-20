@@ -6,6 +6,7 @@ Visi šventieji, vietos ir šventės saugomi programoje ir veikia neprisijungus.
 Apreiškimas
 Apaštalai ir evangelistai
 Programos versija
+Meninis vaizdavimas, ne istorinė ikona
 Vyskupai ir mokytojai
 Čia gimė
 Bizantijos miestas
@@ -90,8 +91,8 @@ Bendra šventė
 Bendros šventės
 Rodyti „Apple“ žemėlapiuose
 Šaltiniai
-Synaxari nieko nerenka.
-Synaxari yra laisvoji programinė įranga. Galite ją naudoti, tirti, dalytis ir keisti pagal GNU General Public License 3 ar naujesnę versiją.
+Orthodox Saints nieko nerenka.
+Orthodox Saints yra laisvoji programinė įranga. Galite ją naudoti, tirti, dalytis ir keisti pagal GNU General Public License 3 ar naujesnę versiją.
 Sinaksė
 Data priklauso nuo Velykų
 Internetą naudoja tik žemėlapis. Tada „Apple“ gauna jūsų žiūrimą vietovę.

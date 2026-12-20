@@ -70,7 +70,7 @@ private struct WatchSettings: View {
         List {
             Picker(L("Language"), selection: $lang.choice) { Text(L("Same as this device")).tag(String?.none); ForEach(Languages.supported, id: \.self) { Text(Lang.ownName($0)).tag(String?.some($0)) } }
             Picker(L("Church calendar"), selection: $settings.style) { ForEach(CalendarStyle.allCases, id: \.self) { Text(Texts.style($0)).tag($0) } }
-            Text(L("Synaxari collects nothing.")).font(.footnote)
+            Text(L("Orthodox Saints collects nothing.")).font(.footnote)
             Text(verbatim: "GPL-3.0-or-later").font(.footnote)
         }
         .onChange(of: settings.style) { WidgetCenter.shared.reloadAllTimelines() }.onChange(of: lang.code) { WidgetCenter.shared.reloadAllTimelines() }
@@ -84,7 +84,7 @@ private struct WatchSaint: View {
         let look = Settings.shared.look(for: saint)
         ScrollView {
             VStack(alignment: .leading, spacing: 8) {
-                Medallion(symbol: Texts.symbol(saint.kind), size: 60).frame(maxWidth: .infinity)
+                SaintBadge(saint: saint, symbol: Texts.symbol(saint.kind), size: 80).frame(maxWidth: .infinity)
                 Text(Texts.name(saint)).font(.system(.title3, design: .serif).bold()).accessibilityIdentifier("saint-name")
                 ForEach(saint.feasts, id: \.self) { f in if let d = f.date.next(from: Clock.today, style: Settings.shared.style) { Text("\(Texts.feast(f.kind)): \(Texts.short(d))").font(.footnote).foregroundStyle(look.accent) } }
                 ForEach(saint.story(Lang.shared.code), id: \.self) { Text($0).font(.footnote) }

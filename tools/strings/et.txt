@@ -6,6 +6,7 @@ Kõik pühakud, paigad ja pühad on rakenduses salvestatud ja töötavad ilma v�
 Kuulutamine
 Apostlid ja evangelistid
 Rakenduse versioon
+Kunstiline kujutis, mitte ajalooline ikoon
 Piiskopid ja õpetajad
 Sündis siin
 Bütsantsi linn
@@ -90,8 +91,8 @@ Seaded
 Ühised pühad
 Näita Apple'i kaartidel
 Allikad
-Synaxari ei kogu midagi.
-Synaxari on vaba tarkvara. Võid seda kasutada, uurida, jagada ja muuta GNU General Public License'i versiooni 3 või uuema alusel.
+Orthodox Saints ei kogu midagi.
+Orthodox Saints on vaba tarkvara. Võid seda kasutada, uurida, jagada ja muuta GNU General Public License'i versiooni 3 või uuema alusel.
 Sünaksis
 Kuupäev sõltub paasapühast
 Ainult kaart kasutab internetti. Apple saab siis teada piirkonna, mida vaatad.

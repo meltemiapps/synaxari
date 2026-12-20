@@ -6,6 +6,7 @@ Todos os santos, lugares e festas estão guardados na app e funcionam sem ligaç
 Anunciação
 Apóstolos e evangelistas
 Versão da app
+Representação artística, não um ícone histórico
 Bispos e mestres
 Nasceu aqui
 Cidade bizantina
@@ -90,8 +91,8 @@ Festa partilhada
 Festas partilhadas
 Mostrar nos Mapas da Apple
 Fontes
-O Synaxari não recolhe nada.
-O Synaxari é software livre. Pode usá-lo, estudá-lo, partilhá-lo e alterá-lo segundo a GNU General Public License, versão 3 ou posterior.
+O Orthodox Saints não recolhe nada.
+O Orthodox Saints é software livre. Pode usá-lo, estudá-lo, partilhá-lo e alterá-lo segundo a GNU General Public License, versão 3 ou posterior.
 Sinaxe
 A data depende da Páscoa
 O mapa é a única parte que usa a internet. A Apple recebe então a área que está a ver.

@@ -1199,6 +1199,155 @@
         }
       }
     },
+    "Artistic depiction, not a historical icon": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Artistic depiction, not a historical icon"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Καλλιτεχνική απεικόνιση, όχι ιστορική εικόνα"
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Художествено изображение, не историческа икона"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umělecké ztvárnění, nikoli historická ikona"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunstnerisk fremstilling, ikke et historisk ikon"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Künstlerische Darstellung, keine historische Ikone"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Representación artística, no un icono histórico"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunstiline kujutis, mitte ajalooline ikoon"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taiteellinen kuvaus, ei historiallinen ikoni"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Représentation artistique, pas une icône historique"
+          }
+        },
+        "ga": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Léiriú ealaíne, ní deilbhín stairiúil"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umjetnički prikaz, ne povijesna ikona"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Művészi ábrázolás, nem történelmi ikon"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rappresentazione artistica, non un'icona storica"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meninis vaizdavimas, ne istorinė ikona"
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Māksliniecisks attēlojums, nevis vēsturiska ikona"
+          }
+        },
+        "mt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rappreżentazzjoni artistika, mhux ikona storika"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Artistieke weergave, geen historische icoon"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przedstawienie artystyczne, nie historyczna ikona"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Representação artística, não um ícone histórico"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reprezentare artistică, nu o icoană istorică"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umelecké stvárnenie, nie historická ikona"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umetniška upodobitev, ne zgodovinska ikona"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konstnärlig skildring, inte en historisk ikon"
+          }
+        }
+      }
+    },
     "Bishops and teachers": {
       "extractionState": "manual",
       "localizations": {
@@ -10139,6 +10288,304 @@
         }
       }
     },
+    "Orthodox Saints collects nothing.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints collects nothing."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η εφαρμογή Orthodox Saints δεν συλλέγει τίποτα."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints не събира нищо."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints nic neshromažďuje."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints indsamler intet."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints sammelt nichts."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints no recopila nada."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints ei kogu midagi."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints ei kerää mitään."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints ne collecte rien."
+          }
+        },
+        "ga": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ní bhailíonn Orthodox Saints aon rud."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints ne prikuplja ništa."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Orthodox Saints semmit sem gyűjt."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints non raccoglie nulla."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints nieko nerenka."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints neko nevāc."
+          }
+        },
+        "mt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints ma jiġbor xejn."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints verzamelt niets."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints niczego nie zbiera."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Orthodox Saints não recolhe nada."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints nu colectează nimic."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints nič nezhromažďuje."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints ne zbira ničesar."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints samlar inte in något."
+          }
+        }
+      }
+    },
+    "Orthodox Saints is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η εφαρμογή Orthodox Saints είναι ελεύθερο λογισμικό. Μπορείτε να τη χρησιμοποιείτε, να τη μελετάτε, να τη μοιράζεστε και να την αλλάζετε σύμφωνα με τη GNU General Public License, έκδοση 3 ή νεότερη."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints е свободен софтуер. Можете да го използвате, изучавате, споделяте и променяте съгласно GNU General Public License, версия 3 или по-нова."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints je svobodný software. Můžete ho používat, studovat, sdílet a měnit podle GNU General Public License, verze 3 nebo novější."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints er fri software. Du må bruge, undersøge, dele og ændre den under GNU General Public License, version 3 eller nyere."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints ist freie Software. Du darfst sie unter der GNU General Public License, Version 3 oder neuer, nutzen, untersuchen, weitergeben und ändern."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints es software libre. Puedes usarlo, estudiarlo, compartirlo y modificarlo según la GNU General Public License, versión 3 o posterior."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints on vaba tarkvara. Võid seda kasutada, uurida, jagada ja muuta GNU General Public License'i versiooni 3 või uuema alusel."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints on vapaa ohjelmisto. Saat käyttää, tutkia, jakaa ja muuttaa sitä GNU General Public License -lisenssin version 3 tai uudemman mukaisesti."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints est un logiciel libre. Vous pouvez l'utiliser, l'étudier, le partager et le modifier selon la GNU General Public License, version 3 ou ultérieure."
+          }
+        },
+        "ga": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Is bogearra saor é Orthodox Saints. Is féidir leat é a úsáid, a scrúdú, a roinnt agus a athrú faoin GNU General Public License, leagan 3 nó níos déanaí."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints je slobodan softver. Možete ga koristiti, proučavati, dijeliti i mijenjati prema GNU General Public License, verzija 3 ili novija."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Orthodox Saints szabad szoftver. A GNU General Public License 3-as vagy újabb verziója szerint használhatod, tanulmányozhatod, megoszthatod és módosíthatod."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints è software libero. Puoi usarlo, studiarlo, condividerlo e modificarlo secondo la GNU General Public License, versione 3 o successiva."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints yra laisvoji programinė įranga. Galite ją naudoti, tirti, dalytis ir keisti pagal GNU General Public License 3 ar naujesnę versiją."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints ir brīva programmatūra. To var lietot, pētīt, kopīgot un mainīt saskaņā ar GNU General Public License 3. vai jaunāku versiju."
+          }
+        },
+        "mt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints huwa softwer ħieles. Tista' tużah, tistudjah, taqsmu u tibdlu skont il-GNU General Public License, verżjoni 3 jew aktar tard."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints is vrije software. Je mag het gebruiken, bestuderen, delen en aanpassen onder de GNU General Public License, versie 3 of later."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints to wolne oprogramowanie. Możesz go używać, badać je, udostępniać i zmieniać na zasadach GNU General Public License w wersji 3 lub nowszej."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Orthodox Saints é software livre. Pode usá-lo, estudá-lo, partilhá-lo e alterá-lo segundo a GNU General Public License, versão 3 ou posterior."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints este software liber. Îl poți folosi, studia, distribui și modifica sub GNU General Public License, versiunea 3 sau ulterioară."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints je slobodný softvér. Môžete ho používať, študovať, zdieľať a meniť podľa GNU General Public License, verzie 3 alebo novšej."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints je prosto programje. Lahko ga uporabljate, preučujete, delite in spreminjate pod pogoji GNU General Public License, različica 3 ali novejša."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthodox Saints är fri programvara. Du får använda, studera, dela och ändra den enligt GNU General Public License, version 3 eller senare."
+          }
+        }
+      }
+    },
     "Pascha %@": {
       "extractionState": "manual",
       "localizations": {
@@ -13711,304 +14158,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Källor"
-          }
-        }
-      }
-    },
-    "Synaxari collects nothing.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari collects nothing."
-          }
-        },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Το Synaxari δεν συλλέγει τίποτα."
-          }
-        },
-        "bg": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari не събира нищо."
-          }
-        },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari nic neshromažďuje."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari indsamler intet."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari sammelt nichts."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari no recopila nada."
-          }
-        },
-        "et": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari ei kogu midagi."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari ei kerää mitään."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari ne collecte rien."
-          }
-        },
-        "ga": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ní bhailíonn Synaxari aon rud."
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari ne prikuplja ništa."
-          }
-        },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A Synaxari semmit sem gyűjt."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari non raccoglie nulla."
-          }
-        },
-        "lt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari nieko nerenka."
-          }
-        },
-        "lv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari neko nevāc."
-          }
-        },
-        "mt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari ma jiġbor xejn."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari verzamelt niets."
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari niczego nie zbiera."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O Synaxari não recolhe nada."
-          }
-        },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari nu colectează nimic."
-          }
-        },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari nič nezhromažďuje."
-          }
-        },
-        "sl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari ne zbira ničesar."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari samlar inte in något."
-          }
-        }
-      }
-    },
-    "Synaxari is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later."
-          }
-        },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Το Synaxari είναι ελεύθερο λογισμικό. Μπορείτε να το χρησιμοποιείτε, να το μελετάτε, να το μοιράζεστε και να το αλλάζετε σύμφωνα με τη GNU General Public License, έκδοση 3 ή νεότερη."
-          }
-        },
-        "bg": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari е свободен софтуер. Можете да го използвате, изучавате, споделяте и променяте съгласно GNU General Public License, версия 3 или по-нова."
-          }
-        },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari je svobodný software. Můžete ho používat, studovat, sdílet a měnit podle GNU General Public License, verze 3 nebo novější."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari er fri software. Du må bruge, undersøge, dele og ændre den under GNU General Public License, version 3 eller nyere."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari ist freie Software. Du darfst sie unter der GNU General Public License, Version 3 oder neuer, nutzen, untersuchen, weitergeben und ändern."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari es software libre. Puedes usarlo, estudiarlo, compartirlo y modificarlo según la GNU General Public License, versión 3 o posterior."
-          }
-        },
-        "et": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari on vaba tarkvara. Võid seda kasutada, uurida, jagada ja muuta GNU General Public License'i versiooni 3 või uuema alusel."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari on vapaa ohjelmisto. Saat käyttää, tutkia, jakaa ja muuttaa sitä GNU General Public License -lisenssin version 3 tai uudemman mukaisesti."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari est un logiciel libre. Vous pouvez l'utiliser, l'étudier, le partager et le modifier selon la GNU General Public License, version 3 ou ultérieure."
-          }
-        },
-        "ga": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Is bogearra saor é Synaxari. Is féidir leat é a úsáid, a scrúdú, a roinnt agus a athrú faoin GNU General Public License, leagan 3 nó níos déanaí."
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari je slobodan softver. Možete ga koristiti, proučavati, dijeliti i mijenjati prema GNU General Public License, verzija 3 ili novija."
-          }
-        },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "A Synaxari szabad szoftver. A GNU General Public License 3-as vagy újabb verziója szerint használhatod, tanulmányozhatod, megoszthatod és módosíthatod."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari è software libero. Puoi usarlo, studiarlo, condividerlo e modificarlo secondo la GNU General Public License, versione 3 o successiva."
-          }
-        },
-        "lt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari yra laisvoji programinė įranga. Galite ją naudoti, tirti, dalytis ir keisti pagal GNU General Public License 3 ar naujesnę versiją."
-          }
-        },
-        "lv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari ir brīva programmatūra. To var lietot, pētīt, kopīgot un mainīt saskaņā ar GNU General Public License 3. vai jaunāku versiju."
-          }
-        },
-        "mt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari huwa softwer ħieles. Tista' tużah, tistudjah, taqsmu u tibdlu skont il-GNU General Public License, verżjoni 3 jew aktar tard."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari is vrije software. Je mag het gebruiken, bestuderen, delen en aanpassen onder de GNU General Public License, versie 3 of later."
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari to wolne oprogramowanie. Możesz go używać, badać je, udostępniać i zmieniać na zasadach GNU General Public License w wersji 3 lub nowszej."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O Synaxari é software livre. Pode usá-lo, estudá-lo, partilhá-lo e alterá-lo segundo a GNU General Public License, versão 3 ou posterior."
-          }
-        },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari este software liber. Îl poți folosi, studia, distribui și modifica sub GNU General Public License, versiunea 3 sau ulterioară."
-          }
-        },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari je slobodný softvér. Môžete ho používať, študovať, zdieľať a meniť podľa GNU General Public License, verzie 3 alebo novšej."
-          }
-        },
-        "sl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari je prosto programje. Lahko ga uporabljate, preučujete, delite in spreminjate pod pogoji GNU General Public License, različica 3 ali novejša."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Synaxari är fri programvara. Du får använda, studera, dela och ändra den enligt GNU General Public License, version 3 eller senare."
           }
         }
       }

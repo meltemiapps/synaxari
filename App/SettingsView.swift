@@ -47,7 +47,7 @@ struct SettingsView: View {
 struct PrivacyView: View {
     var body: some View {
         Page {
-            HStack(spacing: 14) { LogoView(size: 72); Text(L("Synaxari collects nothing.")).font(.system(.title2, design: .serif).weight(.semibold)).accessibilityIdentifier("collects-nothing") }
+            HStack(spacing: 14) { LogoView(size: 72); Text(L("Orthodox Saints collects nothing.")).font(.system(.title2, design: .serif).weight(.semibold)).accessibilityIdentifier("collects-nothing") }
             VStack(alignment: .leading, spacing: 12) {
                 Label(L("No accounts, no advertising, no analytics and no tracking."), systemImage: "eye.slash.fill")
                 Label(L("All saints, places and holidays are stored in the app and work offline."), systemImage: "internaldrive.fill")
@@ -65,7 +65,7 @@ struct LicenceView: View {
     var body: some View {
         Page {
             VStack(alignment: .leading, spacing: 12) {
-                Text(L("Synaxari is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later.")).accessibilityIdentifier("gpl")
+                Text(L("Orthodox Saints is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later.")).accessibilityIdentifier("gpl")
                 if let u = URL(string: "https://github.com/meltemiapps/synaxari") { Link(destination: u) { Text(verbatim: "github.com/meltemiapps/synaxari") }.accessibilityIdentifier("source") }
                 if let u = URL(string: "https://www.meltemiapps.co.uk") { Link(destination: u) { Text(verbatim: "meltemiapps.co.uk") } }
             }

@@ -6,6 +6,7 @@ Alle helgener, steder og helligdage ligger i appen og virker offline.
 Bebudelsen
 Apostle og evangelister
 Appversion
+Kunstnerisk fremstilling, ikke et historisk ikon
 Biskopper og lærere
 Født her
 Byzantinsk by
@@ -90,8 +91,8 @@ Fælles festdag
 Fælles festdage
 Vis i Apple Kort
 Kilder
-Synaxari indsamler intet.
-Synaxari er fri software. Du må bruge, undersøge, dele og ændre den under GNU General Public License, version 3 eller nyere.
+Orthodox Saints indsamler intet.
+Orthodox Saints er fri software. Du må bruge, undersøge, dele og ændre den under GNU General Public License, version 3 eller nyere.
 Synaxis
 Datoen afhænger af Pascha
 Kun kortet bruger internettet. Apple modtager så det område, du ser på.

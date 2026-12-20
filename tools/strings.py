@@ -10,7 +10,7 @@ OUT = R / "Shared/Resources/Localizable.xcstrings"
 LANGS = re.findall(r'"([^"]+)"', re.search(r"supported = \[(.*?)\]", (R / "SynaxariCore/Sources/SynaxariCore/Languages.swift").read_text(), re.S)[1])
 read = lambda l: (R / f"tools/strings/{l}.txt").read_text().rstrip("\n").split("\n")
 spec = lambda s: re.findall(r"%(?:lld|@)", s)
-marks = lambda s: sorted(re.findall(r"\d+|GNU General Public License|Synaxari|Apple", re.sub(r"%(lld|@)", "", s)))
+marks = lambda s: sorted(re.findall(r"\d+|GNU General Public License|Orthodox Saints|Apple", re.sub(r"%(lld|@)", "", s)))
 plain = lambda k: not re.sub(r"%(@|lld)|[\s.,·:]", "", k)
 bad, en, data = [], read("en"), {}
 if "--static" not in sys.argv:
