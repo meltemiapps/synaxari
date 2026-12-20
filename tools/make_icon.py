@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Makes the full-bleed App Store icon and the in-app logo from Design/icon-original.jpg.
+"""Makes the full-bleed App Store icon and the in-app logo from Design/icon-original.jpg (the Panagia with Aegean waves).
 The artwork is a rounded glass tile on a white page. Apple wants an opaque square and rounds the corners itself, so this crops to the
-tile and continues the glass edge into the four corners. Nothing of the cross, book or waves is redrawn."""
+tile and continues the glass edge into the four corners. Nothing of the icon, halos, inscriptions or waves is redrawn."""
 import json, math, pathlib
 from PIL import Image
 R = pathlib.Path(__file__).resolve().parent.parent
-LO, HI, RADIUS = 139, 885, 176        # the tile inside its outline, in pixels of the original
+LO, HI, RADIUS = 158, 872, 150        # inside the glass rim, in pixels of the original
 src = Image.open(R / "Design/icon-original.jpg").convert("RGB"); px = src.load()
 n = HI - LO; out = src.crop((LO, LO, HI, HI)); o = out.load()
 def sample(x, y):
