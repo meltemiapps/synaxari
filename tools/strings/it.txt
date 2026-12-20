@@ -1,0 +1,109 @@
+La mappa viene caricata da Apple solo quando la richiedi. I link si aprono nel tuo browser.
+Informazioni
+Costa egea
+Tutti
+Tutti i santi, i luoghi e le feste sono salvati nell'app e funzionano offline.
+Annunciazione
+Apostoli ed evangelisti
+Versione dell'app
+Vescovi e maestri
+Nato qui
+Città bizantina
+Calendario
+Si celebra oggi
+Secolo: %lld
+Secolo: %lld a.C.
+Calendario della Chiesa
+Festa della Chiesa
+Rimuovi filtri
+In arrivo
+Compagni
+Paese
+Cipro
+Versione dei dati
+Data
+Giorno del ricordo
+Deserto e Terra Santa
+Morto qui
+Dormizione
+Ingresso nel Tempio
+Pari agli apostoli
+Famiglia
+Giorno della festa
+Filmato sul web
+Secondo il luogo
+Guaritori
+Festività
+Venerato qui
+Se manca la lingua del dispositivo
+Isole Ionie
+Lingua
+Liberazione o unione
+Vita e storia
+Santi collegati
+Visse qui
+Celebrazioni locali
+Festa locale
+Aspetto
+Molti paesi
+Martirio
+Martiri
+Monaci e monache
+Mese
+Madre di Dio
+Monte Athos
+Il mio luogo
+Onomastici
+Nome o luogo
+Festa nazionale
+Natività
+Nuovo calendario (Grecia, Cipro)
+Giorno successivo
+Nessun account, nessuna pubblicità, nessuna analisi e nessun tracciamento.
+Ancora nessuna immagine con licenza
+Nessuno
+Nessun risultato. Prova con meno filtri.
+Non c'è ancora nulla per questo giorno.
+Vecchio calendario (Monte Athos, Gerusalemme)
+Licenza open source
+Pasqua %@
+Santo patrono
+Immagine sul web
+Luoghi
+Giorno precedente
+Privacy
+Profeti
+Giorno festivo ufficiale
+Solo festivi ufficiali
+Storia collegata
+Reliquie conservate qui
+Risultati: %lld
+Santo del giorno
+Santi
+Santi del giorno
+Come questo dispositivo
+Stessa epoca
+Voce di esempio. Ha ancora bisogno di una revisione storica.
+Festa della scuola
+Impostazioni
+Festa comune
+Feste comuni
+Mostra in Mappe di Apple
+Fonti
+Synaxari non raccoglie nulla.
+Synaxari è software libero. Puoi usarlo, studiarlo, condividerlo e modificarlo secondo la GNU General Public License, versione 3 o successiva.
+Sinassi
+La data dipende dalla Pasqua
+La mappa è l'unica parte che usa internet. Apple riceve allora la zona che guardi.
+La storia è disponibile in greco e inglese.
+Tema
+Questo è un campione di santi e feste, non ancora il calendario completo.
+Questo campione non ha ancora un santo per questo giorno.
+Oggi
+Il santo di oggi e la prossima celebrazione.
+Traslazione delle reliquie
+Tipo
+Quando
+Dove
+Dove si celebra
+Le tue impostazioni restano su questo dispositivo.

@@ -1,0 +1,109 @@
+Kartta ladataan Applelta vasta, kun pyydät sitä. Linkit avautuvat selaimessasi.
+Tietoja
+Egean rannikko
+Kaikki
+Kaikki pyhät, paikat ja juhlapäivät on tallennettu appiin, ja ne toimivat ilman verkkoa.
+Neitsyt Marian ilmestys
+Apostolit ja evankelistat
+Apin versio
+Piispat ja opettajat
+Syntynyt täällä
+Bysanttilainen kaupunki
+Kalenteri
+Juhlitaan tänään
+Vuosisata: %lld.
+Vuosisata: %lld. eaa.
+Kirkkokalenteri
+Kirkollinen juhla
+Tyhjennä suodattimet
+Tulossa
+Kumppanit
+Maa
+Kypros
+Tietojen versio
+Päivämäärä
+Muistopäivä
+Aavikko ja Pyhä maa
+Kuollut täällä
+Nukkuminen
+Temppeliin käynti
+Apostolien vertaiset
+Perhe
+Juhlapäivä
+Elokuva verkossa
+Paikan mukaan
+Parantajat
+Juhlapäivät
+Kunnioitetaan täällä
+Jos laitteen kieli puuttuu
+Joniansaaret
+Kieli
+Vapautus tai yhdistyminen
+Elämä ja tarina
+Yhdistetyt pyhät
+Asui täällä
+Paikalliset juhlat
+Paikallinen juhla
+Ulkoasu
+Monta maata
+Marttyyrikuolema
+Marttyyrit
+Munkit ja nunnat
+Kuukausi
+Jumalanäiti
+Athosvuori
+Oma paikka
+Nimipäivät
+Nimi tai paikka
+Kansallispäivä
+Syntymä
+Uusi kalenteri (Kreikka, Kypros)
+Seuraava päivä
+Ei tilejä, ei mainoksia, ei analytiikkaa eikä seurantaa.
+Ei vielä lisensoitua kuvaa
+Ei mitään
+Mitään ei löytynyt. Kokeile vähempiä suodattimia.
+Tälle päivälle ei ole vielä merkintöjä.
+Vanha kalenteri (Athosvuori, Jerusalem)
+Avoimen lähdekoodin lisenssi
+Pääsiäinen %@
+Suojeluspyhimys
+Kuva verkossa
+Paikat
+Edellinen päivä
+Tietosuoja
+Profeetat
+Virallinen vapaapäivä
+Vain viralliset vapaapäivät
+Liittyvä tarina
+Reliikit säilytetään täällä
+Tulokset: %lld
+Päivän pyhä
+Pyhät
+Päivän pyhät
+Sama kuin laitteessa
+Sama aikakausi
+Esimerkkimerkintä. Se tarvitsee vielä historiallisen tarkistuksen.
+Koulujuhla
+Asetukset
+Yhteinen juhla
+Yhteiset juhlat
+Näytä Applen Kartoissa
+Lähteet
+Synaxari ei kerää mitään.
+Synaxari on vapaa ohjelmisto. Saat käyttää, tutkia, jakaa ja muuttaa sitä GNU General Public License -lisenssin version 3 tai uudemman mukaisesti.
+Synaksis
+Päivä riippuu pääsiäisestä
+Vain kartta käyttää internetiä. Apple saa silloin tiedon alueesta, jota katsot.
+Tarina on saatavilla kreikaksi ja englanniksi.
+Teema
+Tämä on valikoima pyhiä ja juhlapäiviä, ei vielä koko kalenteri.
+Tässä valikoimassa ei ole vielä pyhää tälle päivälle.
+Tänään
+Päivän pyhä ja seuraava juhla.
+Reliikkien siirto
+Tyyppi
+Milloin
+Missä
+Missä juhlitaan
+Asetuksesi pysyvät tällä laitteella.

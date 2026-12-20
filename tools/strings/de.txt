@@ -1,0 +1,109 @@
+Eine Karte wird erst von Apple geladen, wenn du sie anforderst. Links öffnen sich in deinem Browser.
+Info
+Ägäische Küste
+Alle
+Alle Heiligen, Orte und Feiertage sind in der App gespeichert und offline verfügbar.
+Verkündigung
+Apostel und Evangelisten
+App-Version
+Bischöfe und Lehrer
+Hier geboren
+Byzantinische Stadt
+Kalender
+Heute gefeiert
+%lld. Jahrhundert
+%lld. Jahrhundert v. Chr.
+Kirchenkalender
+Kirchenfest
+Filter löschen
+Demnächst
+Gefährten
+Land
+Zypern
+Datenversion
+Datum
+Gedenktag
+Wüste und Heiliges Land
+Hier gestorben
+Entschlafung
+Einführung in den Tempel
+Apostelgleiche
+Familie
+Festtag
+Film im Web
+Passend zum Ort
+Heiler
+Feiertage
+Hier verehrt
+Wenn die Gerätesprache fehlt
+Ionische Inseln
+Sprache
+Befreiung oder Vereinigung
+Leben und Geschichte
+Verbundene Heilige
+Lebte hier
+Lokale Feiern
+Lokales Fest
+Aussehen
+Viele Länder
+Martyrium
+Märtyrer
+Mönche und Nonnen
+Monat
+Mutter Gottes
+Berg Athos
+Mein Ort
+Namenstage
+Name oder Ort
+Nationalfeiertag
+Geburt
+Neuer Kalender (Griechenland, Zypern)
+Nächster Tag
+Keine Konten, keine Werbung, keine Analyse und kein Tracking.
+Noch kein lizenziertes Bild
+Keiner
+Nichts gefunden. Versuche es mit weniger Filtern.
+Für diesen Tag ist noch nichts eingetragen.
+Alter Kalender (Berg Athos, Jerusalem)
+Open-Source-Lizenz
+Pascha %@
+Schutzpatron
+Bild im Web
+Orte
+Vorheriger Tag
+Datenschutz
+Propheten
+Gesetzlicher Feiertag
+Nur gesetzliche Feiertage
+Verwandte Geschichte
+Reliquien werden hier bewahrt
+Ergebnisse: %lld
+Heiliger des Tages
+Heilige
+Heilige des Tages
+Wie dieses Gerät
+Gleiche Zeit
+Beispieleintrag. Er muss noch historisch geprüft werden.
+Schulfeier
+Einstellungen
+Gemeinsames Fest
+Gemeinsame Feste
+In Apple Karten zeigen
+Quellen
+Synaxari sammelt nichts.
+Synaxari ist freie Software. Du darfst sie unter der GNU General Public License, Version 3 oder neuer, nutzen, untersuchen, weitergeben und ändern.
+Synaxis
+Das Datum richtet sich nach Pascha
+Nur die Karte nutzt das Internet. Apple erfährt dann, welches Gebiet du ansiehst.
+Die Geschichte gibt es auf Griechisch und Englisch.
+Thema
+Dies ist eine Auswahl von Heiligen und Feiertagen, noch nicht der vollständige Kalender.
+Diese Auswahl hat für diesen Tag noch keinen Heiligen.
+Heute
+Der Heilige des Tages und die nächste Feier.
+Übertragung der Reliquien
+Art
+Wann
+Wo
+Wo gefeiert wird
+Deine Einstellungen bleiben auf diesem Gerät.

@@ -1,0 +1,109 @@
+Ní lódáiltear léarscáil ó Apple go dtí go n-iarrann tú í. Osclaítear naisc i do bhrabhsálaí.
+Maidir leis
+Cósta na hAeigéime
+Gach rud
+Tá na naoimh, na háiteanna agus na féilte go léir stóráilte san aip agus oibríonn siad as líne.
+Teachtaireacht an Aingil
+Aspail agus soiscéalaithe
+Leagan na haipe
+Easpaig agus múinteoirí
+Rugadh anseo
+Cathair Bhiosántach
+Féilire
+Á cheiliúradh inniu
+Aois: %lld
+Aois: %lld RC
+Féilire na hEaglaise
+Féile eaglasta
+Glan na scagairí
+Ag teacht
+Compánaigh
+Tír
+An Chipir
+Leagan na sonraí
+Dáta
+Lá cuimhneacháin
+An fásach agus an Talamh Naofa
+Fuair bás anseo
+Titim i gcodladh
+Teacht isteach sa Teampall
+Cothrom leis na haspail
+Teaghlach
+Lá féile
+Scannán ar an ngréasán
+De réir na háite
+Leigheasóirí
+Féilte
+Onóraítear anseo
+Mura bhfuil teanga an ghléis ar fáil
+Na hOileáin Iónacha
+Teanga
+Saoradh nó aontú
+Beatha agus scéal
+Naoimh ghaolmhara
+Mhair anseo
+Ceiliúradh áitiúil
+Féile áitiúil
+Cuma
+Mórán tíortha
+Mairtíreacht
+Mairtírigh
+Manaigh agus mná rialta
+Mí
+Máthair Dé
+Sliabh Athos
+M'áit
+Laethanta ainm
+Ainm nó áit
+Lá náisiúnta
+Breith
+Féilire nua (an Ghréig, an Chipir)
+An lá dár gcionn
+Gan chuntais, gan fhógraíocht, gan anailísíocht agus gan rianú.
+Níl pictiúr ceadúnaithe ann fós
+Ceann ar bith
+Níor aimsíodh aon rud. Bain triail as níos lú scagairí.
+Níl aon rud taifeadta don lá seo fós.
+Seanfhéilire (Sliabh Athos, Iarúsailéim)
+Ceadúnas foinse oscailte
+Cáisc %@
+Éarlamh
+Pictiúr ar an ngréasán
+Áiteanna
+An lá roimhe sin
+Príobháideachas
+Fáithe
+Lá saoire poiblí
+Laethanta saoire poiblí amháin
+Scéal gaolmhar
+Coimeádtar taisí anseo
+Torthaí: %lld
+Naomh an lae
+Naoimh
+Naoimh an lae
+Mar an gcéanna leis an ngléas seo
+An ré chéanna
+Iontráil shamplach. Teastaíonn athbhreithniú staire uaithi fós.
+Ceiliúradh scoile
+Socruithe
+Féile chomónta
+Féilte comónta
+Taispeáin ar Léarscáileanna Apple
+Foinsí
+Ní bhailíonn Synaxari aon rud.
+Is bogearra saor é Synaxari. Is féidir leat é a úsáid, a scrúdú, a roinnt agus a athrú faoin GNU General Public License, leagan 3 nó níos déanaí.
+Sionacsas
+Braitheann an dáta ar an gCáisc
+Is í an léarscáil an t-aon chuid a úsáideann an t-idirlíon. Faigheann Apple an ceantar a bhfuil tú ag féachaint air ansin.
+Tá an scéal ar fáil i nGréigis agus i mBéarla.
+Téama
+Is sampla de naoimh agus d'fhéilte é seo, ní an féilire iomlán fós.
+Níl naomh don lá seo sa sampla fós.
+Inniu
+Naomh an lae inniu agus an chéad cheiliúradh eile.
+Aistriú na dtaisí
+Cineál
+Cathain
+Cá háit
+An áit a gceiliúrtar é
+Fanann do shocruithe ar an ngléas seo.

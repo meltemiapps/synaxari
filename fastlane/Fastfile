@@ -1,0 +1,30 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# fastlane is optional: each lane calls a script that also works on its own.
+# The signed lanes need TEAM_ID once, and an App Store Connect key in ASC_KEY_ID, ASC_ISSUER_ID and ASC_KEY_PATH. No key belongs in this repository.
+opt_out_usage
+default_platform(:ios)
+
+platform :ios do
+  desc "Privacy audit, core tests, then unit and screen tests on iPhone and iPad"
+  lane :test do
+    sh("bash", "../scripts/audit.sh")
+    sh("bash", "../scripts/core-tests.sh")
+    sh("bash", "../scripts/test.sh")
+  end
+
+  desc "Unsigned release archive, which proves that the apps build for real devices"
+  lane :archive do
+    sh("bash", "../scripts/archive-check.sh")
+  end
+
+  desc "Signed archive and .ipa in build/export; nothing is uploaded"
+  lane :export do
+    sh({ "EXPORT_ONLY" => "1" }, "bash", "../scripts/ship-testflight.sh")
+  end
+
+  desc "Uploads the .ipa from the export lane to TestFlight; it never submits to App Review"
+  lane :pilot do
+    key = app_store_connect_api_key(key_id: ENV.fetch("ASC_KEY_ID"), issuer_id: ENV.fetch("ASC_ISSUER_ID"), key_filepath: ENV.fetch("ASC_KEY_PATH"))
+    upload_to_testflight(api_key: key, ipa: Dir[File.expand_path("../build/export/*.ipa", __dir__)].first, skip_submission: true)
+  end
+end

@@ -1,0 +1,109 @@
+Mapa wczytuje się z Apple dopiero, gdy o nią poprosisz. Linki otwierają się w przeglądarce.
+Informacje
+Wybrzeże Egejskie
+Wszystkie
+Wszyscy święci, miejsca i święta są zapisane w aplikacji i działają bez internetu.
+Zwiastowanie
+Apostołowie i ewangeliści
+Wersja aplikacji
+Biskupi i nauczyciele
+Miejsce urodzenia
+Miasto bizantyjskie
+Kalendarz
+Obchodzone dzisiaj
+%lld wiek
+%lld wiek p.n.e.
+Kalendarz kościelny
+Święto kościelne
+Wyczyść filtry
+Wkrótce
+Towarzysze
+Kraj
+Cypr
+Wersja danych
+Data
+Dzień pamięci
+Pustynia i Ziemia Święta
+Miejsce śmierci
+Zaśnięcie
+Wprowadzenie do świątyni
+Równi apostołom
+Rodzina
+Dzień święta
+Film w internecie
+Według miejsca
+Uzdrowiciele
+Święta
+Tu czczony
+Gdy brakuje języka urządzenia
+Wyspy Jońskie
+Język
+Wyzwolenie lub zjednoczenie
+Życie i historia
+Powiązani święci
+Miejsce życia
+Lokalne obchody
+Lokalny festyn
+Wygląd
+Wiele krajów
+Męczeństwo
+Męczennicy
+Mnisi i mniszki
+Miesiąc
+Matka Boża
+Góra Athos
+Moje miejsce
+Imieniny
+Imię lub miejsce
+Święto narodowe
+Narodziny
+Nowy kalendarz (Grecja, Cypr)
+Następny dzień
+Bez kont, bez reklam, bez analityki i bez śledzenia.
+Brak jeszcze obrazu z licencją
+Brak
+Nic nie znaleziono. Użyj mniejszej liczby filtrów.
+Na ten dzień nie ma jeszcze wpisów.
+Stary kalendarz (Góra Athos, Jerozolima)
+Licencja open source
+Pascha %@
+Święty patron
+Obraz w internecie
+Miejsca
+Poprzedni dzień
+Prywatność
+Prorocy
+Dzień wolny od pracy
+Tylko dni wolne od pracy
+Powiązana historia
+Tu znajdują się relikwie
+Wyniki: %lld
+Święty dnia
+Święci
+Święci dnia
+Tak jak urządzenie
+Ta sama epoka
+Wpis przykładowy. Wymaga jeszcze sprawdzenia historycznego.
+Święto szkolne
+Ustawienia
+Wspólne święto
+Wspólne święta
+Pokaż w Mapach Apple
+Źródła
+Synaxari niczego nie zbiera.
+Synaxari to wolne oprogramowanie. Możesz go używać, badać je, udostępniać i zmieniać na zasadach GNU General Public License w wersji 3 lub nowszej.
+Sobór świętego
+Data zależy od Paschy
+Tylko mapa korzysta z internetu. Apple otrzymuje wtedy obszar, który oglądasz.
+Historia jest dostępna po grecku i angielsku.
+Motyw
+To wybór świętych i świąt, a nie jeszcze pełny kalendarz.
+W tym wyborze nie ma jeszcze świętego na ten dzień.
+Dzisiaj
+Dzisiejszy święty i najbliższe święto.
+Przeniesienie relikwii
+Rodzaj
+Kiedy
+Gdzie
+Gdzie się obchodzi
+Twoje ustawienia pozostają na tym urządzeniu.

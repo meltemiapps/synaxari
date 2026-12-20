@@ -1,0 +1,109 @@
+O mapa só é carregado da Apple depois de o pedir. As ligações abrem no seu navegador.
+Acerca de
+Costa do Egeu
+Todos
+Todos os santos, lugares e festas estão guardados na app e funcionam sem ligação.
+Anunciação
+Apóstolos e evangelistas
+Versão da app
+Bispos e mestres
+Nasceu aqui
+Cidade bizantina
+Calendário
+Celebrado hoje
+Século %lld
+Século %lld a.C.
+Calendário da Igreja
+Festa da Igreja
+Limpar filtros
+Em breve
+Companheiros
+País
+Chipre
+Versão dos dados
+Data
+Dia de memória
+Deserto e Terra Santa
+Morreu aqui
+Dormição
+Entrada no Templo
+Iguais aos apóstolos
+Família
+Dia da festa
+Filme na Web
+Conforme o lugar
+Curadores
+Festas
+Venerado aqui
+Se faltar o idioma do dispositivo
+Ilhas Jónicas
+Idioma
+Libertação ou união
+Vida e história
+Santos relacionados
+Viveu aqui
+Celebrações locais
+Festa local
+Aspeto
+Muitos países
+Martírio
+Mártires
+Monges e monjas
+Mês
+Mãe de Deus
+Monte Athos
+O meu lugar
+Dias onomásticos
+Nome ou lugar
+Dia nacional
+Natividade
+Calendário novo (Grécia, Chipre)
+Dia seguinte
+Sem contas, sem publicidade, sem análises e sem rastreio.
+Ainda sem imagem licenciada
+Nenhum
+Nada encontrado. Experimente menos filtros.
+Ainda não há registos para este dia.
+Calendário antigo (Monte Athos, Jerusalém)
+Licença de código aberto
+Páscoa %@
+Santo padroeiro
+Imagem na Web
+Lugares
+Dia anterior
+Privacidade
+Profetas
+Feriado oficial
+Apenas feriados oficiais
+História relacionada
+Relíquias guardadas aqui
+Resultados: %lld
+Santo do dia
+Santos
+Santos do dia
+Igual a este dispositivo
+Mesma época
+Entrada de amostra. Ainda precisa de revisão histórica.
+Festa escolar
+Definições
+Festa partilhada
+Festas partilhadas
+Mostrar nos Mapas da Apple
+Fontes
+O Synaxari não recolhe nada.
+O Synaxari é software livre. Pode usá-lo, estudá-lo, partilhá-lo e alterá-lo segundo a GNU General Public License, versão 3 ou posterior.
+Sinaxe
+A data depende da Páscoa
+O mapa é a única parte que usa a internet. A Apple recebe então a área que está a ver.
+A história está disponível em grego e inglês.
+Tema
+Esta é uma amostra de santos e festas, ainda não o calendário completo.
+Esta amostra ainda não tem santo para este dia.
+Hoje
+O santo de hoje e a próxima celebração.
+Trasladação das relíquias
+Tipo
+Quando
+Onde
+Onde é celebrado
+As suas definições ficam neste dispositivo.

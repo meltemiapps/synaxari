@@ -1,0 +1,109 @@
+Kaart laaditakse Apple'ist alles siis, kui seda palud. Lingid avanevad sinu brauseris.
+Teave
+Egeuse rannik
+Kõik
+Kõik pühakud, paigad ja pühad on rakenduses salvestatud ja töötavad ilma võrguta.
+Kuulutamine
+Apostlid ja evangelistid
+Rakenduse versioon
+Piiskopid ja õpetajad
+Sündis siin
+Bütsantsi linn
+Kalender
+Täna tähistatakse
+%lld. sajand
+%lld. sajand eKr
+Kirikukalender
+Kirikupüha
+Tühjenda filtrid
+Tulekul
+Kaaslased
+Riik
+Küpros
+Andmete versioon
+Kuupäev
+Mälestuspäev
+Kõrb ja Püha Maa
+Suri siin
+Uinumine
+Templisse viimine
+Apostlisarnased
+Perekond
+Püha päev
+Film veebis
+Paiga järgi
+Tervendajad
+Pühad
+Siin austatud
+Kui seadme keelt ei ole
+Joonia saared
+Keel
+Vabastamine või ühinemine
+Elu ja lugu
+Seotud pühakud
+Elas siin
+Kohalikud pühad
+Kohalik pidu
+Välimus
+Palju riike
+Märtrisurm
+Märtrid
+Mungad ja nunnad
+Kuu
+Jumalaema
+Athose mägi
+Minu paik
+Nimepäevad
+Nimi või paik
+Rahvuspüha
+Sündimine
+Uus kalender (Kreeka, Küpros)
+Järgmine päev
+Ei kontosid, reklaami, analüütikat ega jälgimist.
+Litsentsitud pilti veel ei ole
+Puudub
+Midagi ei leitud. Proovi vähemate filtritega.
+Selle päeva kohta pole veel midagi kirjas.
+Vana kalender (Athose mägi, Jeruusalemm)
+Avatud lähtekoodi litsents
+Paasapüha %@
+Kaitsepühak
+Pilt veebis
+Paigad
+Eelmine päev
+Privaatsus
+Prohvetid
+Riigipüha
+Ainult riigipühad
+Seotud lugu
+Siin hoitakse säilmeid
+Tulemusi: %lld
+Päeva pühak
+Pühakud
+Päeva pühakud
+Sama mis seadmel
+Sama ajastu
+Näidiskirje. See vajab veel ajaloolist kontrolli.
+Koolipüha
+Seaded
+Ühine püha
+Ühised pühad
+Näita Apple'i kaartidel
+Allikad
+Synaxari ei kogu midagi.
+Synaxari on vaba tarkvara. Võid seda kasutada, uurida, jagada ja muuta GNU General Public License'i versiooni 3 või uuema alusel.
+Sünaksis
+Kuupäev sõltub paasapühast
+Ainult kaart kasutab internetti. Apple saab siis teada piirkonna, mida vaatad.
+Lugu on saadaval kreeka ja inglise keeles.
+Teema
+See on valik pühakuid ja pühi, mitte veel täielik kalender.
+Selles valikus ei ole selle päeva jaoks veel pühakut.
+Täna
+Tänane pühak ja järgmine püha.
+Säilmete ülekandmine
+Liik
+Millal
+Kus
+Kus tähistatakse
+Sinu seaded jäävad sellesse seadmesse.

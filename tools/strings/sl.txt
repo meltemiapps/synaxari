@@ -1,0 +1,109 @@
+Zemljevid se naloži iz storitve Apple šele, ko ga zahtevate. Povezave se odprejo v vašem brskalniku.
+O aplikaciji
+Egejska obala
+Vse
+Vsi svetniki, kraji in prazniki so shranjeni v aplikaciji in delujejo brez povezave.
+Oznanjenje
+Apostoli in evangelisti
+Različica aplikacije
+Škofje in učitelji
+Rojen tukaj
+Bizantinsko mesto
+Koledar
+Praznuje se danes
+%lld. stoletje
+%lld. stoletje pr. Kr.
+Cerkveni koledar
+Cerkveni praznik
+Počisti filtre
+Prihaja
+Sopotniki
+Država
+Ciper
+Različica podatkov
+Datum
+Spominski dan
+Puščava in Sveta dežela
+Umrl tukaj
+Zaspanje
+Vpeljava v tempelj
+Apostolom enaki
+Družina
+Dan praznika
+Film na spletu
+Glede na kraj
+Zdravitelji
+Prazniki
+Tukaj čaščen
+Če jezika naprave ni
+Jonski otoki
+Jezik
+Osvoboditev ali združitev
+Življenje in zgodba
+Povezani svetniki
+Živel tukaj
+Krajevna praznovanja
+Krajevni praznik
+Videz
+Veliko držav
+Mučeništvo
+Mučenci
+Menihi in nune
+Mesec
+Mati Božja
+Sveta gora Atos
+Moj kraj
+Godovi
+Ime ali kraj
+Državni praznik
+Rojstvo
+Novi koledar (Grčija, Ciper)
+Naslednji dan
+Brez računov, oglasov, analitike in sledenja.
+Licencirane slike še ni
+Brez
+Ni zadetkov. Poskusite z manj filtri.
+Za ta dan še ni zapisov.
+Stari koledar (Sveta gora Atos, Jeruzalem)
+Licenca odprte kode
+Pasha %@
+Zavetnik
+Slika na spletu
+Kraji
+Prejšnji dan
+Zasebnost
+Preroki
+Dela prost dan
+Samo dela prosti dnevi
+Povezana zgodba
+Tukaj hranijo relikvije
+Zadetki: %lld
+Svetnik dneva
+Svetniki
+Svetniki dneva
+Enako kot naprava
+Isto obdobje
+Vzorčni zapis. Potrebuje še zgodovinski pregled.
+Šolski praznik
+Nastavitve
+Skupni praznik
+Skupni prazniki
+Prikaži v aplikaciji Apple Maps
+Viri
+Synaxari ne zbira ničesar.
+Synaxari je prosto programje. Lahko ga uporabljate, preučujete, delite in spreminjate pod pogoji GNU General Public License, različica 3 ali novejša.
+Sinaksa
+Datum je odvisen od pashe
+Internet uporablja samo zemljevid. Apple takrat prejme območje, ki ga gledate.
+Zgodba je na voljo v grščini in angleščini.
+Tema
+To je izbor svetnikov in praznikov, še ne celoten koledar.
+Ta izbor za ta dan še nima svetnika.
+Danes
+Današnji svetnik in naslednji praznik.
+Prenos relikvij
+Vrsta
+Kdaj
+Kje
+Kje se praznuje
+Vaše nastavitve ostanejo v tej napravi.

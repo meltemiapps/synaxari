@@ -1,0 +1,109 @@
+En karta hämtas från Apple först när du ber om den. Länkar öppnas i din webbläsare.
+Om
+Egeiska kusten
+Alla
+Alla helgon, platser och helgdagar finns i appen och fungerar offline.
+Bebådelsen
+Apostlar och evangelister
+Appversion
+Biskopar och lärare
+Född här
+Bysantinsk stad
+Kalender
+Firas i dag
+%lld:e århundradet
+%lld:e århundradet f.Kr.
+Kyrkokalender
+Kyrklig högtid
+Rensa filter
+På gång
+Följeslagare
+Land
+Cypern
+Dataversion
+Datum
+Minnesdag
+Öknen och Heliga landet
+Dog här
+Avsomnande
+Intåget i templet
+Apostlalika
+Familj
+Festdag
+Film på webben
+Följ platsen
+Helare
+Helgdagar
+Vördas här
+Om enhetens språk saknas
+Joniska öarna
+Språk
+Befrielse eller förening
+Liv och berättelse
+Länkade helgon
+Levde här
+Lokala firanden
+Lokal fest
+Utseende
+Många länder
+Martyrium
+Martyrer
+Munkar och nunnor
+Månad
+Guds moder
+Berget Athos
+Min plats
+Namnsdagar
+Namn eller plats
+Nationaldag
+Födelse
+Nya kalendern (Grekland, Cypern)
+Nästa dag
+Inga konton, ingen reklam, ingen analys och ingen spårning.
+Ingen licensierad bild ännu
+Ingen
+Inget hittades. Prova med färre filter.
+Inget är inlagt för den här dagen ännu.
+Gamla kalendern (berget Athos, Jerusalem)
+Licens för öppen källkod
+Pascha %@
+Skyddshelgon
+Bild på webben
+Platser
+Föregående dag
+Integritet
+Profeter
+Allmän helgdag
+Bara allmänna helgdagar
+Besläktad berättelse
+Reliker förvaras här
+Resultat: %lld
+Dagens helgon
+Helgon
+Dagens helgon
+Samma som enheten
+Samma tid
+Exempelpost. Den behöver fortfarande granskas historiskt.
+Skolhögtid
+Inställningar
+Gemensam högtid
+Gemensamma högtider
+Visa i Apple Kartor
+Källor
+Synaxari samlar inte in något.
+Synaxari är fri programvara. Du får använda, studera, dela och ändra den enligt GNU General Public License, version 3 eller senare.
+Synaxis
+Datumet beror på Pascha
+Bara kartan använder internet. Apple får då veta vilket område du tittar på.
+Berättelsen finns på grekiska och engelska.
+Tema
+Detta är ett urval av helgon och helgdagar, ännu inte hela kalendern.
+Urvalet har inget helgon för den här dagen ännu.
+I dag
+Dagens helgon och nästa firande.
+Överföring av reliker
+Typ
+När
+Var
+Var det firas
+Dina inställningar stannar på den här enheten.

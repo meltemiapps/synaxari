@@ -1,0 +1,109 @@
+Harta se încarcă de la Apple numai după ce o ceri. Linkurile se deschid în browserul tău.
+Despre
+Coasta Egee
+Toate
+Toți sfinții, locurile și sărbătorile sunt salvate în aplicație și funcționează offline.
+Buna Vestire
+Apostoli și evangheliști
+Versiunea aplicației
+Ierarhi și dascăli
+Născut aici
+Oraș bizantin
+Calendar
+Se sărbătorește astăzi
+Secolul %lld
+Secolul %lld î.Hr.
+Calendar bisericesc
+Sărbătoare bisericească
+Șterge filtrele
+În curând
+Însoțitori
+Țară
+Cipru
+Versiunea datelor
+Data
+Zi de comemorare
+Deșert și Țara Sfântă
+A murit aici
+Adormirea
+Intrarea în Biserică
+Întocmai cu Apostolii
+Familie
+Zi de prăznuire
+Film pe web
+După loc
+Vindecători
+Sărbători
+Cinstit aici
+Dacă lipsește limba dispozitivului
+Insulele Ionice
+Limbă
+Eliberare sau unire
+Viață și istorie
+Sfinți înrudiți
+A trăit aici
+Sărbători locale
+Hram local
+Aspect
+Multe țări
+Mucenicie
+Mucenici
+Călugări și călugărițe
+Lună
+Maica Domnului
+Muntele Athos
+Locul meu
+Onomastici
+Nume sau loc
+Zi națională
+Naștere
+Calendar nou (Grecia, Cipru)
+Ziua următoare
+Fără conturi, fără reclame, fără analize și fără urmărire.
+Încă nu există o imagine licențiată
+Niciunul
+Nu s-a găsit nimic. Încearcă mai puține filtre.
+Încă nu este nimic înregistrat pentru această zi.
+Calendar vechi (Muntele Athos, Ierusalim)
+Licență open source
+Paștile %@
+Sfânt ocrotitor
+Imagine pe web
+Locuri
+Ziua anterioară
+Confidențialitate
+Proroci
+Zi liberă oficială
+Doar zile libere oficiale
+Istorie înrudită
+Aici se păstrează moaștele
+Rezultate: %lld
+Sfântul zilei
+Sfinți
+Sfinții zilei
+Ca pe acest dispozitiv
+Aceeași epocă
+Intrare de probă. Are încă nevoie de o verificare istorică.
+Sărbătoare școlară
+Configurări
+Sărbătoare comună
+Sărbători comune
+Arată în Hărți Apple
+Surse
+Synaxari nu colectează nimic.
+Synaxari este software liber. Îl poți folosi, studia, distribui și modifica sub GNU General Public License, versiunea 3 sau ulterioară.
+Soborul
+Data depinde de Paști
+Harta este singura parte care folosește internetul. Apple primește atunci zona pe care o privești.
+Istoria este disponibilă în greacă și engleză.
+Temă
+Aceasta este o selecție de sfinți și sărbători, nu încă întregul calendar.
+Această selecție nu are încă un sfânt pentru această zi.
+Astăzi
+Sfântul de astăzi și următoarea sărbătoare.
+Aducerea moaștelor
+Tip
+Când
+Unde
+Unde se sărbătorește
+Configurările tale rămân pe acest dispozitiv.

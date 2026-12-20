@@ -1,0 +1,125 @@
+# id | kind | country | place | date | Greek | English | saint | source | public holiday
+new-year|religious|GR,CY|-|1-1|Πρωτοχρονιά, Αγίου Βασιλείου|New Year's Day, Saint Basil|basil|holidays|y
+theophany|religious|GR,CY|-|1-6|Άγια Θεοφάνια|Holy Theophany|-|holidays|y
+hierarchs-day|school|GR,CY|-|1-30|Τριών Ιεραρχών, γιορτή των γραμμάτων|Three Hierarchs, day of learning|three-hierarchs|holidays|n
+clean-monday|religious|GR,CY|-|P-48|Καθαρά Δευτέρα|Clean Monday|-|holidays|y
+gr-independence|national|GR|-|3-25|Ευαγγελισμός και Εθνική Εορτή|Annunciation and Independence Day|theotokos|holidays|y
+cy-march25|national|CY|-|3-25|Ευαγγελισμός και Ελληνική Εθνική Εορτή|Annunciation and Greek Independence Day|theotokos|holidays-cy|y
+cy-april1|national|CY|-|4-1|Εθνική Επέτειος της 1ης Απριλίου|Cyprus National Day (1 April 1955)|-|holidays-cy|y
+good-friday|religious|GR,CY|-|P-2|Μεγάλη Παρασκευή|Good Friday|-|holidays|y
+pascha|religious|GR,CY,BG,RO,RS,GE,UA,MK,MD,ME|-|P+0|Άγιο Πάσχα|Holy Pascha (Easter)|-|holidays|y
+bright-monday|religious|GR,CY|-|P+1|Δευτέρα του Πάσχα|Easter Monday|-|holidays|y
+holy-spirit|religious|GR,CY|-|P+50|Αγίου Πνεύματος|Monday of the Holy Spirit|-|holidays|y
+dormition|religious|GR,CY|-|8-15|Κοίμηση της Θεοτόκου|Dormition of the Theotokos|theotokos|holidays|y
+cy-independence|national|CY|-|10-1|Ημέρα Ανεξαρτησίας της Κύπρου|Cyprus Independence Day|-|holidays-cy|y
+ohi|national|GR,CY|-|10-28|Ημέρα του Όχι|Ohi Day|-|holidays|y
+christmas|religious|GR,CY|-|12-25|Χριστούγεννα|Christmas|-|holidays|y
+athens-patron|patron|GR|athens|10-3|Πολιούχος Αθηνών|Patron saint of Athens|dionysius-areopagite|el-patrons|n
+athens-liberation|liberation|GR|athens|10-12|Απελευθέρωση της Αθήνας (1944)|Liberation of Athens (1944)|-|https://en.wikipedia.org/wiki/Axis_occupation_of_Greece|n
+piraeus-patron|patron|GR|piraeus|12-12|Πολιούχος Πειραιά|Patron saint of Piraeus|spyridon|el-patrons|y
+thessaloniki-patron|patron|GR|thessaloniki|10-26|Πολιούχος και απελευθέρωση της Θεσσαλονίκης (1912)|Patron saint and liberation of Thessaloniki (1912)|demetrios|el-patrons|y
+patras-patron|patron|GR|patras|11-30|Πολιούχος Πάτρας|Patron saint of Patras|andrew|el-patrons|y
+corinth-patron|patron|GR|corinth|6-29|Πολιούχος Κορίνθου|Patron saint of Corinth|peter-paul|local-holidays|y
+heraklion-patron|patron|GR|heraklion|11-11|Πολιούχος Ηρακλείου|Patron saint of Heraklion|minas|el-patrons|y
+chania-patron|patron|GR|chania|11-21|Εισόδια της Θεοτόκου, πολιούχος Χανίων|Entrance of the Theotokos, patron of Chania|theotokos|local-holidays|y
+rethymno-patron|patron|GR|rethymno|12-4|Πολιούχος Ρεθύμνου|Patron saint of Rethymno|barbara|el-patrons|y
+rethymno-arkadi|memorial|GR|rethymno|11-8|Ολοκαύτωμα της Μονής Αρκαδίου (1866)|Holocaust of Arkadi Monastery (1866)|-|local-holidays|y
+crete-union|liberation|GR|crete|12-1|Ένωση της Κρήτης με την Ελλάδα (1913)|Union of Crete with Greece (1913)|-|https://en.wikipedia.org/wiki/Cretan_State|n
+sitia-patron|patron|GR|sitia|11-25|Πολιούχος Σητείας|Patron saint of Sitia|catherine|el-patrons|y
+larissa-patron|patron|GR|larissa|5-15|Πολιούχος Λάρισας|Patron saint of Larissa|achillios|el-patrons|y
+volos-patron|patron|GR|volos|12-6|Πολιούχος Βόλου|Patron saint of Volos|nicholas|el-patrons|y
+trikala-patron|patron|GR|trikala|9-15|Πολιούχος Τρικάλων|Patron saint of Trikala|bessarion|local-holidays|y
+lamia-patron|patron|GR|lamia|10-18|Πολιούχος Λαμίας|Patron saint of Lamia|luke|local-holidays|y
+ioannina-patron|patron|GR|ioannina|1-17|Πολιούχος Ιωαννίνων|Patron saint of Ioannina|george-ioannina|local-holidays|y
+ioannina-liberation|liberation|GR|ioannina|2-21|Απελευθέρωση των Ιωαννίνων (1913)|Liberation of Ioannina (1913)|-|local-holidays|y
+arta-patron|patron|GR|arta|3-11|Πολιούχος Άρτας|Patron saint of Arta|theodora-arta|local-holidays|y
+preveza-patron|patron|GR|preveza|2-10|Πολιούχος Πρέβεζας|Patron saint of Preveza|haralambos|local-holidays|y
+messolonghi-patron|patron|GR|messolonghi|12-12|Πολιούχος Μεσολογγίου|Patron saint of Messolonghi|spyridon|el-patrons|y
+messolonghi-exodus|memorial|GR|messolonghi|P-7|Έξοδος του Μεσολογγίου (1826), Κυριακή των Βαΐων|Exodus of Messolonghi (1826), Palm Sunday|-|https://en.wikipedia.org/wiki/Third_siege_of_Missolonghi|n
+pyrgos-patron|patron|GR|pyrgos|2-10|Πολιούχος Πύργου|Patron saint of Pyrgos|haralambos|local-holidays|y
+kalamata-patron|patron|GR|kalamata|2-2|Υπαπαντή, πολιούχος Καλαμάτας|Presentation of Christ, patron feast of Kalamata|-|el-patrons|y
+kalamata-liberation|liberation|GR|kalamata|3-23|Απελευθέρωση της Καλαμάτας (1821)|Liberation of Kalamata (1821)|-|https://en.wikipedia.org/wiki/Kalamata|n
+nafplio-patron|patron|GR|nafplio|2-1|Άγιος Αναστάσιος, πολιούχος Ναυπλίου|Saint Anastasios, patron of Nafplio|-|el-patrons|y
+nafplio-liberation|liberation|GR|nafplio|11-30|Άλωση του Παλαμηδίου (1822)|Capture of Palamidi fortress (1822)|-|local-holidays|y
+sparta-patron|patron|GR|sparta|11-26|Όσιος Νίκων, πολιούχος Σπάρτης|Saint Nikon, patron of Sparta|-|local-holidays|y
+thebes-patron|patron|GR|thebes|4-29|Άγιος Ιωάννης ο Καλοκτένης, πολιούχος Θήβας|Saint John Kaloktenis, patron of Thebes|-|local-holidays|y
+chalkida-patron|patron|GR|chalkida|7-26|Πολιούχος Χαλκίδας|Patron saint of Chalkida|paraskevi|local-holidays|y
+prokopi-feast|patron|GR|prokopi|5-27|Πανήγυρις στο Προκόπι|Pilgrimage feast at Prokopi|john-russian|https://en.wikipedia.org/wiki/John_the_Russian|n
+kavala-patron|patron|GR|kavala|6-29|Πολιούχος Καβάλας|Patron saint of Kavala|peter-paul|local-holidays|y
+drama-patron|patron|GR|drama|12-4|Πολιούχος Δράμας|Patron saint of Drama|barbara|el-patrons|y
+drama-liberation|liberation|GR|drama|7-1|Απελευθέρωση της Δράμας (1913)|Liberation of Drama (1913)|-|local-holidays|y
+serres-patron|patron|GR|serres|6-21|Άγιος Νικήτας, πολιούχος Σερρών|Saint Nikitas, patron of Serres|-|local-holidays|y
+serres-liberation|liberation|GR|serres|6-29|Απελευθέρωση των Σερρών (1913)|Liberation of Serres (1913)|-|local-holidays|y
+xanthi-patron|patron|GR|xanthi|6-24|Πολιούχος Ξάνθης|Patron saint of Xanthi|john-baptist|local-holidays|y
+xanthi-liberation|liberation|GR|xanthi|10-4|Απελευθέρωση της Ξάνθης (1919)|Liberation of Xanthi (1919)|-|local-holidays|y
+komotini-patron|patron|GR|komotini|7-26|Πολιούχος Κομοτηνής|Patron saint of Komotini|paraskevi|local-holidays|y
+komotini-liberation|liberation|GR|komotini|5-14|Απελευθέρωση της Κομοτηνής (1920)|Liberation of Komotini (1920)|-|local-holidays|y
+alexandroupoli-patron|patron|GR|alexandroupoli|12-6|Πολιούχος Αλεξανδρούπολης|Patron saint of Alexandroupoli|nicholas|el-patrons|y
+alexandroupoli-liberation|liberation|GR|alexandroupoli|5-14|Απελευθέρωση της Αλεξανδρούπολης (1920)|Liberation of Alexandroupoli (1920)|-|local-holidays|y
+veria-patron|patron|GR|veria|1-17|Όσιος Αντώνιος ο Νέος, πολιούχος Βέροιας|Saint Anthony the New, patron of Veria|-|el-patrons|y
+veria-liberation|liberation|GR|veria|10-16|Απελευθέρωση της Βέροιας (1912)|Liberation of Veria (1912)|-|local-holidays|y
+katerini-patron|patron|GR|katerini|11-25|Πολιούχος Κατερίνης|Patron saint of Katerini|catherine|el-patrons|y
+katerini-liberation|liberation|GR|katerini|10-16|Απελευθέρωση της Κατερίνης (1912)|Liberation of Katerini (1912)|-|local-holidays|y
+kozani-patron|patron|GR|kozani|12-6|Πολιούχος Κοζάνης|Patron saint of Kozani|nicholas|el-patrons|y
+kozani-liberation|liberation|GR|kozani|10-11|Απελευθέρωση της Κοζάνης (1912)|Liberation of Kozani (1912)|-|local-holidays|y
+kastoria-patron|patron|GR|kastoria|11-11|Πολιούχος Καστοριάς|Patron saint of Kastoria|minas|el-patrons|y
+florina-liberation|liberation|GR|florina|11-8|Απελευθέρωση της Φλώρινας (1912)|Liberation of Florina (1912)|-|local-holidays|y
+aegina-nektarios|patron|GR|aegina|11-9|Πανήγυρις του Αγίου Νεκταρίου|Feast of Saint Nektarios on Aegina|nektarios|https://en.wikipedia.org/wiki/Nectarios_of_Aegina|n
+paros-patron|patron|GR|paros|11-9|Πολιούχος Πάρου|Patron saint of Paros|theoktisti|local-holidays|y
+paros-dormition|patron|GR|paros|8-15|Πανήγυρις της Εκατονταπυλιανής|Feast of the Ekatontapyliani on Paros|theotokos|https://en.wikipedia.org/wiki/Dormition_of_the_Mother_of_God|n
+paros-arsenios|patron|GR|paros|8-18|Πανήγυρις του Οσίου Αρσενίου|Feast of Saint Arsenios on Paros|arsenios-paros|https://www.oca.org/saints/lives/2006/08/18/102338-venerable-arsenius-of-paros|n
+naxos-nikodemos|patron|GR|naxos|7-14|Πανήγυρις του Αγίου Νικοδήμου στη Νάξο|Feast of Saint Nikodemos on Naxos|nikodemos|https://en.wikipedia.org/wiki/Nicodemus_the_Hagiorite|n
+syros-patron|patron|GR|syros|12-6|Πολιούχος Ερμούπολης|Patron saint of Ermoupoli, Syros|nicholas|el-patrons|y
+tinos-finding|patron|GR|tinos|1-30|Εύρεση της εικόνας της Παναγίας της Τήνου|Finding of the icon of Panagia of Tinos|theotokos|local-holidays|y
+tinos-dormition|patron|GR|tinos|8-15|Προσκύνημα στην Ευαγγελίστρια της Τήνου|Pilgrimage to the Evangelistria of Tinos|theotokos|https://en.wikipedia.org/wiki/Our_Lady_of_Tinos|n
+santorini-patron|patron|GR|santorini|2-2|Υπαπαντή, πολιούχος Σαντορίνης|Presentation of Christ, patron feast of Santorini|-|local-holidays|y
+patmos-theologian|patron|GR|patmos|9-26|Πανήγυρις του Αγίου Ιωάννου του Θεολόγου|Feast of Saint John the Theologian on Patmos|john-theologian|https://en.wikipedia.org/wiki/John_the_Evangelist|n
+rhodes-patron|patron|GR|rhodes|11-14|Άγιος Κωνσταντίνος ο Υδραίος, πολιούχος Ρόδου|Saint Constantine of Hydra, patron of Rhodes|-|local-holidays|y
+dodecanese-union|liberation|GR|dodecanese|3-7|Ενσωμάτωση της Δωδεκανήσου (1948)|Union of the Dodecanese with Greece (1948)|-|https://en.wikipedia.org/wiki/Italian_Islands_of_the_Aegean|y
+lesbos-liberation|liberation|GR|lesbos|11-8|Απελευθέρωση της Λέσβου (1912)|Liberation of Lesbos (1912)|-|local-holidays|y
+lesbos-raphael|patron|GR|lesbos|P+2|Πανήγυρις στη Θερμή Λέσβου|Pilgrimage feast at Thermi, Lesbos|raphael-lesbos|https://el.wikipedia.org/wiki/Άγιοι_Ραφαήλ,_Νικόλαος_και_Ειρήνη|n
+chios-liberation|liberation|GR|chios|11-11|Απελευθέρωση της Χίου (1912)|Liberation of Chios (1912)|-|local-holidays|y
+samos-feast|patron|GR|samos|8-6|Μεταμόρφωση του Σωτήρος, γιορτή της Σάμου|Transfiguration of Christ, feast of Samos|-|local-holidays|y
+lemnos-liberation|liberation|GR|lemnos|10-8|Απελευθέρωση της Λήμνου (1912)|Liberation of Lemnos (1912)|-|local-holidays|y
+ionian-union|liberation|GR|ionian-islands|5-21|Ένωση των Επτανήσων με την Ελλάδα (1864)|Union of the Ionian Islands with Greece (1864)|-|local-holidays|y
+corfu-patron|patron|GR|corfu|12-12|Πολιούχος Κέρκυρας|Patron saint of Corfu|spyridon|el-patrons|y
+corfu-palm-sunday|patron|GR|corfu|P-7|Λιτανεία του Αγίου Σπυρίδωνα, Κυριακή των Βαΐων|Procession of Saint Spyridon, Palm Sunday|spyridon|https://en.wikipedia.org/wiki/Saint_Spyridon|n
+kefalonia-patron|patron|GR|kefalonia|10-20|Πολιούχος Κεφαλονιάς|Patron saint of Kefalonia|gerasimos|el-patrons|y
+kefalonia-august|patron|GR|kefalonia|8-16|Μνήμη του Αγίου Γερασίμου|Memorial of Saint Gerasimos|gerasimos|https://en.wikipedia.org/wiki/Gerasimus_of_Kefalonia|n
+zakynthos-patron|patron|GR|zakynthos|8-24|Πολιούχος Ζακύνθου, θερινή πανήγυρις|Patron saint of Zakynthos, summer feast|dionysios-zakynthos|local-holidays|y
+zakynthos-december|patron|GR|zakynthos|12-17|Κοίμηση του Αγίου Διονυσίου, πολιούχου Ζακύνθου|Repose of Saint Dionysios, patron of Zakynthos|dionysios-zakynthos|el-patrons|y
+athos-dormition|religious|GR|athos|8-28|Κοίμηση της Θεοτόκου με το παλαιό ημερολόγιο|Dormition of the Theotokos by the old calendar|theotokos|https://en.wikipedia.org/wiki/Dormition_of_the_Mother_of_God|n
+salamis-barnabas|patron|CY|salamis|6-11|Ιδρυτής της Εκκλησίας της Κύπρου|Founder of the Church of Cyprus|barnabas|https://en.wikipedia.org/wiki/Barnabas|n
+larnaca-lazarus|patron|CY|larnaca|P-8|Σάββατο του Λαζάρου στη Λάρνακα|Lazarus Saturday in Larnaca|lazarus|https://en.wikipedia.org/wiki/Church_of_Saint_Lazarus,_Larnaca|n
+larnaca-kataklysmos|local|CY|larnaca|P+50|Κατακλυσμός στη Λάρνακα|Kataklysmos, Festival of the Flood in Larnaca|-|holidays-cy|y
+morphou-mamas|patron|CY|morphou|9-2|Άγιος Μάμας, πολιούχος Μόρφου|Saint Mamas, patron of Morphou|mamas|https://en.wikipedia.org/wiki/Mammes_of_Caesarea|n
+paphos-neophytos|patron|CY|paphos|1-24|Πανήγυρις στην Εγκλείστρα του Αγίου Νεοφύτου|Feast at the Enkleistra of Saint Neophytos|neophytos|https://el.wikipedia.org/wiki/Νεόφυτος_Κύπρου|n
+paphos-peter-paul|patron|CY|paphos|6-29|Αποστόλων Πέτρου και Παύλου στην Πάφο|Feast of the Apostles Peter and Paul in Paphos|peter-paul|https://en.wikipedia.org/wiki/Saint_Peter|n
+trimythous-spyridon|patron|CY|trimythous|12-12|Πανήγυρις στην Τρεμετουσιά|Feast of Saint Spyridon at Tremetousia|spyridon|https://en.wikipedia.org/wiki/Saint_Spyridon|n
+istanbul-andrew|patron|TR|constantinople|11-30|Θρονική εορτή του Οικουμενικού Πατριαρχείου|Thronal feast of the Ecumenical Patriarchate|andrew|https://en.wikipedia.org/wiki/Andrew_the_Apostle|n
+sinai-catherine|patron|EG|sinai|12-8|Αγία Αικατερίνη στο Σινά, παλαιό ημερολόγιο|Saint Catherine at Sinai, old calendar|catherine|https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery|n
+bari-nicholas|patron|IT|bari|5-9|Μετακομιδή των λειψάνων του Αγίου Νικολάου στο Μπάρι|Arrival of the relics of Saint Nicholas in Bari|nicholas|https://en.wikipedia.org/wiki/Saint_Nicholas|n
+tarpon-epiphany|religious|US|tarpon-springs|1-6|Κατάδυση του Σταυρού στο Τάρπον Σπρινγκς|Epiphany cross dive at Tarpon Springs|-|https://en.wikipedia.org/wiki/Tarpon_Springs,_Florida|n
+ge-george-autumn|patron|GE|-|11-23|Γκιοργκόμπα, Αγίου Γεωργίου στη Γεωργία|Giorgoba, Saint George's Day in Georgia|george|https://en.wikipedia.org/wiki/Public_holidays_in_Georgia_(country)|y
+bg-george|patron|BG|-|5-6|Αγίου Γεωργίου και ημέρα του βουλγαρικού στρατού|Saint George's Day and Bulgarian Army Day|george|https://en.wikipedia.org/wiki/Public_holidays_in_Bulgaria|y
+bg-cyril|patron|BG|-|5-24|Κυρίλλου και Μεθοδίου, ημέρα των γραμμάτων|Cyril and Methodius, day of letters|cyril-methodius|https://en.wikipedia.org/wiki/Public_holidays_in_Bulgaria|y
+cz-cyril|patron|CZ|-|7-5|Κυρίλλου και Μεθοδίου στην Τσεχία|Saints Cyril and Methodius Day in Czechia|cyril-methodius|https://en.wikipedia.org/wiki/Public_holidays_in_the_Czech_Republic|y
+sk-cyril|patron|SK|-|7-5|Κυρίλλου και Μεθοδίου στη Σλοβακία|Saints Cyril and Methodius Day in Slovakia|cyril-methodius|https://en.wikipedia.org/wiki/Public_holidays_in_Slovakia|y
+ro-andrew|patron|RO|-|11-30|Απόστολος Ανδρέας, προστάτης της Ρουμανίας|Saint Andrew, patron of Romania|andrew|https://en.wikipedia.org/wiki/Public_holidays_in_Romania|y
+gb-george|patron|GB|-|4-23|Αγίου Γεωργίου στην Αγγλία|Saint George's Day in England|george|https://en.wikipedia.org/wiki/Saint_George%27s_Day|n
+gb-andrew|patron|GB|-|11-30|Αγίου Ανδρέα στη Σκωτία|Saint Andrew's Day in Scotland|andrew|https://en.wikipedia.org/wiki/Saint_Andrew%27s_Day|y
+bg-national|national|BG|-|3-3|Εθνική Εορτή της Βουλγαρίας|Liberation Day of Bulgaria|-|national-days|y
+ro-national|national|RO|-|12-1|Εθνική Εορτή της Ρουμανίας|National Day of Romania|-|national-days|y
+rs-national|national|RS|-|2-15|Εθνική Εορτή της Σερβίας|Statehood Day of Serbia|-|national-days|y
+ge-national|national|GE|-|5-26|Ημέρα Ανεξαρτησίας της Γεωργίας|Independence Day of Georgia|-|national-days|y
+ua-national|national|UA|-|8-24|Ημέρα Ανεξαρτησίας της Ουκρανίας|Independence Day of Ukraine|-|national-days|y
+al-national|national|AL|-|11-28|Ημέρα Ανεξαρτησίας της Αλβανίας|Independence Day of Albania|-|national-days|y
+it-national|national|IT|-|6-2|Εθνική Εορτή της Ιταλίας|Republic Day of Italy|-|https://en.wikipedia.org/wiki/Festa_della_Repubblica|y
+fr-national|national|FR|-|7-14|Εθνική Εορτή της Γαλλίας|National Day of France|-|national-days|y
+de-national|national|DE|-|10-3|Ημέρα της Γερμανικής Ενότητας|German Unity Day|-|national-days|y
+be-national|national|BE|-|7-21|Εθνική Εορτή του Βελγίου|National Day of Belgium|-|national-days|y
+us-national|national|US|-|7-4|Ημέρα Ανεξαρτησίας των ΗΠΑ|Independence Day of the United States|-|national-days|y
+ca-national|national|CA|-|7-1|Ημέρα του Καναδά|Canada Day|-|national-days|y
+au-national|national|AU|-|1-26|Ημέρα της Αυστραλίας|Australia Day|-|national-days|y
+eg-national|national|EG|-|7-23|Εθνική Εορτή της Αιγύπτου|Revolution Day of Egypt|-|national-days|y
+za-national|national|ZA|-|4-27|Ημέρα Ελευθερίας της Νότιας Αφρικής|Freedom Day of South Africa|-|national-days|y

@@ -1,0 +1,109 @@
+Une carte n'est chargée depuis Apple que si vous la demandez. Les liens s'ouvrent dans votre navigateur.
+À propos
+Côte égéenne
+Tous
+Tous les saints, lieux et fêtes sont enregistrés dans l'app et fonctionnent hors ligne.
+Annonciation
+Apôtres et évangélistes
+Version de l'app
+Évêques et docteurs
+Né ici
+Ville byzantine
+Calendrier
+Célébré aujourd'hui
+Siècle : %lld
+Siècle : %lld av. J.-C.
+Calendrier de l'Église
+Fête de l'Église
+Effacer les filtres
+À venir
+Compagnons
+Pays
+Chypre
+Version des données
+Date
+Jour du souvenir
+Désert et Terre sainte
+Mort ici
+Dormition
+Entrée au Temple
+Égaux aux apôtres
+Famille
+Jour de fête
+Film sur le Web
+Selon le lieu
+Guérisseurs
+Fêtes
+Honoré ici
+Si la langue de l'appareil n'est pas proposée
+Îles Ioniennes
+Langue
+Libération ou union
+Vie et histoire
+Saints liés
+A vécu ici
+Célébrations locales
+Fête locale
+Apparence
+Plusieurs pays
+Martyre
+Martyrs
+Moines et moniales
+Mois
+Mère de Dieu
+Mont Athos
+Mon lieu
+Fêtes des prénoms
+Nom ou lieu
+Fête nationale
+Nativité
+Nouveau calendrier (Grèce, Chypre)
+Jour suivant
+Aucun compte, aucune publicité, aucune analyse et aucun suivi.
+Pas encore d'image sous licence
+Aucun
+Aucun résultat. Essayez avec moins de filtres.
+Rien n'est encore enregistré pour ce jour.
+Ancien calendrier (mont Athos, Jérusalem)
+Licence open source
+Pâques %@
+Saint patron
+Image sur le Web
+Lieux
+Jour précédent
+Confidentialité
+Prophètes
+Jour férié
+Jours fériés uniquement
+Histoire liée
+Reliques conservées ici
+Résultats : %lld
+Saint du jour
+Saints
+Saints du jour
+Comme cet appareil
+Même époque
+Entrée d'exemple. Elle doit encore être vérifiée par un historien.
+Fête des écoles
+Réglages
+Fête commune
+Fêtes communes
+Afficher dans Apple Plans
+Sources
+Synaxari ne collecte rien.
+Synaxari est un logiciel libre. Vous pouvez l'utiliser, l'étudier, le partager et le modifier selon la GNU General Public License, version 3 ou ultérieure.
+Synaxe
+La date dépend de Pâques
+Seule la carte utilise Internet. Apple reçoit alors la zone que vous regardez.
+L'histoire est disponible en grec et en anglais.
+Thème
+Ceci est un échantillon de saints et de fêtes, pas encore le calendrier complet.
+Cet échantillon n'a pas encore de saint pour ce jour.
+Aujourd'hui
+Le saint du jour et la prochaine célébration.
+Translation des reliques
+Type
+Quand
+Où
+Où on le célèbre
+Vos réglages restent sur cet appareil.

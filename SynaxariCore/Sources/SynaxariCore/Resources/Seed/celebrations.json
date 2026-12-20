@@ -1,0 +1,2520 @@
+[
+ {
+  "id": "new-year",
+  "kind": "religious",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "name": {
+   "el": "Πρωτοχρονιά, Αγίου Βασιλείου",
+   "en": "New Year's Day, Saint Basil"
+  },
+  "date": {
+   "month": 1,
+   "day": 1
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ],
+  "saint": "basil"
+ },
+ {
+  "id": "theophany",
+  "kind": "religious",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "name": {
+   "el": "Άγια Θεοφάνια",
+   "en": "Holy Theophany"
+  },
+  "date": {
+   "month": 1,
+   "day": 6
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ]
+ },
+ {
+  "id": "hierarchs-day",
+  "kind": "school",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "name": {
+   "el": "Τριών Ιεραρχών, γιορτή των γραμμάτων",
+   "en": "Three Hierarchs, day of learning"
+  },
+  "date": {
+   "month": 1,
+   "day": 30
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ],
+  "saint": "three-hierarchs"
+ },
+ {
+  "id": "clean-monday",
+  "kind": "religious",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "name": {
+   "el": "Καθαρά Δευτέρα",
+   "en": "Clean Monday"
+  },
+  "date": {
+   "pascha": -48
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ]
+ },
+ {
+  "id": "gr-independence",
+  "kind": "national",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Ευαγγελισμός και Εθνική Εορτή",
+   "en": "Annunciation and Independence Day"
+  },
+  "date": {
+   "month": 3,
+   "day": 25
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ],
+  "saint": "theotokos"
+ },
+ {
+  "id": "cy-march25",
+  "kind": "national",
+  "countries": [
+   "CY"
+  ],
+  "name": {
+   "el": "Ευαγγελισμός και Ελληνική Εθνική Εορτή",
+   "en": "Annunciation and Greek Independence Day"
+  },
+  "date": {
+   "month": 3,
+   "day": 25
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Cyprus"
+  ],
+  "saint": "theotokos"
+ },
+ {
+  "id": "cy-april1",
+  "kind": "national",
+  "countries": [
+   "CY"
+  ],
+  "name": {
+   "el": "Εθνική Επέτειος της 1ης Απριλίου",
+   "en": "Cyprus National Day (1 April 1955)"
+  },
+  "date": {
+   "month": 4,
+   "day": 1
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Cyprus"
+  ]
+ },
+ {
+  "id": "good-friday",
+  "kind": "religious",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "name": {
+   "el": "Μεγάλη Παρασκευή",
+   "en": "Good Friday"
+  },
+  "date": {
+   "pascha": -2
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ]
+ },
+ {
+  "id": "pascha",
+  "kind": "religious",
+  "countries": [
+   "GR",
+   "CY",
+   "BG",
+   "RO",
+   "RS",
+   "GE",
+   "UA",
+   "MK",
+   "MD",
+   "ME"
+  ],
+  "name": {
+   "el": "Άγιο Πάσχα",
+   "en": "Holy Pascha (Easter)"
+  },
+  "date": {
+   "pascha": 0
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ]
+ },
+ {
+  "id": "bright-monday",
+  "kind": "religious",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "name": {
+   "el": "Δευτέρα του Πάσχα",
+   "en": "Easter Monday"
+  },
+  "date": {
+   "pascha": 1
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ]
+ },
+ {
+  "id": "holy-spirit",
+  "kind": "religious",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "name": {
+   "el": "Αγίου Πνεύματος",
+   "en": "Monday of the Holy Spirit"
+  },
+  "date": {
+   "pascha": 50
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ]
+ },
+ {
+  "id": "dormition",
+  "kind": "religious",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "name": {
+   "el": "Κοίμηση της Θεοτόκου",
+   "en": "Dormition of the Theotokos"
+  },
+  "date": {
+   "month": 8,
+   "day": 15
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ],
+  "saint": "theotokos"
+ },
+ {
+  "id": "cy-independence",
+  "kind": "national",
+  "countries": [
+   "CY"
+  ],
+  "name": {
+   "el": "Ημέρα Ανεξαρτησίας της Κύπρου",
+   "en": "Cyprus Independence Day"
+  },
+  "date": {
+   "month": 10,
+   "day": 1
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Cyprus"
+  ]
+ },
+ {
+  "id": "ohi",
+  "kind": "national",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "name": {
+   "el": "Ημέρα του Όχι",
+   "en": "Ohi Day"
+  },
+  "date": {
+   "month": 10,
+   "day": 28
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ]
+ },
+ {
+  "id": "christmas",
+  "kind": "religious",
+  "countries": [
+   "GR",
+   "CY"
+  ],
+  "name": {
+   "el": "Χριστούγεννα",
+   "en": "Christmas"
+  },
+  "date": {
+   "month": 12,
+   "day": 25
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Greece"
+  ]
+ },
+ {
+  "id": "athens-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Αθηνών",
+   "en": "Patron saint of Athens"
+  },
+  "date": {
+   "month": 10,
+   "day": 3
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "athens",
+  "saint": "dionysius-areopagite"
+ },
+ {
+  "id": "athens-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Αθήνας (1944)",
+   "en": "Liberation of Athens (1944)"
+  },
+  "date": {
+   "month": 10,
+   "day": 12
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Axis_occupation_of_Greece"
+  ],
+  "place": "athens"
+ },
+ {
+  "id": "piraeus-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Πειραιά",
+   "en": "Patron saint of Piraeus"
+  },
+  "date": {
+   "month": 12,
+   "day": 12
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "piraeus",
+  "saint": "spyridon"
+ },
+ {
+  "id": "thessaloniki-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος και απελευθέρωση της Θεσσαλονίκης (1912)",
+   "en": "Patron saint and liberation of Thessaloniki (1912)"
+  },
+  "date": {
+   "month": 10,
+   "day": 26
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "thessaloniki",
+  "saint": "demetrios"
+ },
+ {
+  "id": "patras-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Πάτρας",
+   "en": "Patron saint of Patras"
+  },
+  "date": {
+   "month": 11,
+   "day": 30
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "patras",
+  "saint": "andrew"
+ },
+ {
+  "id": "corinth-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Κορίνθου",
+   "en": "Patron saint of Corinth"
+  },
+  "date": {
+   "month": 6,
+   "day": 29
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "corinth",
+  "saint": "peter-paul"
+ },
+ {
+  "id": "heraklion-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Ηρακλείου",
+   "en": "Patron saint of Heraklion"
+  },
+  "date": {
+   "month": 11,
+   "day": 11
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "heraklion",
+  "saint": "minas"
+ },
+ {
+  "id": "chania-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Εισόδια της Θεοτόκου, πολιούχος Χανίων",
+   "en": "Entrance of the Theotokos, patron of Chania"
+  },
+  "date": {
+   "month": 11,
+   "day": 21
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "chania",
+  "saint": "theotokos"
+ },
+ {
+  "id": "rethymno-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Ρεθύμνου",
+   "en": "Patron saint of Rethymno"
+  },
+  "date": {
+   "month": 12,
+   "day": 4
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "rethymno",
+  "saint": "barbara"
+ },
+ {
+  "id": "rethymno-arkadi",
+  "kind": "memorial",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Ολοκαύτωμα της Μονής Αρκαδίου (1866)",
+   "en": "Holocaust of Arkadi Monastery (1866)"
+  },
+  "date": {
+   "month": 11,
+   "day": 8
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "rethymno"
+ },
+ {
+  "id": "crete-union",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Ένωση της Κρήτης με την Ελλάδα (1913)",
+   "en": "Union of Crete with Greece (1913)"
+  },
+  "date": {
+   "month": 12,
+   "day": 1
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cretan_State"
+  ],
+  "place": "crete"
+ },
+ {
+  "id": "sitia-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Σητείας",
+   "en": "Patron saint of Sitia"
+  },
+  "date": {
+   "month": 11,
+   "day": 25
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "sitia",
+  "saint": "catherine"
+ },
+ {
+  "id": "larissa-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Λάρισας",
+   "en": "Patron saint of Larissa"
+  },
+  "date": {
+   "month": 5,
+   "day": 15
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "larissa",
+  "saint": "achillios"
+ },
+ {
+  "id": "volos-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Βόλου",
+   "en": "Patron saint of Volos"
+  },
+  "date": {
+   "month": 12,
+   "day": 6
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "volos",
+  "saint": "nicholas"
+ },
+ {
+  "id": "trikala-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Τρικάλων",
+   "en": "Patron saint of Trikala"
+  },
+  "date": {
+   "month": 9,
+   "day": 15
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "trikala",
+  "saint": "bessarion"
+ },
+ {
+  "id": "lamia-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Λαμίας",
+   "en": "Patron saint of Lamia"
+  },
+  "date": {
+   "month": 10,
+   "day": 18
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "lamia",
+  "saint": "luke"
+ },
+ {
+  "id": "ioannina-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Ιωαννίνων",
+   "en": "Patron saint of Ioannina"
+  },
+  "date": {
+   "month": 1,
+   "day": 17
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "ioannina",
+  "saint": "george-ioannina"
+ },
+ {
+  "id": "ioannina-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση των Ιωαννίνων (1913)",
+   "en": "Liberation of Ioannina (1913)"
+  },
+  "date": {
+   "month": 2,
+   "day": 21
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "ioannina"
+ },
+ {
+  "id": "arta-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Άρτας",
+   "en": "Patron saint of Arta"
+  },
+  "date": {
+   "month": 3,
+   "day": 11
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "arta",
+  "saint": "theodora-arta"
+ },
+ {
+  "id": "preveza-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Πρέβεζας",
+   "en": "Patron saint of Preveza"
+  },
+  "date": {
+   "month": 2,
+   "day": 10
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "preveza",
+  "saint": "haralambos"
+ },
+ {
+  "id": "messolonghi-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Μεσολογγίου",
+   "en": "Patron saint of Messolonghi"
+  },
+  "date": {
+   "month": 12,
+   "day": 12
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "messolonghi",
+  "saint": "spyridon"
+ },
+ {
+  "id": "messolonghi-exodus",
+  "kind": "memorial",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Έξοδος του Μεσολογγίου (1826), Κυριακή των Βαΐων",
+   "en": "Exodus of Messolonghi (1826), Palm Sunday"
+  },
+  "date": {
+   "pascha": -7
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Third_siege_of_Missolonghi"
+  ],
+  "place": "messolonghi"
+ },
+ {
+  "id": "pyrgos-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Πύργου",
+   "en": "Patron saint of Pyrgos"
+  },
+  "date": {
+   "month": 2,
+   "day": 10
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "pyrgos",
+  "saint": "haralambos"
+ },
+ {
+  "id": "kalamata-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Υπαπαντή, πολιούχος Καλαμάτας",
+   "en": "Presentation of Christ, patron feast of Kalamata"
+  },
+  "date": {
+   "month": 2,
+   "day": 2
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "kalamata"
+ },
+ {
+  "id": "kalamata-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Καλαμάτας (1821)",
+   "en": "Liberation of Kalamata (1821)"
+  },
+  "date": {
+   "month": 3,
+   "day": 23
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kalamata"
+  ],
+  "place": "kalamata"
+ },
+ {
+  "id": "nafplio-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Άγιος Αναστάσιος, πολιούχος Ναυπλίου",
+   "en": "Saint Anastasios, patron of Nafplio"
+  },
+  "date": {
+   "month": 2,
+   "day": 1
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "nafplio"
+ },
+ {
+  "id": "nafplio-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Άλωση του Παλαμηδίου (1822)",
+   "en": "Capture of Palamidi fortress (1822)"
+  },
+  "date": {
+   "month": 11,
+   "day": 30
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "nafplio"
+ },
+ {
+  "id": "sparta-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Όσιος Νίκων, πολιούχος Σπάρτης",
+   "en": "Saint Nikon, patron of Sparta"
+  },
+  "date": {
+   "month": 11,
+   "day": 26
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "sparta"
+ },
+ {
+  "id": "thebes-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Άγιος Ιωάννης ο Καλοκτένης, πολιούχος Θήβας",
+   "en": "Saint John Kaloktenis, patron of Thebes"
+  },
+  "date": {
+   "month": 4,
+   "day": 29
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "thebes"
+ },
+ {
+  "id": "chalkida-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Χαλκίδας",
+   "en": "Patron saint of Chalkida"
+  },
+  "date": {
+   "month": 7,
+   "day": 26
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "chalkida",
+  "saint": "paraskevi"
+ },
+ {
+  "id": "prokopi-feast",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πανήγυρις στο Προκόπι",
+   "en": "Pilgrimage feast at Prokopi"
+  },
+  "date": {
+   "month": 5,
+   "day": 27
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_the_Russian"
+  ],
+  "place": "prokopi",
+  "saint": "john-russian"
+ },
+ {
+  "id": "kavala-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Καβάλας",
+   "en": "Patron saint of Kavala"
+  },
+  "date": {
+   "month": 6,
+   "day": 29
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "kavala",
+  "saint": "peter-paul"
+ },
+ {
+  "id": "drama-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Δράμας",
+   "en": "Patron saint of Drama"
+  },
+  "date": {
+   "month": 12,
+   "day": 4
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "drama",
+  "saint": "barbara"
+ },
+ {
+  "id": "drama-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Δράμας (1913)",
+   "en": "Liberation of Drama (1913)"
+  },
+  "date": {
+   "month": 7,
+   "day": 1
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "drama"
+ },
+ {
+  "id": "serres-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Άγιος Νικήτας, πολιούχος Σερρών",
+   "en": "Saint Nikitas, patron of Serres"
+  },
+  "date": {
+   "month": 6,
+   "day": 21
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "serres"
+ },
+ {
+  "id": "serres-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση των Σερρών (1913)",
+   "en": "Liberation of Serres (1913)"
+  },
+  "date": {
+   "month": 6,
+   "day": 29
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "serres"
+ },
+ {
+  "id": "xanthi-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Ξάνθης",
+   "en": "Patron saint of Xanthi"
+  },
+  "date": {
+   "month": 6,
+   "day": 24
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "xanthi",
+  "saint": "john-baptist"
+ },
+ {
+  "id": "xanthi-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Ξάνθης (1919)",
+   "en": "Liberation of Xanthi (1919)"
+  },
+  "date": {
+   "month": 10,
+   "day": 4
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "xanthi"
+ },
+ {
+  "id": "komotini-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Κομοτηνής",
+   "en": "Patron saint of Komotini"
+  },
+  "date": {
+   "month": 7,
+   "day": 26
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "komotini",
+  "saint": "paraskevi"
+ },
+ {
+  "id": "komotini-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Κομοτηνής (1920)",
+   "en": "Liberation of Komotini (1920)"
+  },
+  "date": {
+   "month": 5,
+   "day": 14
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "komotini"
+ },
+ {
+  "id": "alexandroupoli-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Αλεξανδρούπολης",
+   "en": "Patron saint of Alexandroupoli"
+  },
+  "date": {
+   "month": 12,
+   "day": 6
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "alexandroupoli",
+  "saint": "nicholas"
+ },
+ {
+  "id": "alexandroupoli-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Αλεξανδρούπολης (1920)",
+   "en": "Liberation of Alexandroupoli (1920)"
+  },
+  "date": {
+   "month": 5,
+   "day": 14
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "alexandroupoli"
+ },
+ {
+  "id": "veria-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Όσιος Αντώνιος ο Νέος, πολιούχος Βέροιας",
+   "en": "Saint Anthony the New, patron of Veria"
+  },
+  "date": {
+   "month": 1,
+   "day": 17
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "veria"
+ },
+ {
+  "id": "veria-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Βέροιας (1912)",
+   "en": "Liberation of Veria (1912)"
+  },
+  "date": {
+   "month": 10,
+   "day": 16
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "veria"
+ },
+ {
+  "id": "katerini-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Κατερίνης",
+   "en": "Patron saint of Katerini"
+  },
+  "date": {
+   "month": 11,
+   "day": 25
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "katerini",
+  "saint": "catherine"
+ },
+ {
+  "id": "katerini-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Κατερίνης (1912)",
+   "en": "Liberation of Katerini (1912)"
+  },
+  "date": {
+   "month": 10,
+   "day": 16
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "katerini"
+ },
+ {
+  "id": "kozani-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Κοζάνης",
+   "en": "Patron saint of Kozani"
+  },
+  "date": {
+   "month": 12,
+   "day": 6
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "kozani",
+  "saint": "nicholas"
+ },
+ {
+  "id": "kozani-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Κοζάνης (1912)",
+   "en": "Liberation of Kozani (1912)"
+  },
+  "date": {
+   "month": 10,
+   "day": 11
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "kozani"
+ },
+ {
+  "id": "kastoria-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Καστοριάς",
+   "en": "Patron saint of Kastoria"
+  },
+  "date": {
+   "month": 11,
+   "day": 11
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "kastoria",
+  "saint": "minas"
+ },
+ {
+  "id": "florina-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Φλώρινας (1912)",
+   "en": "Liberation of Florina (1912)"
+  },
+  "date": {
+   "month": 11,
+   "day": 8
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "florina"
+ },
+ {
+  "id": "aegina-nektarios",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πανήγυρις του Αγίου Νεκταρίου",
+   "en": "Feast of Saint Nektarios on Aegina"
+  },
+  "date": {
+   "month": 11,
+   "day": 9
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nectarios_of_Aegina"
+  ],
+  "place": "aegina",
+  "saint": "nektarios"
+ },
+ {
+  "id": "paros-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Πάρου",
+   "en": "Patron saint of Paros"
+  },
+  "date": {
+   "month": 11,
+   "day": 9
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "paros",
+  "saint": "theoktisti"
+ },
+ {
+  "id": "paros-dormition",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πανήγυρις της Εκατονταπυλιανής",
+   "en": "Feast of the Ekatontapyliani on Paros"
+  },
+  "date": {
+   "month": 8,
+   "day": 15
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dormition_of_the_Mother_of_God"
+  ],
+  "place": "paros",
+  "saint": "theotokos"
+ },
+ {
+  "id": "paros-arsenios",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πανήγυρις του Οσίου Αρσενίου",
+   "en": "Feast of Saint Arsenios on Paros"
+  },
+  "date": {
+   "month": 8,
+   "day": 18
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://www.oca.org/saints/lives/2006/08/18/102338-venerable-arsenius-of-paros"
+  ],
+  "place": "paros",
+  "saint": "arsenios-paros"
+ },
+ {
+  "id": "naxos-nikodemos",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πανήγυρις του Αγίου Νικοδήμου στη Νάξο",
+   "en": "Feast of Saint Nikodemos on Naxos"
+  },
+  "date": {
+   "month": 7,
+   "day": 14
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nicodemus_the_Hagiorite"
+  ],
+  "place": "naxos",
+  "saint": "nikodemos"
+ },
+ {
+  "id": "syros-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Ερμούπολης",
+   "en": "Patron saint of Ermoupoli, Syros"
+  },
+  "date": {
+   "month": 12,
+   "day": 6
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "syros",
+  "saint": "nicholas"
+ },
+ {
+  "id": "tinos-finding",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Εύρεση της εικόνας της Παναγίας της Τήνου",
+   "en": "Finding of the icon of Panagia of Tinos"
+  },
+  "date": {
+   "month": 1,
+   "day": 30
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "tinos",
+  "saint": "theotokos"
+ },
+ {
+  "id": "tinos-dormition",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Προσκύνημα στην Ευαγγελίστρια της Τήνου",
+   "en": "Pilgrimage to the Evangelistria of Tinos"
+  },
+  "date": {
+   "month": 8,
+   "day": 15
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Our_Lady_of_Tinos"
+  ],
+  "place": "tinos",
+  "saint": "theotokos"
+ },
+ {
+  "id": "santorini-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Υπαπαντή, πολιούχος Σαντορίνης",
+   "en": "Presentation of Christ, patron feast of Santorini"
+  },
+  "date": {
+   "month": 2,
+   "day": 2
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "santorini"
+ },
+ {
+  "id": "patmos-theologian",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πανήγυρις του Αγίου Ιωάννου του Θεολόγου",
+   "en": "Feast of Saint John the Theologian on Patmos"
+  },
+  "date": {
+   "month": 9,
+   "day": 26
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_the_Evangelist"
+  ],
+  "place": "patmos",
+  "saint": "john-theologian"
+ },
+ {
+  "id": "rhodes-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Άγιος Κωνσταντίνος ο Υδραίος, πολιούχος Ρόδου",
+   "en": "Saint Constantine of Hydra, patron of Rhodes"
+  },
+  "date": {
+   "month": 11,
+   "day": 14
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "rhodes"
+ },
+ {
+  "id": "dodecanese-union",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Ενσωμάτωση της Δωδεκανήσου (1948)",
+   "en": "Union of the Dodecanese with Greece (1948)"
+  },
+  "date": {
+   "month": 3,
+   "day": 7
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Italian_Islands_of_the_Aegean"
+  ],
+  "place": "dodecanese"
+ },
+ {
+  "id": "lesbos-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Λέσβου (1912)",
+   "en": "Liberation of Lesbos (1912)"
+  },
+  "date": {
+   "month": 11,
+   "day": 8
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "lesbos"
+ },
+ {
+  "id": "lesbos-raphael",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πανήγυρις στη Θερμή Λέσβου",
+   "en": "Pilgrimage feast at Thermi, Lesbos"
+  },
+  "date": {
+   "pascha": 2
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CE%B9_%CE%A1%CE%B1%CF%86%CE%B1%CE%AE%CE%BB,_%CE%9D%CE%B9%CE%BA%CF%8C%CE%BB%CE%B1%CE%BF%CF%82_%CE%BA%CE%B1%CE%B9_%CE%95%CE%B9%CF%81%CE%AE%CE%BD%CE%B7"
+  ],
+  "place": "lesbos",
+  "saint": "raphael-lesbos"
+ },
+ {
+  "id": "chios-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Χίου (1912)",
+   "en": "Liberation of Chios (1912)"
+  },
+  "date": {
+   "month": 11,
+   "day": 11
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "chios"
+ },
+ {
+  "id": "samos-feast",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Μεταμόρφωση του Σωτήρος, γιορτή της Σάμου",
+   "en": "Transfiguration of Christ, feast of Samos"
+  },
+  "date": {
+   "month": 8,
+   "day": 6
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "samos"
+ },
+ {
+  "id": "lemnos-liberation",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Απελευθέρωση της Λήμνου (1912)",
+   "en": "Liberation of Lemnos (1912)"
+  },
+  "date": {
+   "month": 10,
+   "day": 8
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "lemnos"
+ },
+ {
+  "id": "ionian-union",
+  "kind": "liberation",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Ένωση των Επτανήσων με την Ελλάδα (1864)",
+   "en": "Union of the Ionian Islands with Greece (1864)"
+  },
+  "date": {
+   "month": 5,
+   "day": 21
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "ionian-islands"
+ },
+ {
+  "id": "corfu-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Κέρκυρας",
+   "en": "Patron saint of Corfu"
+  },
+  "date": {
+   "month": 12,
+   "day": 12
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "corfu",
+  "saint": "spyridon"
+ },
+ {
+  "id": "corfu-palm-sunday",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Λιτανεία του Αγίου Σπυρίδωνα, Κυριακή των Βαΐων",
+   "en": "Procession of Saint Spyridon, Palm Sunday"
+  },
+  "date": {
+   "pascha": -7
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Spyridon"
+  ],
+  "place": "corfu",
+  "saint": "spyridon"
+ },
+ {
+  "id": "kefalonia-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Κεφαλονιάς",
+   "en": "Patron saint of Kefalonia"
+  },
+  "date": {
+   "month": 10,
+   "day": 20
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "kefalonia",
+  "saint": "gerasimos"
+ },
+ {
+  "id": "kefalonia-august",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Μνήμη του Αγίου Γερασίμου",
+   "en": "Memorial of Saint Gerasimos"
+  },
+  "date": {
+   "month": 8,
+   "day": 16
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gerasimus_of_Kefalonia"
+  ],
+  "place": "kefalonia",
+  "saint": "gerasimos"
+ },
+ {
+  "id": "zakynthos-patron",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Πολιούχος Ζακύνθου, θερινή πανήγυρις",
+   "en": "Patron saint of Zakynthos, summer feast"
+  },
+  "date": {
+   "month": 8,
+   "day": 24
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "place": "zakynthos",
+  "saint": "dionysios-zakynthos"
+ },
+ {
+  "id": "zakynthos-december",
+  "kind": "patron",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Κοίμηση του Αγίου Διονυσίου, πολιούχου Ζακύνθου",
+   "en": "Repose of Saint Dionysios, patron of Zakynthos"
+  },
+  "date": {
+   "month": 12,
+   "day": 17
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9A%CE%B1%CF%84%CE%AC%CE%BB%CE%BF%CE%B3%CE%BF%CF%82_%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD_%CF%80%CF%8C%CE%BB%CE%B5%CF%89%CE%BD_%CE%BA%CE%B1%CE%B9_%CF%80%CE%BF%CE%BB%CE%B9%CE%BF%CF%8D%CF%87%CF%89%CE%BD_%CE%B1%CE%B3%CE%AF%CF%89%CE%BD"
+  ],
+  "place": "zakynthos",
+  "saint": "dionysios-zakynthos"
+ },
+ {
+  "id": "athos-dormition",
+  "kind": "religious",
+  "countries": [
+   "GR"
+  ],
+  "name": {
+   "el": "Κοίμηση της Θεοτόκου με το παλαιό ημερολόγιο",
+   "en": "Dormition of the Theotokos by the old calendar"
+  },
+  "date": {
+   "month": 8,
+   "day": 28
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dormition_of_the_Mother_of_God"
+  ],
+  "place": "athos",
+  "saint": "theotokos"
+ },
+ {
+  "id": "salamis-barnabas",
+  "kind": "patron",
+  "countries": [
+   "CY"
+  ],
+  "name": {
+   "el": "Ιδρυτής της Εκκλησίας της Κύπρου",
+   "en": "Founder of the Church of Cyprus"
+  },
+  "date": {
+   "month": 6,
+   "day": 11
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barnabas"
+  ],
+  "place": "salamis",
+  "saint": "barnabas"
+ },
+ {
+  "id": "larnaca-lazarus",
+  "kind": "patron",
+  "countries": [
+   "CY"
+  ],
+  "name": {
+   "el": "Σάββατο του Λαζάρου στη Λάρνακα",
+   "en": "Lazarus Saturday in Larnaca"
+  },
+  "date": {
+   "pascha": -8
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Church_of_Saint_Lazarus,_Larnaca"
+  ],
+  "place": "larnaca",
+  "saint": "lazarus"
+ },
+ {
+  "id": "larnaca-kataklysmos",
+  "kind": "local",
+  "countries": [
+   "CY"
+  ],
+  "name": {
+   "el": "Κατακλυσμός στη Λάρνακα",
+   "en": "Kataklysmos, Festival of the Flood in Larnaca"
+  },
+  "date": {
+   "pascha": 50
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Cyprus"
+  ],
+  "place": "larnaca"
+ },
+ {
+  "id": "morphou-mamas",
+  "kind": "patron",
+  "countries": [
+   "CY"
+  ],
+  "name": {
+   "el": "Άγιος Μάμας, πολιούχος Μόρφου",
+   "en": "Saint Mamas, patron of Morphou"
+  },
+  "date": {
+   "month": 9,
+   "day": 2
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mammes_of_Caesarea"
+  ],
+  "place": "morphou",
+  "saint": "mamas"
+ },
+ {
+  "id": "paphos-neophytos",
+  "kind": "patron",
+  "countries": [
+   "CY"
+  ],
+  "name": {
+   "el": "Πανήγυρις στην Εγκλείστρα του Αγίου Νεοφύτου",
+   "en": "Feast at the Enkleistra of Saint Neophytos"
+  },
+  "date": {
+   "month": 1,
+   "day": 24
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9D%CE%B5%CF%8C%CF%86%CF%85%CF%84%CE%BF%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85"
+  ],
+  "place": "paphos",
+  "saint": "neophytos"
+ },
+ {
+  "id": "paphos-peter-paul",
+  "kind": "patron",
+  "countries": [
+   "CY"
+  ],
+  "name": {
+   "el": "Αποστόλων Πέτρου και Παύλου στην Πάφο",
+   "en": "Feast of the Apostles Peter and Paul in Paphos"
+  },
+  "date": {
+   "month": 6,
+   "day": 29
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Peter"
+  ],
+  "place": "paphos",
+  "saint": "peter-paul"
+ },
+ {
+  "id": "trimythous-spyridon",
+  "kind": "patron",
+  "countries": [
+   "CY"
+  ],
+  "name": {
+   "el": "Πανήγυρις στην Τρεμετουσιά",
+   "en": "Feast of Saint Spyridon at Tremetousia"
+  },
+  "date": {
+   "month": 12,
+   "day": 12
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Spyridon"
+  ],
+  "place": "trimythous",
+  "saint": "spyridon"
+ },
+ {
+  "id": "istanbul-andrew",
+  "kind": "patron",
+  "countries": [
+   "TR"
+  ],
+  "name": {
+   "el": "Θρονική εορτή του Οικουμενικού Πατριαρχείου",
+   "en": "Thronal feast of the Ecumenical Patriarchate"
+  },
+  "date": {
+   "month": 11,
+   "day": 30
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andrew_the_Apostle"
+  ],
+  "place": "constantinople",
+  "saint": "andrew"
+ },
+ {
+  "id": "sinai-catherine",
+  "kind": "patron",
+  "countries": [
+   "EG"
+  ],
+  "name": {
+   "el": "Αγία Αικατερίνη στο Σινά, παλαιό ημερολόγιο",
+   "en": "Saint Catherine at Sinai, old calendar"
+  },
+  "date": {
+   "month": 12,
+   "day": 8
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery"
+  ],
+  "place": "sinai",
+  "saint": "catherine"
+ },
+ {
+  "id": "bari-nicholas",
+  "kind": "patron",
+  "countries": [
+   "IT"
+  ],
+  "name": {
+   "el": "Μετακομιδή των λειψάνων του Αγίου Νικολάου στο Μπάρι",
+   "en": "Arrival of the relics of Saint Nicholas in Bari"
+  },
+  "date": {
+   "month": 5,
+   "day": 9
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Nicholas"
+  ],
+  "place": "bari",
+  "saint": "nicholas"
+ },
+ {
+  "id": "tarpon-epiphany",
+  "kind": "religious",
+  "countries": [
+   "US"
+  ],
+  "name": {
+   "el": "Κατάδυση του Σταυρού στο Τάρπον Σπρινγκς",
+   "en": "Epiphany cross dive at Tarpon Springs"
+  },
+  "date": {
+   "month": 1,
+   "day": 6
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Tarpon_Springs,_Florida"
+  ],
+  "place": "tarpon-springs"
+ },
+ {
+  "id": "ge-george-autumn",
+  "kind": "patron",
+  "countries": [
+   "GE"
+  ],
+  "name": {
+   "el": "Γκιοργκόμπα, Αγίου Γεωργίου στη Γεωργία",
+   "en": "Giorgoba, Saint George's Day in Georgia"
+  },
+  "date": {
+   "month": 11,
+   "day": 23
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Georgia_(country)"
+  ],
+  "saint": "george"
+ },
+ {
+  "id": "bg-george",
+  "kind": "patron",
+  "countries": [
+   "BG"
+  ],
+  "name": {
+   "el": "Αγίου Γεωργίου και ημέρα του βουλγαρικού στρατού",
+   "en": "Saint George's Day and Bulgarian Army Day"
+  },
+  "date": {
+   "month": 5,
+   "day": 6
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Bulgaria"
+  ],
+  "saint": "george"
+ },
+ {
+  "id": "bg-cyril",
+  "kind": "patron",
+  "countries": [
+   "BG"
+  ],
+  "name": {
+   "el": "Κυρίλλου και Μεθοδίου, ημέρα των γραμμάτων",
+   "en": "Cyril and Methodius, day of letters"
+  },
+  "date": {
+   "month": 5,
+   "day": 24
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Bulgaria"
+  ],
+  "saint": "cyril-methodius"
+ },
+ {
+  "id": "cz-cyril",
+  "kind": "patron",
+  "countries": [
+   "CZ"
+  ],
+  "name": {
+   "el": "Κυρίλλου και Μεθοδίου στην Τσεχία",
+   "en": "Saints Cyril and Methodius Day in Czechia"
+  },
+  "date": {
+   "month": 7,
+   "day": 5
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_the_Czech_Republic"
+  ],
+  "saint": "cyril-methodius"
+ },
+ {
+  "id": "sk-cyril",
+  "kind": "patron",
+  "countries": [
+   "SK"
+  ],
+  "name": {
+   "el": "Κυρίλλου και Μεθοδίου στη Σλοβακία",
+   "en": "Saints Cyril and Methodius Day in Slovakia"
+  },
+  "date": {
+   "month": 7,
+   "day": 5
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Slovakia"
+  ],
+  "saint": "cyril-methodius"
+ },
+ {
+  "id": "ro-andrew",
+  "kind": "patron",
+  "countries": [
+   "RO"
+  ],
+  "name": {
+   "el": "Απόστολος Ανδρέας, προστάτης της Ρουμανίας",
+   "en": "Saint Andrew, patron of Romania"
+  },
+  "date": {
+   "month": 11,
+   "day": 30
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Public_holidays_in_Romania"
+  ],
+  "saint": "andrew"
+ },
+ {
+  "id": "gb-george",
+  "kind": "patron",
+  "countries": [
+   "GB"
+  ],
+  "name": {
+   "el": "Αγίου Γεωργίου στην Αγγλία",
+   "en": "Saint George's Day in England"
+  },
+  "date": {
+   "month": 4,
+   "day": 23
+  },
+  "publicHoliday": false,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_George%27s_Day"
+  ],
+  "saint": "george"
+ },
+ {
+  "id": "gb-andrew",
+  "kind": "patron",
+  "countries": [
+   "GB"
+  ],
+  "name": {
+   "el": "Αγίου Ανδρέα στη Σκωτία",
+   "en": "Saint Andrew's Day in Scotland"
+  },
+  "date": {
+   "month": 11,
+   "day": 30
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Andrew%27s_Day"
+  ],
+  "saint": "andrew"
+ },
+ {
+  "id": "bg-national",
+  "kind": "national",
+  "countries": [
+   "BG"
+  ],
+  "name": {
+   "el": "Εθνική Εορτή της Βουλγαρίας",
+   "en": "Liberation Day of Bulgaria"
+  },
+  "date": {
+   "month": 3,
+   "day": 3
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "ro-national",
+  "kind": "national",
+  "countries": [
+   "RO"
+  ],
+  "name": {
+   "el": "Εθνική Εορτή της Ρουμανίας",
+   "en": "National Day of Romania"
+  },
+  "date": {
+   "month": 12,
+   "day": 1
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "rs-national",
+  "kind": "national",
+  "countries": [
+   "RS"
+  ],
+  "name": {
+   "el": "Εθνική Εορτή της Σερβίας",
+   "en": "Statehood Day of Serbia"
+  },
+  "date": {
+   "month": 2,
+   "day": 15
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "ge-national",
+  "kind": "national",
+  "countries": [
+   "GE"
+  ],
+  "name": {
+   "el": "Ημέρα Ανεξαρτησίας της Γεωργίας",
+   "en": "Independence Day of Georgia"
+  },
+  "date": {
+   "month": 5,
+   "day": 26
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "ua-national",
+  "kind": "national",
+  "countries": [
+   "UA"
+  ],
+  "name": {
+   "el": "Ημέρα Ανεξαρτησίας της Ουκρανίας",
+   "en": "Independence Day of Ukraine"
+  },
+  "date": {
+   "month": 8,
+   "day": 24
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "al-national",
+  "kind": "national",
+  "countries": [
+   "AL"
+  ],
+  "name": {
+   "el": "Ημέρα Ανεξαρτησίας της Αλβανίας",
+   "en": "Independence Day of Albania"
+  },
+  "date": {
+   "month": 11,
+   "day": 28
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "it-national",
+  "kind": "national",
+  "countries": [
+   "IT"
+  ],
+  "name": {
+   "el": "Εθνική Εορτή της Ιταλίας",
+   "en": "Republic Day of Italy"
+  },
+  "date": {
+   "month": 6,
+   "day": 2
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Festa_della_Repubblica"
+  ]
+ },
+ {
+  "id": "fr-national",
+  "kind": "national",
+  "countries": [
+   "FR"
+  ],
+  "name": {
+   "el": "Εθνική Εορτή της Γαλλίας",
+   "en": "National Day of France"
+  },
+  "date": {
+   "month": 7,
+   "day": 14
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "de-national",
+  "kind": "national",
+  "countries": [
+   "DE"
+  ],
+  "name": {
+   "el": "Ημέρα της Γερμανικής Ενότητας",
+   "en": "German Unity Day"
+  },
+  "date": {
+   "month": 10,
+   "day": 3
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "be-national",
+  "kind": "national",
+  "countries": [
+   "BE"
+  ],
+  "name": {
+   "el": "Εθνική Εορτή του Βελγίου",
+   "en": "National Day of Belgium"
+  },
+  "date": {
+   "month": 7,
+   "day": 21
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "us-national",
+  "kind": "national",
+  "countries": [
+   "US"
+  ],
+  "name": {
+   "el": "Ημέρα Ανεξαρτησίας των ΗΠΑ",
+   "en": "Independence Day of the United States"
+  },
+  "date": {
+   "month": 7,
+   "day": 4
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "ca-national",
+  "kind": "national",
+  "countries": [
+   "CA"
+  ],
+  "name": {
+   "el": "Ημέρα του Καναδά",
+   "en": "Canada Day"
+  },
+  "date": {
+   "month": 7,
+   "day": 1
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "au-national",
+  "kind": "national",
+  "countries": [
+   "AU"
+  ],
+  "name": {
+   "el": "Ημέρα της Αυστραλίας",
+   "en": "Australia Day"
+  },
+  "date": {
+   "month": 1,
+   "day": 26
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "eg-national",
+  "kind": "national",
+  "countries": [
+   "EG"
+  ],
+  "name": {
+   "el": "Εθνική Εορτή της Αιγύπτου",
+   "en": "Revolution Day of Egypt"
+  },
+  "date": {
+   "month": 7,
+   "day": 23
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ },
+ {
+  "id": "za-national",
+  "kind": "national",
+  "countries": [
+   "ZA"
+  ],
+  "name": {
+   "el": "Ημέρα Ελευθερίας της Νότιας Αφρικής",
+   "en": "Freedom Day of South Africa"
+  },
+  "date": {
+   "month": 4,
+   "day": 27
+  },
+  "publicHoliday": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_national_independence_days"
+  ]
+ }
+]

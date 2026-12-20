@@ -1,0 +1,109 @@
+Mapa sa načíta od Apple, až keď o ňu požiadate. Odkazy sa otvárajú vo vašom prehliadači.
+O aplikácii
+Egejské pobrežie
+Všetko
+Všetci svätci, miesta a sviatky sú uložené v aplikácii a fungujú offline.
+Zvestovanie
+Apoštoli a evanjelisti
+Verzia aplikácie
+Biskupi a učitelia
+Tu sa narodil
+Byzantské mesto
+Kalendár
+Dnes sa slávi
+%lld. storočie
+%lld. storočie pred Kr.
+Cirkevný kalendár
+Cirkevný sviatok
+Zrušiť filtre
+Blíži sa
+Spoločníci
+Krajina
+Cyprus
+Verzia údajov
+Dátum
+Deň pamiatky
+Púšť a Svätá zem
+Tu zomrel
+Zosnutie
+Uvedenie do chrámu
+Apoštolom rovní
+Rodina
+Deň sviatku
+Film na webe
+Podľa miesta
+Uzdravovatelia
+Sviatky
+Tu uctievaný
+Ak jazyk zariadenia chýba
+Iónske ostrovy
+Jazyk
+Oslobodenie alebo zjednotenie
+Život a príbeh
+Súvisiaci svätci
+Tu žil
+Miestne oslavy
+Miestna slávnosť
+Vzhľad
+Veľa krajín
+Mučeníctvo
+Mučeníci
+Mnísi a mníšky
+Mesiac
+Matka Božia
+Hora Athos
+Moje miesto
+Meniny
+Meno alebo miesto
+Štátny sviatok
+Narodenie
+Nový kalendár (Grécko, Cyprus)
+Ďalší deň
+Žiadne účty, žiadne reklamy, žiadna analytika a žiadne sledovanie.
+Zatiaľ bez licencovaného obrázka
+Žiadne
+Nič sa nenašlo. Skúste menej filtrov.
+Na tento deň zatiaľ nie je žiadny záznam.
+Starý kalendár (hora Athos, Jeruzalem)
+Licencia open source
+Pascha %@
+Patrón
+Obrázok na webe
+Miesta
+Predchádzajúci deň
+Súkromie
+Proroci
+Deň pracovného pokoja
+Len dni pracovného pokoja
+Súvisiaci príbeh
+Tu sú uložené ostatky
+Výsledky: %lld
+Svätec dňa
+Svätci
+Svätci dňa
+Rovnaký ako zariadenie
+Rovnaká doba
+Ukážkový záznam. Ešte potrebuje historickú kontrolu.
+Školský sviatok
+Nastavenia
+Spoločný sviatok
+Spoločné sviatky
+Zobraziť v Mapách Apple
+Zdroje
+Synaxari nič nezhromažďuje.
+Synaxari je slobodný softvér. Môžete ho používať, študovať, zdieľať a meniť podľa GNU General Public License, verzie 3 alebo novšej.
+Synaxa
+Dátum závisí od Paschy
+Internet používa iba mapa. Apple potom dostane oblasť, ktorú si prezeráte.
+Príbeh je dostupný v gréčtine a angličtine.
+Motív
+Toto je ukážka svätcov a sviatkov, zatiaľ nie úplný kalendár.
+Táto ukážka zatiaľ nemá na tento deň svätca.
+Dnes
+Dnešný svätec a najbližší sviatok.
+Prenesenie ostatkov
+Druh
+Kedy
+Kde
+Kde sa slávi
+Vaše nastavenia zostávajú v tomto zariadení.

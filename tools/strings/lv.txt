@@ -1,0 +1,109 @@
+Karte no Apple tiek ielādēta tikai pēc jūsu pieprasījuma. Saites atveras jūsu pārlūkā.
+Par lietotni
+Egejas jūras krasts
+Visi
+Visi svētie, vietas un svētki ir saglabāti lietotnē un darbojas bezsaistē.
+Pasludināšana
+Apustuļi un evaņģēlisti
+Lietotnes versija
+Bīskapi un skolotāji
+Šeit dzimis
+Bizantijas pilsēta
+Kalendārs
+Šodien svin
+%lld. gadsimts
+%lld. gadsimts p.m.ē.
+Baznīcas kalendārs
+Baznīcas svētki
+Notīrīt filtrus
+Drīzumā
+Līdzgaitnieki
+Valsts
+Kipra
+Datu versija
+Datums
+Piemiņas diena
+Tuksnesis un Svētā zeme
+Šeit miris
+Aizmigšana
+Ievešana templī
+Apustuļiem līdzīgie
+Ģimene
+Svētku diena
+Filma tīmeklī
+Atbilstoši vietai
+Dziednieki
+Svētki
+Šeit godāts
+Ja ierīces valodas nav
+Jonijas salas
+Valoda
+Atbrīvošana vai apvienošana
+Dzīve un stāsts
+Saistītie svētie
+Šeit dzīvojis
+Vietējie svētki
+Vietējā svinēšana
+Izskats
+Daudzas valstis
+Mocekļa nāve
+Mocekļi
+Mūki un mūķenes
+Mēnesis
+Dievmāte
+Atona kalns
+Mana vieta
+Vārda dienas
+Vārds vai vieta
+Valsts svētki
+Piedzimšana
+Jaunais kalendārs (Grieķija, Kipra)
+Nākamā diena
+Nav kontu, reklāmu, analītikas un izsekošanas.
+Vēl nav licencēta attēla
+Nav
+Nekas nav atrasts. Mēģiniet ar mazāk filtriem.
+Šai dienai vēl nav ierakstu.
+Vecais kalendārs (Atona kalns, Jeruzaleme)
+Atvērtā pirmkoda licence
+Lieldienas %@
+Aizbildnis
+Attēls tīmeklī
+Vietas
+Iepriekšējā diena
+Privātums
+Pravieši
+Oficiāla brīvdiena
+Tikai oficiālās brīvdienas
+Saistīts stāsts
+Šeit glabā relikvijas
+Rezultāti: %lld
+Dienas svētais
+Svētie
+Dienas svētie
+Tāpat kā ierīcē
+Tas pats laikmets
+Parauga ieraksts. Tam vēl vajadzīga vēsturiska pārbaude.
+Skolas svētki
+Iestatījumi
+Kopīgi svētki
+Kopīgie svētki
+Rādīt Apple kartēs
+Avoti
+Synaxari neko nevāc.
+Synaxari ir brīva programmatūra. To var lietot, pētīt, kopīgot un mainīt saskaņā ar GNU General Public License 3. vai jaunāku versiju.
+Sinakse
+Datums ir atkarīgs no Lieldienām
+Internetu izmanto tikai karte. Apple tad saņem apgabalu, kuru skatāt.
+Stāsts ir pieejams grieķu un angļu valodā.
+Motīvs
+Šī ir svēto un svētku izlase, vēl ne pilns kalendārs.
+Šajā izlasē šai dienai vēl nav svētā.
+Šodien
+Šodienas svētais un nākamie svētki.
+Relikviju pārvešana
+Veids
+Kad
+Kur
+Kur svin
+Jūsu iestatījumi paliek šajā ierīcē.

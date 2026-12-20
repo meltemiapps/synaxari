@@ -1,0 +1,430 @@
+@basil|Μέγας Βασίλειος|Basil the Great|bishop|4
+feasts 1-1:main
+places caesarea:lived
+links gregory-theologian:companion chrysostom:sharedFeast three-hierarchs:sharedFeast
+names Βασίλης, Βασιλική|Basil, Vasiliki
+wiki Basil of Caesarea
+EL Γεννήθηκε στην Καισάρεια της Καππαδοκίας γύρω στο 330 και σπούδασε στην Αθήνα, όπου έδεσε φιλία ζωής με τον Γρηγόριο τον Θεολόγο. Έγινε επίσκοπος της πατρίδας του και υπερασπίστηκε την πίστη της Νίκαιας.||Έξω από την πόλη οργάνωσε τη «Βασιλειάδα», ένα συγκρότημα για φτωχούς, αρρώστους και ταξιδιώτες. Στην Ελλάδα και στην Κύπρο η μνήμη του συμπίπτει με την Πρωτοχρονιά, και τα παιδιά περιμένουν από εκείνον τα δώρα και το φλουρί της βασιλόπιτας.
+EN He was born in Caesarea of Cappadocia around 330 and studied in Athens, where he formed a lifelong friendship with Gregory the Theologian. He became bishop of his home city and defended the faith of Nicaea.||Outside the city he organised the Basiliad, a complex that cared for the poor, the sick and travellers. In Greece and Cyprus his feast falls on New Year's Day, when children expect presents from him and families cut the vasilopita with its hidden coin.
+@john-baptist|Άγιος Ιωάννης ο Πρόδρομος|John the Forerunner (the Baptist)|prophet|1
+feasts 1-7:synaxis 6-24:nativity 8-29:martyrdom
+places machaerus:martyred xanthi:patron
+links theotokos:family elijah:tradition
+names Γιάννης, Ιωάννα|John, Joanna
+wiki John the Baptist
+EL Γιος του ιερέα Ζαχαρία και της Ελισάβετ, κήρυξε τη μετάνοια στην έρημο της Ιουδαίας και βάπτισε τον Χριστό στον Ιορδάνη. Ο Ηρώδης Αντίπας τον φυλάκισε και τον αποκεφάλισε.||Η Εκκλησία τον τιμά πολλές φορές μέσα στον χρόνο. Η Σύναξή του είναι την επομένη των Θεοφανίων, το Γενέσιό του στις 24 Ιουνίου συνδέεται με τις φωτιές του Κλήδονα, και η Αποτομή της κεφαλής του στις 29 Αυγούστου είναι ημέρα νηστείας.
+EN The son of the priest Zechariah and Elizabeth, he preached repentance in the Judean desert and baptised Christ in the Jordan. Herod Antipas imprisoned and beheaded him.||The Church honours him several times a year. His Synaxis is the day after Theophany, his Nativity on 24 June is linked with the midsummer fires of Klidonas, and the Beheading on 29 August is a day of fasting.
+@george-ioannina|Άγιος Γεώργιος ο εν Ιωαννίνοις|George the New Martyr of Ioannina|martyr|19
+feasts 1-17:main
+places ioannina:patron
+links george:tradition
+names Γιώργος, Γεωργία|George, Georgia
+wiki el:Νεομάρτυρας Άγιος Γεώργιος ο εν Ιωαννίνοις
+EL Γεννήθηκε το 1808 σε χωριό των Γρεβενών, έμεινε νωρίς ορφανός και δούλεψε ως ιπποκόμος στα Ιωάννινα. Κατηγορήθηκε ότι είχε γίνει μουσουλμάνος και επέστρεψε στον χριστιανισμό, πράγμα που αρνήθηκε.||Ομολόγησε την πίστη του και θανατώθηκε στις 17 Ιανουαρίου 1838. Είναι ο πολιούχος των Ιωαννίνων, που τον τιμούν την ημέρα του μαρτυρίου του.
+EN Born in 1808 in a village near Grevena, he was orphaned early and worked as a groom in Ioannina. He was accused of having become a Muslim and returned to Christianity, which he denied.||He confessed his faith and was put to death on 17 January 1838. He is the patron saint of Ioannina, which honours him on the day of his martyrdom.
+@anthony|Άγιος Αντώνιος ο Μέγας|Anthony the Great|monastic|4
+feasts 1-17:main
+places egypt-desert:lived veria:patron
+links athanasius:companion
+names Αντώνης, Αντωνία|Anthony, Antonia
+wiki Anthony the Great
+EL Γεννήθηκε στην Αίγυπτο γύρω στο 251. Μοίρασε την περιουσία του και αποσύρθηκε στην έρημο, όπου έζησε με προσευχή και εργασία ως τα βαθιά γεράματα.||Πολλοί τον ακολούθησαν και γι' αυτό λέγεται πατέρας των μοναχών. Τον βίο του έγραψε ο Μέγας Αθανάσιος. Πολιούχος της Βέροιας είναι ένας τοπικός όσιος με το ίδιο όνομα, ο Αντώνιος ο Νέος, που τιμάται την ίδια ημέρα.
+EN He was born in Egypt around 251. He gave away his property and withdrew to the desert, where he lived by prayer and work into great old age.||So many followed him that he is called the father of monks. Athanasius the Great wrote his life. The patron of Veria is a local monk of the same name, Anthony the New, who is honoured on the same day.
+@athanasius|Μέγας Αθανάσιος|Athanasius the Great|bishop|4
+feasts 1-18:main 5-2:relics
+places alexandria:lived
+links anthony:companion
+names Θανάσης, Αθανασία|Athanasios, Athanasia
+wiki Athanasius of Alexandria
+EL Ως νέος διάκονος πήγε στην Α΄ Οικουμενική Σύνοδο της Νίκαιας το 325 και έπειτα έγινε αρχιεπίσκοπος Αλεξανδρείας.||Για την αντίστασή του στον αρειανισμό εξορίστηκε πέντε φορές. Κοιμήθηκε το 373. Η μνήμη του στις 18 Ιανουαρίου είναι τοπική γιορτή σε πολλές ελληνικές κωμοπόλεις, όπως το Διδυμότειχο και η Αμφιλοχία.
+EN As a young deacon he attended the First Ecumenical Council at Nicaea in 325, and he later became Archbishop of Alexandria.||He was exiled five times for resisting Arianism. He died in 373. His feast on 18 January is a local holiday in many Greek towns, among them Didymoteicho and Amfilochia.
+@neophytos|Άγιος Νεόφυτος ο Έγκλειστος|Neophytos the Recluse|monastic|13
+feasts 1-24:main 9-28:relics
+places paphos:lived
+links barnabas:tradition epiphanius:tradition
+names Νεόφυτος, Νεοφύτα|Neophytos
+wiki el:Νεόφυτος Κύπρου
+EL Γεννήθηκε το 1134 στα ορεινά της Κύπρου, κοντά στα Λεύκαρα. Στα δεκαεπτά του έφυγε για μοναστήρι και αργότερα λάξευσε μόνος του το ασκητήριό του σε βράχο κοντά στην Πάφο.||Γύρω από την Εγκλείστρα του δημιουργήθηκε μοναστήρι που υπάρχει ως σήμερα. Τα γραπτά του σώζουν πολύτιμες πληροφορίες για την Κύπρο την εποχή των Σταυροφοριών.
+EN He was born in 1134 in the hills of Cyprus, near Lefkara. At seventeen he left for a monastery, and later he carved his own hermitage into a cliff near Paphos.||A monastery grew around his Enkleistra and is still there today. His writings preserve valuable information about Cyprus at the time of the Crusades.
+@gregory-theologian|Άγιος Γρηγόριος ο Θεολόγος|Gregory the Theologian|bishop|4
+feasts 1-25:main
+places nazianzus:lived constantinople:lived
+links basil:companion three-hierarchs:sharedFeast
+names Γρηγόρης, Γρηγορία|Gregory
+wiki Gregory of Nazianzus
+EL Καππαδόκης, γιος επισκόπου και ποιητής. Σπούδασε στην Αθήνα μαζί με τον Μέγα Βασίλειο. Οι λόγοι του για την Αγία Τριάδα τού έδωσαν το όνομα Θεολόγος.||Για λίγο διάστημα υπήρξε αρχιεπίσκοπος Κωνσταντινουπόλεως και προέδρευσε στη Β΄ Οικουμενική Σύνοδο του 381. Παραιτήθηκε για να σταματήσουν οι έριδες και τελείωσε τη ζωή του ήσυχα στην πατρίδα του.
+EN A Cappadocian, a bishop's son and a poet, he studied in Athens together with Basil the Great. His orations on the Holy Trinity earned him the name Theologian.||For a short time he was Archbishop of Constantinople and presided at the Second Ecumenical Council in 381. He resigned to end the quarrels there and finished his life quietly in his homeland.
+@three-hierarchs|Οι Τρεις Ιεράρχες|The Three Holy Hierarchs|group|4
+feasts 1-30:main
+places constantinople:honoured
+links basil:sharedFeast gregory-theologian:sharedFeast chrysostom:sharedFeast
+wiki Three Holy Hierarchs
+EL Κοινή εορτή του Μεγάλου Βασιλείου, του Γρηγορίου του Θεολόγου και του Ιωάννου του Χρυσοστόμου. Κατά την παράδοση καθιερώθηκε τον 11ο αιώνα στην Κωνσταντινούπολη, όταν οι πιστοί διαφωνούσαν για το ποιος από τους τρεις ήταν ο μεγαλύτερος.||Οι τρεις τιμώνται ως προστάτες της παιδείας, και η 30ή Ιανουαρίου είναι σχολική γιορτή στην Ελλάδα και στην Κύπρο.
+EN The joint feast of Basil the Great, Gregory the Theologian and John Chrysostom. According to tradition it was established in 11th-century Constantinople, when the faithful argued over which of the three was the greatest.||The three are honoured as patrons of learning, and 30 January is a school celebration in Greece and Cyprus.
+@arsenios-paros|Όσιος Αρσένιος ο εν Πάρω|Arsenios of Paros|monastic|19
+feasts 1-31:main 8-18:relics
+places paros:lived ioannina:born
+links nektarios:tradition
+names Αρσένης, Αρσενία|Arsenios
+wiki https://www.oca.org/saints/lives/2006/08/18/102338-venerable-arsenius-of-paros
+EL Γεννήθηκε στα Ιωάννινα το 1800 και έζησε ως μοναχός στην Πάρο, όπου έγινε γνωστός πνευματικός στις Κυκλάδες. Κοιμήθηκε στις 31 Ιανουαρίου 1877.||Ο τάφος του βρίσκεται στη Μονή του Χριστού στο Δάσος. Εκεί γίνεται μεγάλο πανηγύρι στις 18 Αυγούστου, ημέρα της ανακομιδής των λειψάνων του. Το Οικουμενικό Πατριαρχείο τον ανακήρυξε άγιο το 1967.
+EN Born in Ioannina in 1800, he lived as a monk on Paros and became a well-known confessor across the Cyclades. He died on 31 January 1877.||His tomb is at the Monastery of Christ of the Forest. A large festival is held there on 18 August, the day his relics were translated. The Ecumenical Patriarchate declared him a saint in 1967.
+@haralambos|Άγιος Χαράλαμπος|Haralambos|martyr|3
+feasts 2-10:main
+places magnesia:lived pyrgos:patron preveza:patron
+links paraskevi:tradition
+names Χάρης, Χαραλαμπία|Haris, Harry
+wiki Charalambos
+EL Κατά την παράδοση ήταν ιερέας στη Μαγνησία της Μικράς Ασίας και μαρτύρησε σε πολύ μεγάλη ηλικία, στα χρόνια του αυτοκράτορα Σεπτιμίου Σεβήρου.||Ο λαός τον επικαλούνταν ως προστάτη από την πανώλη. Είναι πολιούχος του Πύργου Ηλείας και της Πρέβεζας.
+EN According to tradition he was a priest in Magnesia in Asia Minor and was martyred at a very great age under the emperor Septimius Severus.||People called on him for protection from the plague. He is the patron saint of Pyrgos in Ilia and of Preveza.
+@philothei|Αγία Φιλοθέη η Αθηναία|Philothei of Athens|martyr|16
+feasts 2-19:main
+places athens:lived
+links dionysius-areopagite:tradition
+names Φιλοθέη|Philothei
+wiki Philothei
+EL Η Ρεβούλα Μπενιζέλου γεννήθηκε στην Αθήνα το 1522, σε πλούσια οικογένεια. Χήρεψε νέα, έγινε μοναχή και ίδρυσε μοναστήρι.||Με την περιουσία της έφτιαξε χώρους περίθαλψης και έδωσε καταφύγιο σε γυναίκες που κινδύνευαν. Πέθανε τον Φεβρουάριο του 1589 από τους ξυλοδαρμούς που υπέστη. Το λείψανό της φυλάσσεται στη Μητρόπολη Αθηνών.
+EN Revoula Benizelos was born in Athens in 1522 to a wealthy family. Widowed young, she became a nun and founded a convent.||She used her fortune to care for the sick and gave shelter to women in danger. She died in February 1589 from the beatings she had suffered. Her relics are kept in the Metropolitan Cathedral of Athens.
+@theodora-arta|Αγία Θεοδώρα της Άρτας|Theodora of Arta|monastic|13
+feasts 3-11:main
+places arta:patron thessaloniki:born
+links demetrios:tradition
+names Θεοδώρα, Δώρα|Theodora
+wiki Theodora of Arta
+EL Σύζυγος του Μιχαήλ Β΄, ηγεμόνα της Ηπείρου. Ο άντρας της την έδιωξε ενώ ήταν έγκυος και για πέντε χρόνια έζησε φτωχικά, ώσπου εκείνος μετάνιωσε και την κάλεσε πίσω.||Ίδρυσε στην Άρτα το μοναστήρι του Αγίου Γεωργίου, όπου έζησε ως μοναχή μετά τον θάνατό του. Ο ναός φέρει σήμερα το όνομά της και η πόλη την τιμά ως πολιούχο.
+EN She was the wife of Michael II, ruler of Epirus. Her husband sent her away while she was pregnant, and for five years she lived in poverty until he repented and called her back.||In Arta she founded the convent of Saint George, where she lived as a nun after his death. The church now bears her name and the city honours her as its patron.
+@theotokos|Υπεραγία Θεοτόκος|The Most Holy Theotokos|theotokos|1
+feasts 8-15:dormition 3-25:annunciation 9-8:nativity 11-21:entrance
+places jerusalem:lived tinos:honoured paros:honoured chania:patron
+links john-baptist:family john-theologian:companion
+names Μαρία, Παναγιώτης, Δέσποινα|Maria, Panagiotis, Despina
+wiki Mary, mother of Jesus;Presentation of Mary
+EL Η Παναγία, η μητέρα του Χριστού, έχει την πρώτη θέση ανάμεσα στους αγίους. Η Κοίμησή της στις 15 Αυγούστου λέγεται και «Πάσχα του καλοκαιριού» και γιορτάζεται σε όλη την Ελλάδα και την Κύπρο.||Στην Τήνο χιλιάδες προσκυνητές φτάνουν στον ναό της Ευαγγελίστριας, και στην Πάρο γιορτάζει η Εκατονταπυλιανή. Ο Ευαγγελισμός στις 25 Μαρτίου συμπίπτει με την εθνική εορτή της Ελλάδας.
+EN The Virgin Mary, the mother of Christ, holds the first place among the saints. Her Dormition on 15 August is often called the Easter of summer and is celebrated all over Greece and Cyprus.||On Tinos thousands of pilgrims come to the church of the Evangelistria, and on Paros the Ekatontapyliani keeps its feast. The Annunciation on 25 March falls on the national day of Greece.
+@george|Άγιος Γεώργιος ο Τροπαιοφόρος|George the Trophy-bearer|martyr|4
+feasts 4-23:main:1
+places lydda:martyred
+links demetrios:tradition mark:tradition
+names Γιώργος, Γεωργία|George, Georgia
+wiki Saint George
+EL Στρατιωτικός με καταγωγή από την Καππαδοκία, κατά την παράδοση, που μαρτύρησε το 303 στον διωγμό του Διοκλητιανού. Ο τάφος του τιμάται στη Λύδδα.||Όταν η 23η Απριλίου πέφτει πριν από το Πάσχα, η εορτή του μεταφέρεται στη Δευτέρα της Διακαινησίμου. Τιμάται σε όλο τον κόσμο, από τη Γεωργία ως την Αγγλία, και είναι προστάτης του ελληνικού Στρατού Ξηράς.
+EN According to tradition he was a soldier from a Cappadocian family who was martyred in 303 in Diocletian's persecution. His tomb is venerated at Lydda.||When 23 April falls before Easter, his feast moves to Bright Monday. He is honoured across the world, from Georgia to England, and is the patron of the Hellenic Army.
+@mark|Άγιος Μάρκος ο Ευαγγελιστής|Mark the Evangelist|apostle|1
+feasts 4-25:main:2
+places alexandria:martyred
+links peter-paul:companion barnabas:family
+names Μάρκος, Μαρκία|Mark
+wiki Mark the Evangelist
+EL Συγγραφέας του δεύτερου Ευαγγελίου. Συνδέεται με τον Απόστολο Πέτρο και συνόδευσε τον Παύλο και τον Βαρνάβα, που ήταν συγγενής του.||Κατά την παράδοση ίδρυσε την Εκκλησία της Αλεξάνδρειας και μαρτύρησε εκεί. Όταν το Πάσχα πέφτει αργά, η εορτή του μεταφέρεται στην Τρίτη της Διακαινησίμου.
+EN He wrote the second Gospel. He is associated with the Apostle Peter and accompanied Paul and Barnabas, who was his relative.||According to tradition he founded the Church of Alexandria and was martyred there. When Easter is late, his feast moves to Bright Tuesday.
+@raphael-lesbos|Άγιοι Ραφαήλ, Νικόλαος και Ειρήνη|Raphael, Nicholas and Irene of Lesbos|martyr|15
+feasts P+2:main
+places lesbos:martyred
+links george-ioannina:tradition
+names Ραφαήλ, Ραφαέλα, Νικόλαος, Ειρήνη|Raphael, Nicholas, Irene
+wiki el:Άγιοι Ραφαήλ, Νικόλαος και Ειρήνη
+EL Μαρτύρησαν στη Λέσβο το 1463, λίγο μετά την κατάκτηση του νησιού από τους Οθωμανούς. Η Ειρήνη ήταν δώδεκα ετών.||Η μνήμη τους αναβίωσε το 1959, όταν βρέθηκαν τάφοι στη θέση Καρυές, κοντά στη Θερμή. Εκεί χτίστηκε γυναικείο μοναστήρι. Γιορτάζουν την Τρίτη της Διακαινησίμου, δύο ημέρες μετά το Πάσχα.
+EN They were martyred on Lesbos in 1463, shortly after the Ottoman conquest of the island. Irene was twelve years old.||Their memory revived in 1959, when graves were found at Karyes near Thermi. A women's monastery was built there. Their feast is Bright Tuesday, two days after Easter.
+@cyril-methodius|Άγιοι Κύριλλος και Μεθόδιος|Cyril and Methodius|equal|9
+feasts 5-11:main
+places thessaloniki:born velehrad:lived rome:relics
+links demetrios:tradition constantine-helen:tradition
+names Κύριλλος, Μεθόδιος|Cyril, Methodius
+wiki Saints Cyril and Methodius
+EL Αδέλφια από τη Θεσσαλονίκη, στάλθηκαν τον 9ο αιώνα στη Μεγάλη Μοραβία. Για να μεταφράσουν τη Γραφή και τη λατρεία, ο Κύριλλος δημιούργησε την πρώτη σλαβική γραφή.||Ονομάζονται ισαπόστολοι και φωτιστές των Σλάβων. Η Βουλγαρία τους γιορτάζει με αργία στις 24 Μαΐου, η Τσεχία και η Σλοβακία στις 5 Ιουλίου.
+EN Brothers from Thessaloniki, they were sent to Great Moravia in the 9th century. To translate the Scriptures and the services, Cyril created the first Slavic alphabet.||They are called equal to the apostles and enlighteners of the Slavs. Bulgaria keeps a public holiday for them on 24 May, and Czechia and Slovakia on 5 July.
+@epiphanius|Άγιος Επιφάνιος Κύπρου|Epiphanius of Cyprus|bishop|4
+feasts 5-12:main
+places salamis:lived
+links barnabas:tradition chrysostom:contemporary
+names Επιφάνιος, Επιφανία|Epiphanios
+wiki Epiphanius of Salamis
+EL Γεννήθηκε στην Παλαιστίνη, έζησε ως μοναχός και έγινε επίσκοπος Σαλαμίνας, της τότε Κωνσταντίας, στην Κύπρο.||Έγραψε το «Πανάριον», ένα μεγάλο έργο για τις αιρέσεις της εποχής του. Πέθανε στη θάλασσα το 403, ενώ επέστρεφε από την Κωνσταντινούπολη. Ερείπια της βασιλικής του σώζονται στη Σαλαμίνα.
+EN Born in Palestine, he lived as a monk and became bishop of Salamis in Cyprus, then called Constantia.||He wrote the Panarion, a large work on the heresies of his time. He died at sea in 403 on the way home from Constantinople. The ruins of his basilica survive at Salamis.
+@achillios|Άγιος Αχίλλιος Λαρίσης|Achillios of Larissa|bishop|4
+feasts 5-15:main
+places larissa:patron
+links nicholas:contemporary spyridon:contemporary
+names Αχιλλέας|Achilleas
+wiki Achillius of Larissa
+EL Επίσκοπος Λαρίσης στα χρόνια του Μεγάλου Κωνσταντίνου. Κατά την παράδοση πήρε μέρος στην Α΄ Οικουμενική Σύνοδο της Νίκαιας το 325.||Είναι πολιούχος της Λάρισας και των Γρεβενών. Το νησάκι Άγιος Αχίλλειος στη Μικρή Πρέσπα πήρε το όνομά του από τη βασιλική όπου μεταφέρθηκαν τα λείψανά του.
+EN He was bishop of Larissa in the time of Constantine the Great. According to tradition he took part in the First Ecumenical Council at Nicaea in 325.||He is the patron saint of Larissa and Grevena. The islet of Agios Achillios in Lesser Prespa is named after the basilica to which his relics were taken.
+@constantine-helen|Άγιοι Κωνσταντίνος και Ελένη|Constantine and Helen|equal|4
+feasts 5-21:main
+places constantinople:lived jerusalem:honoured rome:honoured
+links nicholas:contemporary
+names Κωνσταντίνος, Κωνσταντίνα, Ελένη|Constantine, Constantina, Helen
+wiki Constantine the Great
+EL Ο αυτοκράτορας Κωνσταντίνος έπαψε τους διωγμούς των χριστιανών, συγκάλεσε τη Σύνοδο της Νίκαιας το 325 και ίδρυσε την Κωνσταντινούπολη. Πέθανε στις 22 Μαΐου 337.||Η μητέρα του Ελένη ταξίδεψε στους Αγίους Τόπους και, κατά την παράδοση, βρήκε τον Τίμιο Σταυρό. Γιορτάζουν μαζί στις 21 Μαΐου, σε μια από τις μεγαλύτερες ονομαστικές εορτές στην Ελλάδα.
+EN The emperor Constantine ended the persecution of Christians, called the Council of Nicaea in 325 and founded Constantinople. He died on 22 May 337.||His mother Helen travelled to the Holy Land and, according to tradition, found the True Cross. They share a feast on 21 May, one of the biggest name days in Greece.
+@john-russian|Άγιος Ιωάννης ο Ρώσος|John the Russian|monastic|18
+feasts 5-27:main
+places urgup:lived prokopi:relics
+links john-baptist:tradition
+names Γιάννης, Ιωάννα|John, Joanna
+wiki John the Russian
+EL Στρατιώτης που αιχμαλωτίστηκε σε πόλεμο με τους Οθωμανούς και πουλήθηκε δούλος στο Προκόπι της Καππαδοκίας. Δούλευε σε στάβλο και κράτησε την πίστη του ως τον θάνατό του το 1730.||Οι πρόσφυγες του Προκοπίου έφεραν το λείψανό του στην Ελλάδα με την ανταλλαγή των πληθυσμών. Βρίσκεται στο Νέο Προκόπι της Εύβοιας, έναν από τους πιο γνωστούς τόπους προσκυνήματος της χώρας.
+EN A soldier captured in a war with the Ottomans, he was sold as a slave at Prokopi (Ürgüp) in Cappadocia. He worked in a stable and kept his faith until his death in 1730.||Refugees from Prokopi brought his relics to Greece with the exchange of populations. They are in Neo Prokopi on Evia, one of the best-known places of pilgrimage in the country.
+@barnabas|Απόστολος Βαρνάβας|Barnabas the Apostle|apostle|1
+feasts 6-11:main
+places salamis:martyred
+links peter-paul:companion mark:family
+names Βαρνάβας|Barnabas
+wiki Barnabas
+EL Κύπριος Λευίτης, από τα πρώτα μέλη της Εκκλησίας των Ιεροσολύμων. Πούλησε το χωράφι του και έδωσε τα χρήματα στους Αποστόλους. Με τον Παύλο περιόδευσε στην Κύπρο και στη Μικρά Ασία.||Κατά την παράδοση μαρτύρησε στη Σαλαμίνα. Τιμάται ως ιδρυτής και προστάτης της Εκκλησίας της Κύπρου, που γιορτάζει στις 11 Ιουνίου.
+EN A Levite from Cyprus, he was among the first members of the Church of Jerusalem. He sold a field and gave the money to the Apostles. With Paul he travelled through Cyprus and Asia Minor.||According to tradition he was martyred at Salamis. He is honoured as the founder and protector of the Church of Cyprus, which celebrates him on 11 June.
+@peter-paul|Άγιοι Απόστολοι Πέτρος και Παύλος|Peter and Paul the Apostles|apostle|1
+feasts 6-29:main
+places rome:martyred corinth:patron kavala:patron paphos:honoured
+links barnabas:companion mark:companion luke:companion andrew:family
+names Πέτρος, Παύλος, Παυλίνα|Peter, Paul, Pavlina
+wiki Saint Peter
+EL Ο Πέτρος, ψαράς από τη Γαλιλαία, ήταν ο κορυφαίος των δώδεκα. Ο Παύλος από την Ταρσό, πρώην διώκτης, έφερε το Ευαγγέλιο στην Ευρώπη. Μαρτύρησαν στη Ρώμη στα χρόνια του Νέρωνα.||Ο Παύλος αποβιβάστηκε στη Νεάπολη, τη σημερινή Καβάλα, και κήρυξε στους Φιλίππους, στη Θεσσαλονίκη, στη Βέροια, στην Αθήνα και στην Κόρινθο. Η Καβάλα και η Κόρινθος τον τιμούν ως πολιούχο.
+EN Peter, a fisherman from Galilee, was the leader of the Twelve. Paul of Tarsus, once a persecutor, brought the Gospel to Europe. Both were martyred in Rome under Nero.||Paul landed at Neapolis, today's Kavala, and preached at Philippi, Thessaloniki, Veria, Athens and Corinth. Kavala and Corinth honour him as their patron.
+@anargyroi|Άγιοι Ανάργυροι Κοσμάς και Δαμιανός|Cosmas and Damian the Unmercenaries|healer|3
+feasts 11-1:main 7-1:main
+places rome:honoured
+links panteleimon:tradition
+names Κοσμάς, Δαμιανός, Ανάργυρος|Cosmas, Damian, Argyris
+wiki Saints Cosmas and Damian
+EL Αδέλφια γιατροί που θεράπευαν χωρίς να παίρνουν χρήματα, γι' αυτό ονομάζονται Ανάργυροι.||Το ορθόδοξο εορτολόγιο τιμά ζεύγη αγίων με τα ίδια ονόματα σε διαφορετικές ημέρες: όσους έζησαν στη Μικρά Ασία την 1η Νοεμβρίου και όσους μαρτύρησαν στη Ρώμη την 1η Ιουλίου.
+EN They were brothers and physicians who healed without taking payment, which is why they are called Unmercenaries.||The Orthodox calendar honours pairs of saints with the same names on different days: those of Asia Minor on 1 November and those martyred at Rome on 1 July.
+@paisios|Άγιος Παΐσιος ο Αγιορείτης|Paisios the Athonite|monastic|20
+feasts 7-12:main
+places athos:lived souroti:relics
+links porphyrios:contemporary nikodemos:tradition
+names Παΐσιος|Paisios
+wiki Paisios of Mount Athos
+EL Γεννήθηκε το 1924 στα Φάρασα της Καππαδοκίας και ήρθε βρέφος στην Ελλάδα ως πρόσφυγας. Έζησε ως μοναχός στο Άγιον Όρος, όπου τον επισκέπτονταν άνθρωποι από όλο τον κόσμο.||Κοιμήθηκε στις 12 Ιουλίου 1994 στη Σουρωτή, κοντά στη Θεσσαλονίκη, και εκεί βρίσκεται ο τάφος του. Το Οικουμενικό Πατριαρχείο τον ανακήρυξε άγιο το 2015.
+EN Born in 1924 at Pharasa in Cappadocia, he came to Greece as an infant refugee. He lived as a monk on Mount Athos, where people from all over the world came to see him.||He died on 12 July 1994 at Souroti near Thessaloniki, where his grave is. The Ecumenical Patriarchate declared him a saint in 2015.
+@nikodemos|Άγιος Νικόδημος ο Αγιορείτης|Nikodemos the Hagiorite|monastic|19
+feasts 7-14:main
+places naxos:born athos:lived
+links gregory-palamas:tradition paisios:tradition
+names Νικόδημος, Νικοδήμη|Nikodemos
+wiki Nicodemus the Hagiorite
+EL Γεννήθηκε στη Νάξο το 1749 και μόνασε στο Άγιον Όρος, όπου κοιμήθηκε στις 14 Ιουλίου 1809.||Μαζί με τον άγιο Μακάριο Κορίνθου επιμελήθηκε τη «Φιλοκαλία», συλλογή κειμένων για την προσευχή που διαβάζεται σε όλο τον ορθόδοξο κόσμο. Συνέταξε και το «Πηδάλιον», σχολιασμένη έκδοση των ιερών κανόνων.
+EN Born on Naxos in 1749, he became a monk on Mount Athos, where he died on 14 July 1809.||With Saint Makarios of Corinth he edited the Philokalia, a collection of texts on prayer that is read across the Orthodox world. He also compiled the Pedalion, an annotated edition of the sacred canons.
+@marina|Αγία Μαρίνα|Marina the Great Martyr|martyr|3
+feasts 7-17:main
+places pisidian-antioch:martyred
+links paraskevi:tradition
+names Μαρίνα|Marina
+wiki Margaret the Virgin
+EL Κόρη ειδωλολάτρη ιερέα στην Αντιόχεια της Πισιδίας, έγινε χριστιανή και μαρτύρησε σε ηλικία δεκαπέντε ετών, σύμφωνα με τον βίο της.||Στη Δύση είναι γνωστή ως Μαργαρίτα. Στην Ελλάδα την τιμούν ως προστάτιδα των παιδιών, και ξωκλήσια με το όνομά της υπάρχουν σε όλα σχεδόν τα νησιά. Είναι πολιούχος της Λέρου.
+EN The daughter of a pagan priest in Antioch of Pisidia, she became a Christian and was martyred at the age of fifteen, according to her Life.||In the West she is known as Margaret. In Greece she is honoured as a protector of children, and chapels bearing her name stand on almost every island. She is the patron of Leros.
+@elijah|Προφήτης Ηλίας|The Prophet Elijah|prophet|-9
+feasts 7-20:main
+places sinai:lived
+links john-baptist:tradition
+names Ηλίας, Ηλιάνα|Elias, Iliana
+wiki Elijah
+EL Προφήτης του Ισραήλ τον 9ο αιώνα π.Χ., στα χρόνια του βασιλιά Αχαάβ. Η Βίβλος διηγείται την ξηρασία που προφήτευσε, τη συνάντησή του με τον Θεό στο όρος Χωρήβ και την ανάληψή του με πύρινο άρμα.||Στην Ελλάδα τα εκκλησάκια του βρίσκονται σχεδόν πάντα σε κορυφές βουνών και λόφων, όπου οι πιστοί ανεβαίνουν στις 20 Ιουλίου.
+EN He was a prophet of Israel in the 9th century BC, in the days of King Ahab. The Bible tells of the drought he foretold, his meeting with God on Mount Horeb and his ascent in a chariot of fire.||In Greece his chapels almost always stand on the tops of mountains and hills, and people climb to them on 20 July.
+@paraskevi|Αγία Παρασκευή|Paraskevi the Martyr|martyr|2
+feasts 7-26:main
+places rome:born chalkida:patron komotini:patron
+links marina:tradition panteleimon:tradition
+names Παρασκευή, Βούλα, Εύη|Paraskevi, Voula, Evi
+wiki Paraskevi of Rome
+EL Κατά την παράδοση γεννήθηκε κοντά στη Ρώμη από χριστιανούς γονείς και πήρε το όνομα της ημέρας που ήρθε στον κόσμο. Μοίρασε την περιουσία της, κήρυξε και μαρτύρησε τον 2ο αιώνα.||Οι πιστοί την επικαλούνται για τις παθήσεις των ματιών. Είναι πολιούχος της Χαλκίδας, όπου ο ναός της είναι μεγάλη μεσαιωνική βασιλική.
+EN According to tradition she was born near Rome to Christian parents and was named after the day of her birth, Friday. She gave away her property, preached, and was martyred in the 2nd century.||People ask for her prayers for diseases of the eyes. She is the patron of Chalkida, where her church is a large medieval basilica.
+@panteleimon|Άγιος Παντελεήμων|Panteleimon the Healer|healer|4
+feasts 7-27:main
+places nicomedia:martyred athos:honoured
+links anargyroi:tradition barbara:tradition
+names Παντελής, Παντελεήμων|Pantelis
+wiki Saint Pantaleon
+EL Γιατρός από τη Νικομήδεια που θεράπευε τους αρρώστους χωρίς αμοιβή. Μαρτύρησε στον διωγμό του Διοκλητιανού, γύρω στο 305.||Στις εικόνες κρατά κουτί με φάρμακα και κουταλάκι. Στο Άγιον Όρος η μονή που φέρει το όνομά του είναι το ρωσικό μοναστήρι.
+EN A physician from Nicomedia, he treated the sick without payment. He was martyred in Diocletian's persecution, around 305.||In icons he holds a medicine box and a small spoon. On Mount Athos the monastery that bears his name is the Russian one.
+@kosmas-aitolos|Άγιος Κοσμάς ο Αιτωλός|Kosmas of Aetolia|equal|18
+feasts 8-24:main
+places aetolia:born athos:lived kolkondas:martyred
+links george-ioannina:tradition
+names Κοσμάς|Kosmas
+wiki Cosmas of Aetolia
+EL Γεννήθηκε στην Αιτωλία γύρω στο 1714 και μόνασε στο Άγιον Όρος. Έφυγε από εκεί για να διδάξει τους χωρικούς στην τουρκοκρατούμενη Ελλάδα και στην Αλβανία.||Περπάτησε χιλιάδες χιλιόμετρα, ίδρυσε πολλά σχολεία και μιλούσε στη γλώσσα του λαού. Εκτελέστηκε στο Κολικόντασι της Αλβανίας στις 24 Αυγούστου 1779.
+EN Born in Aetolia around 1714, he became a monk on Mount Athos. He left it to teach villagers in Ottoman Greece and Albania.||He walked thousands of kilometres, founded many schools and spoke in the language of ordinary people. He was executed at Kolkondas in Albania on 24 August 1779.
+@mamas|Άγιος Μάμας|Mamas of Caesarea|martyr|3
+feasts 9-2:main
+places caesarea:lived morphou:patron
+links basil:tradition
+names Μάμας, Μάμαντας|Mamas
+wiki Mammes of Caesarea
+EL Νεαρός βοσκός από την Καππαδοκία που μαρτύρησε γύρω στο 275. Στις εικόνες εικονίζεται πάνω σε λιοντάρι με ένα αρνί στην αγκαλιά.||Αγαπήθηκε πολύ στην Κύπρο, όπου υπάρχουν δεκάδες εκκλησίες του. Η πιο γνωστή βρίσκεται στη Μόρφου. Θεωρείται προστάτης των βοσκών.
+EN A young shepherd from Cappadocia, he was martyred around 275. Icons show him riding a lion with a lamb in his arms.||He is much loved in Cyprus, which has dozens of churches dedicated to him. The best known is in Morphou. He is regarded as the protector of shepherds.
+@bessarion|Άγιος Βησσαρίων Λαρίσης|Bessarion of Larissa|bishop|16
+feasts 9-15:main
+places trikala:patron larissa:lived
+links achillios:tradition
+names Βησσαρίων|Vissarion
+wiki el:Βησσαρίων Λαρίσης
+EL Γεννήθηκε γύρω στο 1490 στην Πύλη Τρικάλων και έγινε αρχιεπίσκοπος Λαρίσης.||Ίδρυσε κοντά στην Πύλη τη Μονή του Σωτήρος, γνωστή ως Δούσικο. Είναι πολιούχος των Τρικάλων. Την ίδια ημέρα τιμάται και ένας παλαιότερος Βησσαρίων, επίσης αρχιεπίσκοπος Λαρίσης.
+EN He was born around 1490 at Pyli near Trikala and became Archbishop of Larissa.||Near Pyli he founded the Monastery of the Saviour, known as Dousiko. He is the patron of Trikala. An earlier Bessarion, who was also Archbishop of Larissa, is honoured on the same day.
+@john-theologian|Άγιος Ιωάννης ο Θεολόγος|John the Theologian|apostle|1
+feasts 9-26:main 5-8:synaxis
+places patmos:lived ephesus:lived
+links theotokos:companion peter-paul:companion
+names Γιάννης, Θεολόγος|John, Theologos
+wiki John the Evangelist
+EL Ο μαθητής που, κατά το Ευαγγέλιο, ο Χριστός του εμπιστεύθηκε τη μητέρα του από τον Σταυρό. Η παράδοση του αποδίδει το τέταρτο Ευαγγέλιο και την Αποκάλυψη.||Εξορίστηκε στην Πάτμο, όπου το Σπήλαιο της Αποκάλυψης και η μονή του 1088 είναι μνημεία παγκόσμιας κληρονομιάς της UNESCO. Κοιμήθηκε στην Έφεσο σε βαθιά γεράματα.
+EN He is the disciple to whom, in the Gospel, Christ entrusted his mother from the Cross. Tradition ascribes to him the fourth Gospel and the Book of Revelation.||He was exiled to Patmos, where the Cave of the Apocalypse and the monastery of 1088 are a UNESCO World Heritage Site. He died at Ephesus in great old age.
+@dionysius-areopagite|Άγιος Διονύσιος ο Αρεοπαγίτης|Dionysius the Areopagite|bishop|1
+feasts 10-3:main
+places athens:patron
+links peter-paul:companion philothei:tradition
+names Διονύσης, Διονυσία|Dionysis, Dionysia
+wiki Dionysius the Areopagite
+EL Μέλος του Αρείου Πάγου, πίστεψε όταν άκουσε τον Απόστολο Παύλο να μιλά στην Αθήνα, όπως γράφουν οι Πράξεις των Αποστόλων.||Κατά την παράδοση έγινε επίσκοπος της πόλης. Η Αθήνα τον τιμά ως πολιούχο στις 3 Οκτωβρίου. Με το όνομά του κυκλοφόρησαν αργότερα σημαντικά θεολογικά συγγράμματα.
+EN A member of the court of the Areopagus, he came to believe when he heard the Apostle Paul speak in Athens, as the Acts of the Apostles records.||According to tradition he became bishop of the city. Athens honours him as its patron on 3 October. Important theological works later circulated under his name.
+@thomas|Απόστολος Θωμάς|Thomas the Apostle|apostle|1
+feasts 10-6:main P+7:main
+places chennai:martyred
+links peter-paul:companion andrew:companion
+names Θωμάς, Θωμαή|Thomas
+wiki Thomas the Apostle
+EL Ένας από τους δώδεκα. Δεν πίστεψε στην Ανάσταση ώσπου να δει ο ίδιος τις πληγές του Χριστού, και τότε ομολόγησε: «Ο Κύριός μου και ο Θεός μου».||Κατά την παράδοση κήρυξε ως την Ινδία και μαρτύρησε κοντά στο σημερινό Τσεννάι. Εκτός από τις 6 Οκτωβρίου, η πρώτη Κυριακή μετά το Πάσχα είναι αφιερωμένη στην ψηλάφησή του.
+EN One of the Twelve, he did not believe in the Resurrection until he himself saw the wounds of Christ, and then confessed: "My Lord and my God."||According to tradition he preached as far as India and was martyred near today's Chennai. Besides 6 October, the first Sunday after Easter is dedicated to his encounter with the risen Christ.
+@luke|Άγιος Λουκάς ο Ευαγγελιστής|Luke the Evangelist|apostle|1
+feasts 10-18:main
+places antioch:born thebes:martyred lamia:patron
+links peter-paul:companion theotokos:tradition
+names Λουκάς, Λουκία|Luke
+wiki Luke the Evangelist
+EL Γιατρός από την Αντιόχεια και συνεργάτης του Αποστόλου Παύλου. Έγραψε το τρίτο Ευαγγέλιο και τις Πράξεις των Αποστόλων.||Η παράδοση τον θεωρεί και πρώτο ζωγράφο εικόνων της Παναγίας. Κοιμήθηκε στη Θήβα, όπου δείχνουν ως σήμερα τον τάφο του. Είναι πολιούχος της Λαμίας και προστάτης των γιατρών.
+EN A physician from Antioch and a companion of the Apostle Paul, he wrote the third Gospel and the Acts of the Apostles.||Tradition also regards him as the first painter of icons of the Virgin Mary. He died in Thebes, where his tomb is still shown. He is the patron of Lamia and of physicians.
+@gerasimos|Άγιος Γεράσιμος Κεφαλονιάς|Gerasimos of Kefalonia|monastic|16
+feasts 10-20:relics 8-16:main
+places kefalonia:patron corinth:born
+links dionysios-zakynthos:contemporary spyridon:tradition
+names Γεράσιμος, Μάκης, Γερασιμούλα|Gerasimos, Makis
+wiki Gerasimus of Kefalonia
+EL Γόνος της οικογένειας Νοταρά από τα Τρίκαλα Κορινθίας. Έζησε στο Άγιον Όρος και στα Ιεροσόλυμα και κατέληξε στην Κεφαλονιά, όπου ίδρυσε μοναστήρι στα Ομαλά.||Κοιμήθηκε στις 15 Αυγούστου 1579. Επειδή η ημέρα ανήκει στην Παναγία, η μνήμη του είναι στις 16 Αυγούστου. Στις 20 Οκτωβρίου το νησί γιορτάζει την ανακομιδή του λειψάνου του, που λιτανεύεται ανάμεσα στους αρρώστους.
+EN A member of the Notaras family from Trikala in Corinthia, he lived on Mount Athos and in Jerusalem before settling on Kefalonia, where he founded a monastery at Omala.||He died on 15 August 1579. As that day belongs to the Virgin Mary, his memory is kept on 16 August. On 20 October the island celebrates the translation of his relics, which are carried in procession among the sick.
+@demetrios|Άγιος Δημήτριος ο Μυροβλύτης|Demetrios the Myrrh-streaming|martyr|4
+feasts 10-26:main
+places thessaloniki:patron
+links george:tradition gregory-palamas:tradition
+names Δημήτρης, Δήμητρα|Dimitris, Demetra
+wiki Demetrius of Thessaloniki
+EL Νέος από επιφανή οικογένεια της Θεσσαλονίκης που μαρτύρησε εκεί γύρω στο 306. Λέγεται Μυροβλύτης επειδή, κατά την παράδοση, από τον τάφο του ανέβλυζε μύρο.||Η βασιλική του είναι χτισμένη πάνω στον τόπο του μαρτυρίου και ανήκει στα μνημεία της UNESCO. Στις 26 Οκτωβρίου η πόλη γιορτάζει μαζί τον πολιούχο και την απελευθέρωσή της το 1912.
+EN A young man from a leading family of Thessaloniki, he was martyred there around 306. He is called Myrrh-streaming because, according to tradition, fragrant oil flowed from his tomb.||His basilica stands over the place of his martyrdom and is a UNESCO monument. On 26 October the city celebrates both its patron and its liberation in 1912.
+@nektarios|Άγιος Νεκτάριος|Nektarios of Aegina|bishop|20
+feasts 11-9:main
+places aegina:lived alexandria:lived athens:lived
+links arsenios-paros:tradition
+names Νεκτάριος, Νεκταρία|Nektarios, Nektaria
+wiki Nectarios of Aegina
+EL Γεννήθηκε στη Σηλυβρία της Θράκης το 1846. Έγινε μητροπολίτης Πενταπόλεως στην Αίγυπτο, όμως συκοφαντήθηκε και απομακρύνθηκε. Στην Αθήνα διηύθυνε τη Ριζάρειο Σχολή.||Πέρασε τα τελευταία του χρόνια στην Αίγινα, στο γυναικείο μοναστήρι που ίδρυσε. Κοιμήθηκε στις 8 Νοεμβρίου 1920 και ανακηρύχθηκε άγιος το 1961. Στις 9 Νοεμβρίου φτάνουν στο νησί χιλιάδες προσκυνητές.
+EN Born at Selymbria in Thrace in 1846, he became Metropolitan of Pentapolis in Egypt, but was slandered and removed. In Athens he directed the Rizarios School.||He spent his last years on Aegina at the women's monastery he founded. He died on 8 November 1920 and was declared a saint in 1961. Thousands of pilgrims reach the island on 9 November.
+@theoktisti|Οσία Θεοκτίστη|Theoktiste of Paros|monastic|9
+feasts 11-9:main
+places lesbos:born paros:patron
+links arsenios-paros:tradition
+names Θεοκτίστη|Theoktisti
+wiki https://www.provlima.gr/front/category/196
+EL Καταγόταν από τη Λέσβο. Πειρατές την αιχμαλώτισαν, εκείνη όμως ξέφυγε στην Πάρο, που τότε ήταν έρημη, και έζησε μόνη στο δάσος για πολλά χρόνια.||Κατά τον βίο της, τη βρήκε ένας κυνηγός στον ναό της Εκατονταπυλιανής και της έφερε τη Θεία Κοινωνία λίγο πριν κοιμηθεί. Είναι πολιούχος της Πάρου.
+EN She came from Lesbos. Pirates took her captive, but she escaped on Paros, which was then deserted, and lived alone in the woods for many years.||According to her Life, a hunter found her in the church of the Ekatontapyliani and brought her Holy Communion shortly before she died. She is the patron of Paros.
+@minas|Άγιος Μηνάς|Menas the Great Martyr|martyr|4
+feasts 11-11:main
+places heraklion:patron alexandria:honoured kastoria:patron
+links catherine:tradition
+names Μηνάς|Minas
+wiki Saint Menas
+EL Αιγύπτιος στρατιωτικός που άφησε τον στρατό όταν άρχισαν οι διωγμοί και μαρτύρησε στη Φρυγία γύρω στο 309.||Ο τάφος του κοντά στην Αλεξάνδρεια έγινε μεγάλο κέντρο προσκυνήματος, το Αμπού Μένα. Είναι πολιούχος του Ηρακλείου, όπου ο ναός του είναι από τους μεγαλύτερους στην Ελλάδα, και της Καστοριάς.
+EN An Egyptian soldier, he left the army when the persecutions began and was martyred in Phrygia around 309.||His tomb near Alexandria became a great centre of pilgrimage, Abu Mena. He is the patron of Heraklion, where his church is among the largest in Greece, and of Kastoria.
+@chrysostom|Άγιος Ιωάννης ο Χρυσόστομος|John Chrysostom|bishop|5
+feasts 11-13:main 1-27:relics
+places antioch:born constantinople:lived
+links basil:sharedFeast three-hierarchs:sharedFeast
+names Χρυσόστομος, Χρυσόστομη|Chrysostomos
+wiki John Chrysostom
+EL Γεννήθηκε στην Αντιόχεια και έγινε τόσο γνωστός για τα κηρύγματά του, ώστε ονομάστηκε Χρυσόστομος. Το 398 έγινε αρχιεπίσκοπος Κωνσταντινουπόλεως.||Μίλησε χωρίς φόβο για την πολυτέλεια των ισχυρών και εξορίστηκε. Πέθανε στα Κόμανα του Πόντου στις 14 Σεπτεμβρίου 407. Η Θεία Λειτουργία που τελείται τις περισσότερες Κυριακές φέρει το όνομά του.
+EN Born in Antioch, he became so famous for his sermons that he was called Chrysostom, the golden-mouthed. In 398 he became Archbishop of Constantinople.||He spoke fearlessly about the luxury of the powerful and was exiled. He died at Comana in Pontus on 14 September 407. The Divine Liturgy served on most Sundays bears his name.
+@gregory-palamas|Άγιος Γρηγόριος ο Παλαμάς|Gregory Palamas|bishop|14
+feasts 11-14:main P-35:main
+places constantinople:born athos:lived thessaloniki:lived
+links nikodemos:tradition demetrios:tradition
+names Γρηγόρης|Gregory
+wiki Gregory Palamas
+EL Γεννήθηκε στην Κωνσταντινούπολη το 1296 και έγινε μοναχός στο Άγιον Όρος. Υπερασπίστηκε τους ησυχαστές και τη διδασκαλία για το άκτιστο φως.||Υπήρξε αρχιεπίσκοπος Θεσσαλονίκης, όπου κοιμήθηκε το 1359. Τα λείψανά του βρίσκονται στον μητροπολιτικό ναό της πόλης. Τιμάται και τη δεύτερη Κυριακή της Μεγάλης Σαρακοστής.
+EN Born in Constantinople in 1296, he became a monk on Mount Athos. He defended the hesychasts and the teaching on the uncreated light.||He was Archbishop of Thessaloniki, where he died in 1359. His relics are in the city's cathedral. He is also honoured on the second Sunday of Great Lent.
+@catherine|Αγία Αικατερίνη|Catherine of Alexandria|martyr|4
+feasts 11-25:main
+places alexandria:martyred sinai:relics katerini:patron sitia:patron
+links barbara:tradition minas:tradition
+names Κατερίνα|Katerina, Catherine
+wiki Catherine of Alexandria
+EL Κατά την παράδοση ήταν μορφωμένη κόρη από την Αλεξάνδρεια που νίκησε σε συζήτηση τους σοφούς του αυτοκράτορα και μαρτύρησε γύρω στο 305.||Τα λείψανά της τιμώνται στη μονή του Σινά, που ιδρύθηκε από τον Ιουστινιανό τον 6ο αιώνα και φέρει το όνομά της. Είναι πολιούχος της Κατερίνης και της Σητείας.
+EN According to tradition she was a learned young woman of Alexandria who defeated the emperor's philosophers in debate and was martyred around 305.||Her relics are venerated at the monastery of Sinai, founded by Justinian in the 6th century, which bears her name. She is the patron of Katerini and Sitia.
+@andrew|Απόστολος Ανδρέας ο Πρωτόκλητος|Andrew the First-called|apostle|1
+feasts 11-30:main
+places patras:patron constantinople:honoured
+links peter-paul:family thomas:companion
+names Ανδρέας, Ανδριάνα|Andrew, Andriana
+wiki Andrew the Apostle
+EL Ψαράς από τη Βηθσαϊδά και αδελφός του Πέτρου, ήταν ο πρώτος που κάλεσε ο Χριστός. Κατά την παράδοση μαρτύρησε στην Πάτρα πάνω σε σταυρό.||Η Πάτρα τον τιμά ως πολιούχο, και στον ναό του φυλάσσεται η κάρα του, που επέστρεψε από τη Ρώμη το 1964. Είναι προστάτης του Οικουμενικού Πατριαρχείου, της Σκωτίας και της Ρουμανίας.
+EN A fisherman from Bethsaida and the brother of Peter, he was the first whom Christ called. According to tradition he was martyred at Patras on a cross.||Patras honours him as its patron, and his church keeps his skull, which returned from Rome in 1964. He is the patron of the Ecumenical Patriarchate, Scotland and Romania.
+@porphyrios|Άγιος Πορφύριος ο Καυσοκαλυβίτης|Porphyrios of Kafsokalyvia|monastic|20
+feasts 12-2:main
+places athos:lived athens:lived
+links paisios:contemporary
+names Πορφύρης, Πορφυρία|Porphyrios
+wiki Porphyrios (Bairaktaris) of Kafsokalivia
+EL Γεννήθηκε στην Εύβοια το 1906 και πήγε παιδί ακόμη στα Καυσοκαλύβια του Αγίου Όρους. Για πολλά χρόνια ήταν εφημέριος στην Πολυκλινική Αθηνών, κοντά στην Ομόνοια.||Ίδρυσε μοναστήρι στο Μήλεσι Αττικής και γύρισε στο Άγιον Όρος, όπου κοιμήθηκε στις 2 Δεκεμβρίου 1991. Ανακηρύχθηκε άγιος το 2013.
+EN Born on Evia in 1906, he went to Kafsokalyvia on Mount Athos while still a boy. For many years he was chaplain of the Athens Polyclinic near Omonia Square.||He founded a convent at Milesi in Attica and returned to Mount Athos, where he died on 2 December 1991. He was declared a saint in 2013.
+@barbara|Αγία Βαρβάρα|Barbara the Great Martyr|martyr|3
+feasts 12-4:main
+places nicomedia:martyred drama:patron rethymno:patron
+links catherine:tradition panteleimon:tradition
+names Βαρβάρα|Barbara, Varvara
+wiki Saint Barbara
+EL Κατά την παράδοση ο πατέρας της την έκλεισε σε πύργο για να την κρατήσει μακριά από τον κόσμο. Εκείνη έγινε χριστιανή και ζήτησε τρία παράθυρα για να τιμήσει την Αγία Τριάδα.||Είναι προστάτιδα του πυροβολικού και των μεταλλωρύχων, καθώς και πολιούχος της Δράμας. Σε πολλά μέρη της βόρειας Ελλάδας φτιάχνουν στη γιορτή της ένα γλυκό με σιτάρι, τη βαρβάρα.
+EN According to tradition her father shut her in a tower to keep her from the world. She became a Christian and asked for three windows in honour of the Holy Trinity.||She is the patron of artillerymen and miners, and of the city of Drama. In many parts of northern Greece people make a sweet wheat dish called varvara on her feast.
+@nicholas|Άγιος Νικόλαος|Nicholas of Myra|bishop|4
+feasts 12-6:main 5-20:relics
+places myra:lived bari:relics syros:patron volos:patron kozani:patron alexandroupoli:patron
+links spyridon:contemporary achillios:contemporary
+names Νίκος, Νικολέτα|Nicholas, Nikoleta
+wiki Saint Nicholas
+EL Επίσκοπος Μύρων της Λυκίας τον 4ο αιώνα, γνωστός για τη γενναιοδωρία του. Ο βίος του διηγείται πώς έδωσε κρυφά χρήματα για την προίκα τριών φτωχών κοριτσιών.||Οι Έλληνες ναυτικοί τον έχουν προστάτη, και το εικόνισμά του υπάρχει σχεδόν σε κάθε καράβι. Το 1087 τα λείψανά του μεταφέρθηκαν στο Μπάρι. Στη Δύση η μορφή του έγινε η βάση για τον Santa Claus.
+EN Bishop of Myra in Lycia in the 4th century, he was known for his generosity. His Life tells how he secretly gave money for the dowries of three poor girls.||Greek sailors have him as their patron, and his icon is found on almost every ship. In 1087 his relics were taken to Bari. In the West he became the basis for Santa Claus.
+@spyridon|Άγιος Σπυρίδων|Spyridon of Trimythous|bishop|4
+feasts 12-12:main
+places trimythous:lived corfu:patron piraeus:patron messolonghi:patron
+links nicholas:contemporary gerasimos:tradition
+names Σπύρος, Σπυριδούλα|Spyros, Spyridoula
+wiki Saint Spyridon
+EL Βοσκός από την Κύπρο που έγινε επίσκοπος Τριμυθούντας. Στη Σύνοδο της Νίκαιας, κατά την παράδοση, εξήγησε την Αγία Τριάδα κρατώντας ένα κεραμίδι.||Το λείψανό του βρίσκεται από τον 15ο αιώνα στην Κέρκυρα. Το νησί τον λιτανεύει τέσσερις φορές τον χρόνο, ανάμεσά τους την Κυριακή των Βαΐων και το Μεγάλο Σάββατο. Είναι πολιούχος και του Πειραιά.
+EN A shepherd from Cyprus, he became bishop of Trimythous. At the Council of Nicaea, according to tradition, he explained the Holy Trinity with a clay tile in his hand.||His relics have been on Corfu since the 15th century. The island carries them in procession four times a year, including Palm Sunday and Holy Saturday. He is also the patron of Piraeus.
+@dionysios-zakynthos|Άγιος Διονύσιος Ζακύνθου|Dionysios of Zakynthos|bishop|17
+feasts 12-17:main 8-24:relics
+places zakynthos:patron aegina:lived
+links gerasimos:contemporary
+names Διονύσης, Διονυσία|Dionysis, Dionysia
+wiki Dionysios of Zakynthos
+EL Γεννήθηκε στη Ζάκυνθο το 1547, έγινε μοναχός στα Στροφάδια και για ένα διάστημα αρχιεπίσκοπος Αίγινας.||Λέγεται άγιος της συγγνώμης, επειδή έκρυψε και φυγάδευσε τον δολοφόνο του ίδιου του αδελφού του. Κοιμήθηκε στις 17 Δεκεμβρίου 1622. Η Ζάκυνθος τον λιτανεύει δύο φορές τον χρόνο, τον Δεκέμβριο και στις 24 Αυγούστου.
+EN Born on Zakynthos in 1547, he became a monk on the Strofades islets and for a time was Archbishop of Aegina.||He is called the saint of forgiveness, because he hid the murderer of his own brother and helped him escape. He died on 17 December 1622. Zakynthos holds processions for him twice a year, in December and on 24 August.
+@stephen|Άγιος Στέφανος ο Πρωτομάρτυρας|Stephen the First Martyr|martyr|1
+feasts 12-27:main 8-2:relics
+places jerusalem:martyred
+links peter-paul:contemporary
+names Στέφανος, Στεφανία|Stephen, Stefania
+wiki Saint Stephen
+EL Ένας από τους επτά διακόνους που διάλεξε η πρώτη Εκκλησία στα Ιεροσόλυμα για να φροντίζουν τα κοινά τραπέζια. Μιλούσε με δύναμη και κατηγορήθηκε για βλασφημία.||Λιθοβολήθηκε ενώ προσευχόταν για τους διώκτες του, μπροστά στον Σαύλο, τον μετέπειτα Απόστολο Παύλο. Είναι ο πρώτος μάρτυρας της Εκκλησίας.
+EN One of the seven deacons chosen by the first Church in Jerusalem to look after the common tables, he spoke with power and was accused of blasphemy.||He was stoned to death while praying for his persecutors, in the presence of Saul, who later became the Apostle Paul. He is the first martyr of the Church.
+@lazarus|Άγιος Λάζαρος|Lazarus the Righteous|bishop|1
+feasts P-8:main 10-17:relics
+places bethany:lived larnaca:patron
+links barnabas:contemporary
+names Λάζαρος|Lazarus
+wiki Lazarus of Bethany
+EL Φίλος του Χριστού από τη Βηθανία, αδελφός της Μάρθας και της Μαρίας. Το Ευαγγέλιο του Ιωάννη διηγείται πώς ο Χριστός τον ανέστησε τέσσερις ημέρες μετά τον θάνατό του.||Κατά την παράδοση έγινε επίσκοπος Κιτίου, της σημερινής Λάρνακας, όπου σώζεται ο τάφος του κάτω από τον ναό του. Το Σάββατο του Λαζάρου η πόλη λιτανεύει την εικόνα του.
+EN A friend of Christ from Bethany, he was the brother of Martha and Mary. The Gospel of John tells how Christ raised him four days after his death.||According to tradition he became bishop of Kition, today's Larnaca, where his tomb survives beneath his church. On Lazarus Saturday the city carries his icon in procession.
+@all-saints|Άγιοι Πάντες|All Saints|group|1
+feasts P+56:main
+places athens:honoured
+links theotokos:sharedFeast
+wiki All Saints' Day
+EL Την πρώτη Κυριακή μετά την Πεντηκοστή η Ορθόδοξη Εκκλησία τιμά όλους τους αγίους μαζί, γνωστούς και άγνωστους.||Η εορτή είναι κινητή, οκτώ εβδομάδες μετά το Πάσχα. Την ημέρα αυτή γιορτάζουν και όσοι το όνομά τους δεν αντιστοιχεί σε κάποιον άγιο.
+EN On the first Sunday after Pentecost the Orthodox Church honours all the saints together, known and unknown.||The feast is movable and falls eight weeks after Easter. It is also the name day of people whose name does not belong to any saint.

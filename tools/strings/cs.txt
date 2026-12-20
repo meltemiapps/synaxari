@@ -1,0 +1,109 @@
+Mapa se načte ze služby Apple, až když o ni požádáte. Odkazy se otevírají ve vašem prohlížeči.
+O aplikaci
+Egejské pobřeží
+Vše
+Všichni světci, místa a svátky jsou uloženi v aplikaci a fungují offline.
+Zvěstování
+Apoštolové a evangelisté
+Verze aplikace
+Biskupové a učitelé
+Zde se narodil
+Byzantské město
+Kalendář
+Dnes se slaví
+%lld. století
+%lld. století př. n. l.
+Církevní kalendář
+Církevní svátek
+Zrušit filtry
+Blíží se
+Druhové
+Země
+Kypr
+Verze dat
+Datum
+Den památky
+Poušť a Svatá země
+Zde zemřel
+Zesnutí
+Uvedení do chrámu
+Rovní apoštolům
+Rodina
+Den svátku
+Film na webu
+Podle místa
+Uzdravovatelé
+Svátky
+Zde uctíván
+Když jazyk zařízení chybí
+Jónské ostrovy
+Jazyk
+Osvobození nebo sjednocení
+Život a příběh
+Související světci
+Zde žil
+Místní oslavy
+Místní slavnost
+Vzhled
+Mnoho zemí
+Mučednictví
+Mučedníci
+Mniši a mnišky
+Měsíc
+Matka Boží
+Hora Athos
+Moje místo
+Jmeniny
+Jméno nebo místo
+Státní svátek
+Narození
+Nový kalendář (Řecko, Kypr)
+Další den
+Žádné účty, žádné reklamy, žádná analytika a žádné sledování.
+Zatím žádný licencovaný obrázek
+Žádné
+Nic nebylo nalezeno. Zkuste méně filtrů.
+Pro tento den zatím není žádný záznam.
+Starý kalendář (hora Athos, Jeruzalém)
+Licence open source
+Pascha %@
+Patron
+Obrázek na webu
+Místa
+Předchozí den
+Soukromí
+Proroci
+Den pracovního klidu
+Jen dny pracovního klidu
+Související příběh
+Zde jsou uloženy ostatky
+Výsledky: %lld
+Světec dne
+Světci
+Světci dne
+Stejný jako zařízení
+Stejná doba
+Ukázkový záznam. Ještě potřebuje historickou kontrolu.
+Školní svátek
+Nastavení
+Společný svátek
+Společné svátky
+Zobrazit v Mapách Apple
+Zdroje
+Synaxari nic neshromažďuje.
+Synaxari je svobodný software. Můžete ho používat, studovat, sdílet a měnit podle GNU General Public License, verze 3 nebo novější.
+Synaxe
+Datum závisí na Pasše
+Internet používá jen mapa. Apple pak obdrží oblast, kterou si prohlížíte.
+Příběh je k dispozici v řečtině a angličtině.
+Motiv
+Toto je ukázka světců a svátků, zatím ne úplný kalendář.
+Tato ukázka zatím nemá pro tento den světce.
+Dnes
+Dnešní světec a nejbližší svátek.
+Přenesení ostatků
+Druh
+Kdy
+Kde
+Kde se slaví
+Vaše nastavení zůstává v tomto zařízení.

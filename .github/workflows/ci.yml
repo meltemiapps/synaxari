@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+name: CI
+on: [push, pull_request]
+permissions: {contents: read}
+env: {ALLOW_ANY_DISK: "1"}
+jobs:
+  audit:
+    name: No trackers, licence, data and translations
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/audit.sh
+  build:
+    name: Core tests, all targets and an unsigned archive
+    needs: audit
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen
+      - run: bash scripts/core-tests.sh
+      - run: bash scripts/build.sh
+      - run: bash scripts/archive-check.sh
+      - run: bash scripts/audit.sh --built
+      - if: failure()
+        run: tail -n 80 build/logs/*.log

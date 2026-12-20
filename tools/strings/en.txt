@@ -1,0 +1,109 @@
+A map loads from Apple only after you ask for it. Web links open in your browser.
+About
+Aegean coast
+All
+All saints, places and holidays are stored in the app and work offline.
+Annunciation
+Apostles and evangelists
+App version
+Bishops and teachers
+Born here
+Byzantine city
+Calendar
+Celebrated today
+Century %lld
+Century %lld BC
+Church calendar
+Church feast
+Clear filters
+Coming up
+Companions
+Country
+Cyprus
+Data version
+Date
+Day of remembrance
+Desert and Holy Land
+Died here
+Dormition
+Entrance into the Temple
+Equal to the apostles
+Family
+Feast day
+Film on the web
+Follow the place
+Healers
+Holidays
+Honoured here
+If the device's language is missing
+Ionian Islands
+Language
+Liberation or union
+Life and story
+Linked saints
+Lived here
+Local celebrations
+Local festival
+Look
+Many countries
+Martyrdom
+Martyrs
+Monastics
+Month
+Mother of God
+Mount Athos
+My place
+Name days
+Name or place
+National day
+Nativity
+New calendar (Greece, Cyprus)
+Next day
+No accounts, no advertising, no analytics and no tracking.
+No licensed picture yet
+None
+Nothing found. Try fewer filters.
+Nothing is recorded for this day yet.
+Old calendar (Mount Athos, Jerusalem)
+Open source licence
+Pascha %@
+Patron saint
+Picture on the web
+Places
+Previous day
+Privacy
+Prophets
+Public holiday
+Public holidays only
+Related story
+Relics kept here
+Results: %lld
+Saint of the day
+Saints
+Saints of the day
+Same as this device
+Same era
+Sample entry. It still needs a historical review.
+School celebration
+Settings
+Shared feast
+Shared feasts
+Show on Apple Maps
+Sources
+Synaxari collects nothing.
+Synaxari is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later.
+Synaxis
+The date depends on Pascha
+The map is the only part that uses the internet. Apple then receives the area you look at.
+The story is available in Greek and English.
+Theme
+This is a sample of saints and holidays, not yet the full calendar.
+This sample has no saint for this day yet.
+Today
+Today's saint and the next celebration.
+Translation of relics
+Type
+When
+Where
+Where it is celebrated
+Your settings stay on this device.

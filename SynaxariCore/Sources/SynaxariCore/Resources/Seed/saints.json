@@ -1,0 +1,3381 @@
+[
+ {
+  "id": "basil",
+  "name": {
+   "el": "Μέγας Βασίλειος",
+   "en": "Basil the Great"
+  },
+  "kind": "bishop",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 1,
+    "day": 1,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στην Καισάρεια της Καππαδοκίας γύρω στο 330 και σπούδασε στην Αθήνα, όπου έδεσε φιλία ζωής με τον Γρηγόριο τον Θεολόγο. Έγινε επίσκοπος της πατρίδας του και υπερασπίστηκε την πίστη της Νίκαιας.",
+    "Έξω από την πόλη οργάνωσε τη «Βασιλειάδα», ένα συγκρότημα για φτωχούς, αρρώστους και ταξιδιώτες. Στην Ελλάδα και στην Κύπρο η μνήμη του συμπίπτει με την Πρωτοχρονιά, και τα παιδιά περιμένουν από εκείνον τα δώρα και το φλουρί της βασιλόπιτας."
+   ],
+   "en": [
+    "He was born in Caesarea of Cappadocia around 330 and studied in Athens, where he formed a lifelong friendship with Gregory the Theologian. He became bishop of his home city and defended the faith of Nicaea.",
+    "Outside the city he organised the Basiliad, a complex that cared for the poor, the sick and travellers. In Greece and Cyprus his feast falls on New Year's Day, when children expect presents from him and families cut the vasilopita with its hidden coin."
+   ]
+  },
+  "places": [
+   {
+    "place": "caesarea",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "gregory-theologian",
+    "relation": "companion"
+   },
+   {
+    "saint": "chrysostom",
+    "relation": "sharedFeast"
+   },
+   {
+    "saint": "three-hierarchs",
+    "relation": "sharedFeast"
+   },
+   {
+    "saint": "mamas",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Βασίλης",
+    "Βασιλική"
+   ],
+   "en": [
+    "Basil",
+    "Vasiliki"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Basil_of_Caesarea"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "john-baptist",
+  "name": {
+   "el": "Άγιος Ιωάννης ο Πρόδρομος",
+   "en": "John the Forerunner (the Baptist)"
+  },
+  "kind": "prophet",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 1,
+    "day": 7,
+    "kind": "synaxis"
+   },
+   {
+    "month": 6,
+    "day": 24,
+    "kind": "nativity"
+   },
+   {
+    "month": 8,
+    "day": 29,
+    "kind": "martyrdom"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γιος του ιερέα Ζαχαρία και της Ελισάβετ, κήρυξε τη μετάνοια στην έρημο της Ιουδαίας και βάπτισε τον Χριστό στον Ιορδάνη. Ο Ηρώδης Αντίπας τον φυλάκισε και τον αποκεφάλισε.",
+    "Η Εκκλησία τον τιμά πολλές φορές μέσα στον χρόνο. Η Σύναξή του είναι την επομένη των Θεοφανίων, το Γενέσιό του στις 24 Ιουνίου συνδέεται με τις φωτιές του Κλήδονα, και η Αποτομή της κεφαλής του στις 29 Αυγούστου είναι ημέρα νηστείας."
+   ],
+   "en": [
+    "The son of the priest Zechariah and Elizabeth, he preached repentance in the Judean desert and baptised Christ in the Jordan. Herod Antipas imprisoned and beheaded him.",
+    "The Church honours him several times a year. His Synaxis is the day after Theophany, his Nativity on 24 June is linked with the midsummer fires of Klidonas, and the Beheading on 29 August is a day of fasting."
+   ]
+  },
+  "places": [
+   {
+    "place": "machaerus",
+    "role": "martyred"
+   },
+   {
+    "place": "xanthi",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "theotokos",
+    "relation": "family"
+   },
+   {
+    "saint": "elijah",
+    "relation": "tradition"
+   },
+   {
+    "saint": "john-russian",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Γιάννης",
+    "Ιωάννα"
+   ],
+   "en": [
+    "John",
+    "Joanna"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_the_Baptist"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "george-ioannina",
+  "name": {
+   "el": "Άγιος Γεώργιος ο εν Ιωαννίνοις",
+   "en": "George the New Martyr of Ioannina"
+  },
+  "kind": "martyr",
+  "century": 19,
+  "feasts": [
+   {
+    "month": 1,
+    "day": 17,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε το 1808 σε χωριό των Γρεβενών, έμεινε νωρίς ορφανός και δούλεψε ως ιπποκόμος στα Ιωάννινα. Κατηγορήθηκε ότι είχε γίνει μουσουλμάνος και επέστρεψε στον χριστιανισμό, πράγμα που αρνήθηκε.",
+    "Ομολόγησε την πίστη του και θανατώθηκε στις 17 Ιανουαρίου 1838. Είναι ο πολιούχος των Ιωαννίνων, που τον τιμούν την ημέρα του μαρτυρίου του."
+   ],
+   "en": [
+    "Born in 1808 in a village near Grevena, he was orphaned early and worked as a groom in Ioannina. He was accused of having become a Muslim and returned to Christianity, which he denied.",
+    "He confessed his faith and was put to death on 17 January 1838. He is the patron saint of Ioannina, which honours him on the day of his martyrdom."
+   ]
+  },
+  "places": [
+   {
+    "place": "ioannina",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "george",
+    "relation": "tradition"
+   },
+   {
+    "saint": "raphael-lesbos",
+    "relation": "tradition"
+   },
+   {
+    "saint": "kosmas-aitolos",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Γιώργος",
+    "Γεωργία"
+   ],
+   "en": [
+    "George",
+    "Georgia"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9D%CE%B5%CE%BF%CE%BC%CE%AC%CF%81%CF%84%CF%85%CF%81%CE%B1%CF%82_%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%93%CE%B5%CF%8E%CF%81%CE%B3%CE%B9%CE%BF%CF%82_%CE%BF_%CE%B5%CE%BD_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CE%BF%CE%B9%CF%82"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "anthony",
+  "name": {
+   "el": "Άγιος Αντώνιος ο Μέγας",
+   "en": "Anthony the Great"
+  },
+  "kind": "monastic",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 1,
+    "day": 17,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στην Αίγυπτο γύρω στο 251. Μοίρασε την περιουσία του και αποσύρθηκε στην έρημο, όπου έζησε με προσευχή και εργασία ως τα βαθιά γεράματα.",
+    "Πολλοί τον ακολούθησαν και γι' αυτό λέγεται πατέρας των μοναχών. Τον βίο του έγραψε ο Μέγας Αθανάσιος. Πολιούχος της Βέροιας είναι ένας τοπικός όσιος με το ίδιο όνομα, ο Αντώνιος ο Νέος, που τιμάται την ίδια ημέρα."
+   ],
+   "en": [
+    "He was born in Egypt around 251. He gave away his property and withdrew to the desert, where he lived by prayer and work into great old age.",
+    "So many followed him that he is called the father of monks. Athanasius the Great wrote his life. The patron of Veria is a local monk of the same name, Anthony the New, who is honoured on the same day."
+   ]
+  },
+  "places": [
+   {
+    "place": "egypt-desert",
+    "role": "lived"
+   },
+   {
+    "place": "veria",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "athanasius",
+    "relation": "companion"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Αντώνης",
+    "Αντωνία"
+   ],
+   "en": [
+    "Anthony",
+    "Antonia"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Anthony_the_Great"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "athanasius",
+  "name": {
+   "el": "Μέγας Αθανάσιος",
+   "en": "Athanasius the Great"
+  },
+  "kind": "bishop",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 1,
+    "day": 18,
+    "kind": "main"
+   },
+   {
+    "month": 5,
+    "day": 2,
+    "kind": "relics"
+   }
+  ],
+  "story": {
+   "el": [
+    "Ως νέος διάκονος πήγε στην Α΄ Οικουμενική Σύνοδο της Νίκαιας το 325 και έπειτα έγινε αρχιεπίσκοπος Αλεξανδρείας.",
+    "Για την αντίστασή του στον αρειανισμό εξορίστηκε πέντε φορές. Κοιμήθηκε το 373. Η μνήμη του στις 18 Ιανουαρίου είναι τοπική γιορτή σε πολλές ελληνικές κωμοπόλεις, όπως το Διδυμότειχο και η Αμφιλοχία."
+   ],
+   "en": [
+    "As a young deacon he attended the First Ecumenical Council at Nicaea in 325, and he later became Archbishop of Alexandria.",
+    "He was exiled five times for resisting Arianism. He died in 373. His feast on 18 January is a local holiday in many Greek towns, among them Didymoteicho and Amfilochia."
+   ]
+  },
+  "places": [
+   {
+    "place": "alexandria",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "anthony",
+    "relation": "companion"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Θανάσης",
+    "Αθανασία"
+   ],
+   "en": [
+    "Athanasios",
+    "Athanasia"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Athanasius_of_Alexandria"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "neophytos",
+  "name": {
+   "el": "Άγιος Νεόφυτος ο Έγκλειστος",
+   "en": "Neophytos the Recluse"
+  },
+  "kind": "monastic",
+  "century": 13,
+  "feasts": [
+   {
+    "month": 1,
+    "day": 24,
+    "kind": "main"
+   },
+   {
+    "month": 9,
+    "day": 28,
+    "kind": "relics"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε το 1134 στα ορεινά της Κύπρου, κοντά στα Λεύκαρα. Στα δεκαεπτά του έφυγε για μοναστήρι και αργότερα λάξευσε μόνος του το ασκητήριό του σε βράχο κοντά στην Πάφο.",
+    "Γύρω από την Εγκλείστρα του δημιουργήθηκε μοναστήρι που υπάρχει ως σήμερα. Τα γραπτά του σώζουν πολύτιμες πληροφορίες για την Κύπρο την εποχή των Σταυροφοριών."
+   ],
+   "en": [
+    "He was born in 1134 in the hills of Cyprus, near Lefkara. At seventeen he left for a monastery, and later he carved his own hermitage into a cliff near Paphos.",
+    "A monastery grew around his Enkleistra and is still there today. His writings preserve valuable information about Cyprus at the time of the Crusades."
+   ]
+  },
+  "places": [
+   {
+    "place": "paphos",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "barnabas",
+    "relation": "tradition"
+   },
+   {
+    "saint": "epiphanius",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Νεόφυτος",
+    "Νεοφύτα"
+   ],
+   "en": [
+    "Neophytos"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%9D%CE%B5%CF%8C%CF%86%CF%85%CF%84%CE%BF%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "gregory-theologian",
+  "name": {
+   "el": "Άγιος Γρηγόριος ο Θεολόγος",
+   "en": "Gregory the Theologian"
+  },
+  "kind": "bishop",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 1,
+    "day": 25,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Καππαδόκης, γιος επισκόπου και ποιητής. Σπούδασε στην Αθήνα μαζί με τον Μέγα Βασίλειο. Οι λόγοι του για την Αγία Τριάδα τού έδωσαν το όνομα Θεολόγος.",
+    "Για λίγο διάστημα υπήρξε αρχιεπίσκοπος Κωνσταντινουπόλεως και προέδρευσε στη Β΄ Οικουμενική Σύνοδο του 381. Παραιτήθηκε για να σταματήσουν οι έριδες και τελείωσε τη ζωή του ήσυχα στην πατρίδα του."
+   ],
+   "en": [
+    "A Cappadocian, a bishop's son and a poet, he studied in Athens together with Basil the Great. His orations on the Holy Trinity earned him the name Theologian.",
+    "For a short time he was Archbishop of Constantinople and presided at the Second Ecumenical Council in 381. He resigned to end the quarrels there and finished his life quietly in his homeland."
+   ]
+  },
+  "places": [
+   {
+    "place": "nazianzus",
+    "role": "lived"
+   },
+   {
+    "place": "constantinople",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "basil",
+    "relation": "companion"
+   },
+   {
+    "saint": "three-hierarchs",
+    "relation": "sharedFeast"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Γρηγόρης",
+    "Γρηγορία"
+   ],
+   "en": [
+    "Gregory"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gregory_of_Nazianzus"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "three-hierarchs",
+  "name": {
+   "el": "Οι Τρεις Ιεράρχες",
+   "en": "The Three Holy Hierarchs"
+  },
+  "kind": "group",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 1,
+    "day": 30,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Κοινή εορτή του Μεγάλου Βασιλείου, του Γρηγορίου του Θεολόγου και του Ιωάννου του Χρυσοστόμου. Κατά την παράδοση καθιερώθηκε τον 11ο αιώνα στην Κωνσταντινούπολη, όταν οι πιστοί διαφωνούσαν για το ποιος από τους τρεις ήταν ο μεγαλύτερος.",
+    "Οι τρεις τιμώνται ως προστάτες της παιδείας, και η 30ή Ιανουαρίου είναι σχολική γιορτή στην Ελλάδα και στην Κύπρο."
+   ],
+   "en": [
+    "The joint feast of Basil the Great, Gregory the Theologian and John Chrysostom. According to tradition it was established in 11th-century Constantinople, when the faithful argued over which of the three was the greatest.",
+    "The three are honoured as patrons of learning, and 30 January is a school celebration in Greece and Cyprus."
+   ]
+  },
+  "places": [
+   {
+    "place": "constantinople",
+    "role": "honoured"
+   }
+  ],
+  "links": [
+   {
+    "saint": "basil",
+    "relation": "sharedFeast"
+   },
+   {
+    "saint": "gregory-theologian",
+    "relation": "sharedFeast"
+   },
+   {
+    "saint": "chrysostom",
+    "relation": "sharedFeast"
+   }
+  ],
+  "nameDays": {
+   "el": [],
+   "en": []
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Three_Holy_Hierarchs"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "arsenios-paros",
+  "name": {
+   "el": "Όσιος Αρσένιος ο εν Πάρω",
+   "en": "Arsenios of Paros"
+  },
+  "kind": "monastic",
+  "century": 19,
+  "feasts": [
+   {
+    "month": 1,
+    "day": 31,
+    "kind": "main"
+   },
+   {
+    "month": 8,
+    "day": 18,
+    "kind": "relics"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στα Ιωάννινα το 1800 και έζησε ως μοναχός στην Πάρο, όπου έγινε γνωστός πνευματικός στις Κυκλάδες. Κοιμήθηκε στις 31 Ιανουαρίου 1877.",
+    "Ο τάφος του βρίσκεται στη Μονή του Χριστού στο Δάσος. Εκεί γίνεται μεγάλο πανηγύρι στις 18 Αυγούστου, ημέρα της ανακομιδής των λειψάνων του. Το Οικουμενικό Πατριαρχείο τον ανακήρυξε άγιο το 1967."
+   ],
+   "en": [
+    "Born in Ioannina in 1800, he lived as a monk on Paros and became a well-known confessor across the Cyclades. He died on 31 January 1877.",
+    "His tomb is at the Monastery of Christ of the Forest. A large festival is held there on 18 August, the day his relics were translated. The Ecumenical Patriarchate declared him a saint in 1967."
+   ]
+  },
+  "places": [
+   {
+    "place": "paros",
+    "role": "lived"
+   },
+   {
+    "place": "ioannina",
+    "role": "born"
+   }
+  ],
+  "links": [
+   {
+    "saint": "nektarios",
+    "relation": "tradition"
+   },
+   {
+    "saint": "theoktisti",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Αρσένης",
+    "Αρσενία"
+   ],
+   "en": [
+    "Arsenios"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://www.oca.org/saints/lives/2006/08/18/102338-venerable-arsenius-of-paros"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "haralambos",
+  "name": {
+   "el": "Άγιος Χαράλαμπος",
+   "en": "Haralambos"
+  },
+  "kind": "martyr",
+  "century": 3,
+  "feasts": [
+   {
+    "month": 2,
+    "day": 10,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Κατά την παράδοση ήταν ιερέας στη Μαγνησία της Μικράς Ασίας και μαρτύρησε σε πολύ μεγάλη ηλικία, στα χρόνια του αυτοκράτορα Σεπτιμίου Σεβήρου.",
+    "Ο λαός τον επικαλούνταν ως προστάτη από την πανώλη. Είναι πολιούχος του Πύργου Ηλείας και της Πρέβεζας."
+   ],
+   "en": [
+    "According to tradition he was a priest in Magnesia in Asia Minor and was martyred at a very great age under the emperor Septimius Severus.",
+    "People called on him for protection from the plague. He is the patron saint of Pyrgos in Ilia and of Preveza."
+   ]
+  },
+  "places": [
+   {
+    "place": "magnesia",
+    "role": "lived"
+   },
+   {
+    "place": "pyrgos",
+    "role": "patron"
+   },
+   {
+    "place": "preveza",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "paraskevi",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Χάρης",
+    "Χαραλαμπία"
+   ],
+   "en": [
+    "Haris",
+    "Harry"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Charalambos"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "philothei",
+  "name": {
+   "el": "Αγία Φιλοθέη η Αθηναία",
+   "en": "Philothei of Athens"
+  },
+  "kind": "martyr",
+  "century": 16,
+  "feasts": [
+   {
+    "month": 2,
+    "day": 19,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Η Ρεβούλα Μπενιζέλου γεννήθηκε στην Αθήνα το 1522, σε πλούσια οικογένεια. Χήρεψε νέα, έγινε μοναχή και ίδρυσε μοναστήρι.",
+    "Με την περιουσία της έφτιαξε χώρους περίθαλψης και έδωσε καταφύγιο σε γυναίκες που κινδύνευαν. Πέθανε τον Φεβρουάριο του 1589 από τους ξυλοδαρμούς που υπέστη. Το λείψανό της φυλάσσεται στη Μητρόπολη Αθηνών."
+   ],
+   "en": [
+    "Revoula Benizelos was born in Athens in 1522 to a wealthy family. Widowed young, she became a nun and founded a convent.",
+    "She used her fortune to care for the sick and gave shelter to women in danger. She died in February 1589 from the beatings she had suffered. Her relics are kept in the Metropolitan Cathedral of Athens."
+   ]
+  },
+  "places": [
+   {
+    "place": "athens",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "dionysius-areopagite",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Φιλοθέη"
+   ],
+   "en": [
+    "Philothei"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Philothei"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "theodora-arta",
+  "name": {
+   "el": "Αγία Θεοδώρα της Άρτας",
+   "en": "Theodora of Arta"
+  },
+  "kind": "monastic",
+  "century": 13,
+  "feasts": [
+   {
+    "month": 3,
+    "day": 11,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Σύζυγος του Μιχαήλ Β΄, ηγεμόνα της Ηπείρου. Ο άντρας της την έδιωξε ενώ ήταν έγκυος και για πέντε χρόνια έζησε φτωχικά, ώσπου εκείνος μετάνιωσε και την κάλεσε πίσω.",
+    "Ίδρυσε στην Άρτα το μοναστήρι του Αγίου Γεωργίου, όπου έζησε ως μοναχή μετά τον θάνατό του. Ο ναός φέρει σήμερα το όνομά της και η πόλη την τιμά ως πολιούχο."
+   ],
+   "en": [
+    "She was the wife of Michael II, ruler of Epirus. Her husband sent her away while she was pregnant, and for five years she lived in poverty until he repented and called her back.",
+    "In Arta she founded the convent of Saint George, where she lived as a nun after his death. The church now bears her name and the city honours her as its patron."
+   ]
+  },
+  "places": [
+   {
+    "place": "arta",
+    "role": "patron"
+   },
+   {
+    "place": "thessaloniki",
+    "role": "born"
+   }
+  ],
+  "links": [
+   {
+    "saint": "demetrios",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Θεοδώρα",
+    "Δώρα"
+   ],
+   "en": [
+    "Theodora"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Theodora_of_Arta"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "theotokos",
+  "name": {
+   "el": "Υπεραγία Θεοτόκος",
+   "en": "The Most Holy Theotokos"
+  },
+  "kind": "theotokos",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 8,
+    "day": 15,
+    "kind": "dormition"
+   },
+   {
+    "month": 3,
+    "day": 25,
+    "kind": "annunciation"
+   },
+   {
+    "month": 9,
+    "day": 8,
+    "kind": "nativity"
+   },
+   {
+    "month": 11,
+    "day": 21,
+    "kind": "entrance"
+   }
+  ],
+  "story": {
+   "el": [
+    "Η Παναγία, η μητέρα του Χριστού, έχει την πρώτη θέση ανάμεσα στους αγίους. Η Κοίμησή της στις 15 Αυγούστου λέγεται και «Πάσχα του καλοκαιριού» και γιορτάζεται σε όλη την Ελλάδα και την Κύπρο.",
+    "Στην Τήνο χιλιάδες προσκυνητές φτάνουν στον ναό της Ευαγγελίστριας, και στην Πάρο γιορτάζει η Εκατονταπυλιανή. Ο Ευαγγελισμός στις 25 Μαρτίου συμπίπτει με την εθνική εορτή της Ελλάδας."
+   ],
+   "en": [
+    "The Virgin Mary, the mother of Christ, holds the first place among the saints. Her Dormition on 15 August is often called the Easter of summer and is celebrated all over Greece and Cyprus.",
+    "On Tinos thousands of pilgrims come to the church of the Evangelistria, and on Paros the Ekatontapyliani keeps its feast. The Annunciation on 25 March falls on the national day of Greece."
+   ]
+  },
+  "places": [
+   {
+    "place": "jerusalem",
+    "role": "lived"
+   },
+   {
+    "place": "tinos",
+    "role": "honoured"
+   },
+   {
+    "place": "paros",
+    "role": "honoured"
+   },
+   {
+    "place": "chania",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "john-baptist",
+    "relation": "family"
+   },
+   {
+    "saint": "john-theologian",
+    "relation": "companion"
+   },
+   {
+    "saint": "luke",
+    "relation": "tradition"
+   },
+   {
+    "saint": "all-saints",
+    "relation": "sharedFeast"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Μαρία",
+    "Παναγιώτης",
+    "Δέσποινα"
+   ],
+   "en": [
+    "Maria",
+    "Panagiotis",
+    "Despina"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus",
+   "https://en.wikipedia.org/wiki/Presentation_of_Mary"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "george",
+  "name": {
+   "el": "Άγιος Γεώργιος ο Τροπαιοφόρος",
+   "en": "George the Trophy-bearer"
+  },
+  "kind": "martyr",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 4,
+    "day": 23,
+    "kind": "main",
+    "notBeforePaschaPlus": 1
+   }
+  ],
+  "story": {
+   "el": [
+    "Στρατιωτικός με καταγωγή από την Καππαδοκία, κατά την παράδοση, που μαρτύρησε το 303 στον διωγμό του Διοκλητιανού. Ο τάφος του τιμάται στη Λύδδα.",
+    "Όταν η 23η Απριλίου πέφτει πριν από το Πάσχα, η εορτή του μεταφέρεται στη Δευτέρα της Διακαινησίμου. Τιμάται σε όλο τον κόσμο, από τη Γεωργία ως την Αγγλία, και είναι προστάτης του ελληνικού Στρατού Ξηράς."
+   ],
+   "en": [
+    "According to tradition he was a soldier from a Cappadocian family who was martyred in 303 in Diocletian's persecution. His tomb is venerated at Lydda.",
+    "When 23 April falls before Easter, his feast moves to Bright Monday. He is honoured across the world, from Georgia to England, and is the patron of the Hellenic Army."
+   ]
+  },
+  "places": [
+   {
+    "place": "lydda",
+    "role": "martyred"
+   }
+  ],
+  "links": [
+   {
+    "saint": "demetrios",
+    "relation": "tradition"
+   },
+   {
+    "saint": "mark",
+    "relation": "tradition"
+   },
+   {
+    "saint": "george-ioannina",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Γιώργος",
+    "Γεωργία"
+   ],
+   "en": [
+    "George",
+    "Georgia"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_George"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "mark",
+  "name": {
+   "el": "Άγιος Μάρκος ο Ευαγγελιστής",
+   "en": "Mark the Evangelist"
+  },
+  "kind": "apostle",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 4,
+    "day": 25,
+    "kind": "main",
+    "notBeforePaschaPlus": 2
+   }
+  ],
+  "story": {
+   "el": [
+    "Συγγραφέας του δεύτερου Ευαγγελίου. Συνδέεται με τον Απόστολο Πέτρο και συνόδευσε τον Παύλο και τον Βαρνάβα, που ήταν συγγενής του.",
+    "Κατά την παράδοση ίδρυσε την Εκκλησία της Αλεξάνδρειας και μαρτύρησε εκεί. Όταν το Πάσχα πέφτει αργά, η εορτή του μεταφέρεται στην Τρίτη της Διακαινησίμου."
+   ],
+   "en": [
+    "He wrote the second Gospel. He is associated with the Apostle Peter and accompanied Paul and Barnabas, who was his relative.",
+    "According to tradition he founded the Church of Alexandria and was martyred there. When Easter is late, his feast moves to Bright Tuesday."
+   ]
+  },
+  "places": [
+   {
+    "place": "alexandria",
+    "role": "martyred"
+   }
+  ],
+  "links": [
+   {
+    "saint": "peter-paul",
+    "relation": "companion"
+   },
+   {
+    "saint": "barnabas",
+    "relation": "family"
+   },
+   {
+    "saint": "george",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Μάρκος",
+    "Μαρκία"
+   ],
+   "en": [
+    "Mark"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mark_the_Evangelist"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "raphael-lesbos",
+  "name": {
+   "el": "Άγιοι Ραφαήλ, Νικόλαος και Ειρήνη",
+   "en": "Raphael, Nicholas and Irene of Lesbos"
+  },
+  "kind": "martyr",
+  "century": 15,
+  "feasts": [
+   {
+    "pascha": 2,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Μαρτύρησαν στη Λέσβο το 1463, λίγο μετά την κατάκτηση του νησιού από τους Οθωμανούς. Η Ειρήνη ήταν δώδεκα ετών.",
+    "Η μνήμη τους αναβίωσε το 1959, όταν βρέθηκαν τάφοι στη θέση Καρυές, κοντά στη Θερμή. Εκεί χτίστηκε γυναικείο μοναστήρι. Γιορτάζουν την Τρίτη της Διακαινησίμου, δύο ημέρες μετά το Πάσχα."
+   ],
+   "en": [
+    "They were martyred on Lesbos in 1463, shortly after the Ottoman conquest of the island. Irene was twelve years old.",
+    "Their memory revived in 1959, when graves were found at Karyes near Thermi. A women's monastery was built there. Their feast is Bright Tuesday, two days after Easter."
+   ]
+  },
+  "places": [
+   {
+    "place": "lesbos",
+    "role": "martyred"
+   }
+  ],
+  "links": [
+   {
+    "saint": "george-ioannina",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Ραφαήλ",
+    "Ραφαέλα",
+    "Νικόλαος",
+    "Ειρήνη"
+   ],
+   "en": [
+    "Raphael",
+    "Nicholas",
+    "Irene"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CE%B9_%CE%A1%CE%B1%CF%86%CE%B1%CE%AE%CE%BB,_%CE%9D%CE%B9%CE%BA%CF%8C%CE%BB%CE%B1%CE%BF%CF%82_%CE%BA%CE%B1%CE%B9_%CE%95%CE%B9%CF%81%CE%AE%CE%BD%CE%B7"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "cyril-methodius",
+  "name": {
+   "el": "Άγιοι Κύριλλος και Μεθόδιος",
+   "en": "Cyril and Methodius"
+  },
+  "kind": "equal",
+  "century": 9,
+  "feasts": [
+   {
+    "month": 5,
+    "day": 11,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Αδέλφια από τη Θεσσαλονίκη, στάλθηκαν τον 9ο αιώνα στη Μεγάλη Μοραβία. Για να μεταφράσουν τη Γραφή και τη λατρεία, ο Κύριλλος δημιούργησε την πρώτη σλαβική γραφή.",
+    "Ονομάζονται ισαπόστολοι και φωτιστές των Σλάβων. Η Βουλγαρία τους γιορτάζει με αργία στις 24 Μαΐου, η Τσεχία και η Σλοβακία στις 5 Ιουλίου."
+   ],
+   "en": [
+    "Brothers from Thessaloniki, they were sent to Great Moravia in the 9th century. To translate the Scriptures and the services, Cyril created the first Slavic alphabet.",
+    "They are called equal to the apostles and enlighteners of the Slavs. Bulgaria keeps a public holiday for them on 24 May, and Czechia and Slovakia on 5 July."
+   ]
+  },
+  "places": [
+   {
+    "place": "thessaloniki",
+    "role": "born"
+   },
+   {
+    "place": "velehrad",
+    "role": "lived"
+   },
+   {
+    "place": "rome",
+    "role": "relics"
+   }
+  ],
+  "links": [
+   {
+    "saint": "demetrios",
+    "relation": "tradition"
+   },
+   {
+    "saint": "constantine-helen",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Κύριλλος",
+    "Μεθόδιος"
+   ],
+   "en": [
+    "Cyril",
+    "Methodius"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saints_Cyril_and_Methodius"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "epiphanius",
+  "name": {
+   "el": "Άγιος Επιφάνιος Κύπρου",
+   "en": "Epiphanius of Cyprus"
+  },
+  "kind": "bishop",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 5,
+    "day": 12,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στην Παλαιστίνη, έζησε ως μοναχός και έγινε επίσκοπος Σαλαμίνας, της τότε Κωνσταντίας, στην Κύπρο.",
+    "Έγραψε το «Πανάριον», ένα μεγάλο έργο για τις αιρέσεις της εποχής του. Πέθανε στη θάλασσα το 403, ενώ επέστρεφε από την Κωνσταντινούπολη. Ερείπια της βασιλικής του σώζονται στη Σαλαμίνα."
+   ],
+   "en": [
+    "Born in Palestine, he lived as a monk and became bishop of Salamis in Cyprus, then called Constantia.",
+    "He wrote the Panarion, a large work on the heresies of his time. He died at sea in 403 on the way home from Constantinople. The ruins of his basilica survive at Salamis."
+   ]
+  },
+  "places": [
+   {
+    "place": "salamis",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "barnabas",
+    "relation": "tradition"
+   },
+   {
+    "saint": "chrysostom",
+    "relation": "contemporary"
+   },
+   {
+    "saint": "neophytos",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Επιφάνιος",
+    "Επιφανία"
+   ],
+   "en": [
+    "Epiphanios"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Epiphanius_of_Salamis"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "achillios",
+  "name": {
+   "el": "Άγιος Αχίλλιος Λαρίσης",
+   "en": "Achillios of Larissa"
+  },
+  "kind": "bishop",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 5,
+    "day": 15,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Επίσκοπος Λαρίσης στα χρόνια του Μεγάλου Κωνσταντίνου. Κατά την παράδοση πήρε μέρος στην Α΄ Οικουμενική Σύνοδο της Νίκαιας το 325.",
+    "Είναι πολιούχος της Λάρισας και των Γρεβενών. Το νησάκι Άγιος Αχίλλειος στη Μικρή Πρέσπα πήρε το όνομά του από τη βασιλική όπου μεταφέρθηκαν τα λείψανά του."
+   ],
+   "en": [
+    "He was bishop of Larissa in the time of Constantine the Great. According to tradition he took part in the First Ecumenical Council at Nicaea in 325.",
+    "He is the patron saint of Larissa and Grevena. The islet of Agios Achillios in Lesser Prespa is named after the basilica to which his relics were taken."
+   ]
+  },
+  "places": [
+   {
+    "place": "larissa",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "nicholas",
+    "relation": "contemporary"
+   },
+   {
+    "saint": "spyridon",
+    "relation": "contemporary"
+   },
+   {
+    "saint": "bessarion",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Αχιλλέας"
+   ],
+   "en": [
+    "Achilleas"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Achillius_of_Larissa"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "constantine-helen",
+  "name": {
+   "el": "Άγιοι Κωνσταντίνος και Ελένη",
+   "en": "Constantine and Helen"
+  },
+  "kind": "equal",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 5,
+    "day": 21,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Ο αυτοκράτορας Κωνσταντίνος έπαψε τους διωγμούς των χριστιανών, συγκάλεσε τη Σύνοδο της Νίκαιας το 325 και ίδρυσε την Κωνσταντινούπολη. Πέθανε στις 22 Μαΐου 337.",
+    "Η μητέρα του Ελένη ταξίδεψε στους Αγίους Τόπους και, κατά την παράδοση, βρήκε τον Τίμιο Σταυρό. Γιορτάζουν μαζί στις 21 Μαΐου, σε μια από τις μεγαλύτερες ονομαστικές εορτές στην Ελλάδα."
+   ],
+   "en": [
+    "The emperor Constantine ended the persecution of Christians, called the Council of Nicaea in 325 and founded Constantinople. He died on 22 May 337.",
+    "His mother Helen travelled to the Holy Land and, according to tradition, found the True Cross. They share a feast on 21 May, one of the biggest name days in Greece."
+   ]
+  },
+  "places": [
+   {
+    "place": "constantinople",
+    "role": "lived"
+   },
+   {
+    "place": "jerusalem",
+    "role": "honoured"
+   },
+   {
+    "place": "rome",
+    "role": "honoured"
+   }
+  ],
+  "links": [
+   {
+    "saint": "nicholas",
+    "relation": "contemporary"
+   },
+   {
+    "saint": "cyril-methodius",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Κωνσταντίνος",
+    "Κωνσταντίνα",
+    "Ελένη"
+   ],
+   "en": [
+    "Constantine",
+    "Constantina",
+    "Helen"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Constantine_the_Great"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "john-russian",
+  "name": {
+   "el": "Άγιος Ιωάννης ο Ρώσος",
+   "en": "John the Russian"
+  },
+  "kind": "monastic",
+  "century": 18,
+  "feasts": [
+   {
+    "month": 5,
+    "day": 27,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Στρατιώτης που αιχμαλωτίστηκε σε πόλεμο με τους Οθωμανούς και πουλήθηκε δούλος στο Προκόπι της Καππαδοκίας. Δούλευε σε στάβλο και κράτησε την πίστη του ως τον θάνατό του το 1730.",
+    "Οι πρόσφυγες του Προκοπίου έφεραν το λείψανό του στην Ελλάδα με την ανταλλαγή των πληθυσμών. Βρίσκεται στο Νέο Προκόπι της Εύβοιας, έναν από τους πιο γνωστούς τόπους προσκυνήματος της χώρας."
+   ],
+   "en": [
+    "A soldier captured in a war with the Ottomans, he was sold as a slave at Prokopi (Ürgüp) in Cappadocia. He worked in a stable and kept his faith until his death in 1730.",
+    "Refugees from Prokopi brought his relics to Greece with the exchange of populations. They are in Neo Prokopi on Evia, one of the best-known places of pilgrimage in the country."
+   ]
+  },
+  "places": [
+   {
+    "place": "urgup",
+    "role": "lived"
+   },
+   {
+    "place": "prokopi",
+    "role": "relics"
+   }
+  ],
+  "links": [
+   {
+    "saint": "john-baptist",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Γιάννης",
+    "Ιωάννα"
+   ],
+   "en": [
+    "John",
+    "Joanna"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_the_Russian"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "barnabas",
+  "name": {
+   "el": "Απόστολος Βαρνάβας",
+   "en": "Barnabas the Apostle"
+  },
+  "kind": "apostle",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 6,
+    "day": 11,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Κύπριος Λευίτης, από τα πρώτα μέλη της Εκκλησίας των Ιεροσολύμων. Πούλησε το χωράφι του και έδωσε τα χρήματα στους Αποστόλους. Με τον Παύλο περιόδευσε στην Κύπρο και στη Μικρά Ασία.",
+    "Κατά την παράδοση μαρτύρησε στη Σαλαμίνα. Τιμάται ως ιδρυτής και προστάτης της Εκκλησίας της Κύπρου, που γιορτάζει στις 11 Ιουνίου."
+   ],
+   "en": [
+    "A Levite from Cyprus, he was among the first members of the Church of Jerusalem. He sold a field and gave the money to the Apostles. With Paul he travelled through Cyprus and Asia Minor.",
+    "According to tradition he was martyred at Salamis. He is honoured as the founder and protector of the Church of Cyprus, which celebrates him on 11 June."
+   ]
+  },
+  "places": [
+   {
+    "place": "salamis",
+    "role": "martyred"
+   }
+  ],
+  "links": [
+   {
+    "saint": "peter-paul",
+    "relation": "companion"
+   },
+   {
+    "saint": "mark",
+    "relation": "family"
+   },
+   {
+    "saint": "neophytos",
+    "relation": "tradition"
+   },
+   {
+    "saint": "epiphanius",
+    "relation": "tradition"
+   },
+   {
+    "saint": "lazarus",
+    "relation": "contemporary"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Βαρνάβας"
+   ],
+   "en": [
+    "Barnabas"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Barnabas"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "peter-paul",
+  "name": {
+   "el": "Άγιοι Απόστολοι Πέτρος και Παύλος",
+   "en": "Peter and Paul the Apostles"
+  },
+  "kind": "apostle",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 6,
+    "day": 29,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Ο Πέτρος, ψαράς από τη Γαλιλαία, ήταν ο κορυφαίος των δώδεκα. Ο Παύλος από την Ταρσό, πρώην διώκτης, έφερε το Ευαγγέλιο στην Ευρώπη. Μαρτύρησαν στη Ρώμη στα χρόνια του Νέρωνα.",
+    "Ο Παύλος αποβιβάστηκε στη Νεάπολη, τη σημερινή Καβάλα, και κήρυξε στους Φιλίππους, στη Θεσσαλονίκη, στη Βέροια, στην Αθήνα και στην Κόρινθο. Η Καβάλα και η Κόρινθος τον τιμούν ως πολιούχο."
+   ],
+   "en": [
+    "Peter, a fisherman from Galilee, was the leader of the Twelve. Paul of Tarsus, once a persecutor, brought the Gospel to Europe. Both were martyred in Rome under Nero.",
+    "Paul landed at Neapolis, today's Kavala, and preached at Philippi, Thessaloniki, Veria, Athens and Corinth. Kavala and Corinth honour him as their patron."
+   ]
+  },
+  "places": [
+   {
+    "place": "rome",
+    "role": "martyred"
+   },
+   {
+    "place": "corinth",
+    "role": "patron"
+   },
+   {
+    "place": "kavala",
+    "role": "patron"
+   },
+   {
+    "place": "paphos",
+    "role": "honoured"
+   }
+  ],
+  "links": [
+   {
+    "saint": "barnabas",
+    "relation": "companion"
+   },
+   {
+    "saint": "mark",
+    "relation": "companion"
+   },
+   {
+    "saint": "luke",
+    "relation": "companion"
+   },
+   {
+    "saint": "andrew",
+    "relation": "family"
+   },
+   {
+    "saint": "john-theologian",
+    "relation": "companion"
+   },
+   {
+    "saint": "dionysius-areopagite",
+    "relation": "companion"
+   },
+   {
+    "saint": "thomas",
+    "relation": "companion"
+   },
+   {
+    "saint": "stephen",
+    "relation": "contemporary"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Πέτρος",
+    "Παύλος",
+    "Παυλίνα"
+   ],
+   "en": [
+    "Peter",
+    "Paul",
+    "Pavlina"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Peter"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "anargyroi",
+  "name": {
+   "el": "Άγιοι Ανάργυροι Κοσμάς και Δαμιανός",
+   "en": "Cosmas and Damian the Unmercenaries"
+  },
+  "kind": "healer",
+  "century": 3,
+  "feasts": [
+   {
+    "month": 11,
+    "day": 1,
+    "kind": "main"
+   },
+   {
+    "month": 7,
+    "day": 1,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Αδέλφια γιατροί που θεράπευαν χωρίς να παίρνουν χρήματα, γι' αυτό ονομάζονται Ανάργυροι.",
+    "Το ορθόδοξο εορτολόγιο τιμά ζεύγη αγίων με τα ίδια ονόματα σε διαφορετικές ημέρες: όσους έζησαν στη Μικρά Ασία την 1η Νοεμβρίου και όσους μαρτύρησαν στη Ρώμη την 1η Ιουλίου."
+   ],
+   "en": [
+    "They were brothers and physicians who healed without taking payment, which is why they are called Unmercenaries.",
+    "The Orthodox calendar honours pairs of saints with the same names on different days: those of Asia Minor on 1 November and those martyred at Rome on 1 July."
+   ]
+  },
+  "places": [
+   {
+    "place": "rome",
+    "role": "honoured"
+   }
+  ],
+  "links": [
+   {
+    "saint": "panteleimon",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Κοσμάς",
+    "Δαμιανός",
+    "Ανάργυρος"
+   ],
+   "en": [
+    "Cosmas",
+    "Damian",
+    "Argyris"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saints_Cosmas_and_Damian"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "paisios",
+  "name": {
+   "el": "Άγιος Παΐσιος ο Αγιορείτης",
+   "en": "Paisios the Athonite"
+  },
+  "kind": "monastic",
+  "century": 20,
+  "feasts": [
+   {
+    "month": 7,
+    "day": 12,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε το 1924 στα Φάρασα της Καππαδοκίας και ήρθε βρέφος στην Ελλάδα ως πρόσφυγας. Έζησε ως μοναχός στο Άγιον Όρος, όπου τον επισκέπτονταν άνθρωποι από όλο τον κόσμο.",
+    "Κοιμήθηκε στις 12 Ιουλίου 1994 στη Σουρωτή, κοντά στη Θεσσαλονίκη, και εκεί βρίσκεται ο τάφος του. Το Οικουμενικό Πατριαρχείο τον ανακήρυξε άγιο το 2015."
+   ],
+   "en": [
+    "Born in 1924 at Pharasa in Cappadocia, he came to Greece as an infant refugee. He lived as a monk on Mount Athos, where people from all over the world came to see him.",
+    "He died on 12 July 1994 at Souroti near Thessaloniki, where his grave is. The Ecumenical Patriarchate declared him a saint in 2015."
+   ]
+  },
+  "places": [
+   {
+    "place": "athos",
+    "role": "lived"
+   },
+   {
+    "place": "souroti",
+    "role": "relics"
+   }
+  ],
+  "links": [
+   {
+    "saint": "porphyrios",
+    "relation": "contemporary"
+   },
+   {
+    "saint": "nikodemos",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Παΐσιος"
+   ],
+   "en": [
+    "Paisios"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paisios_of_Mount_Athos"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "nikodemos",
+  "name": {
+   "el": "Άγιος Νικόδημος ο Αγιορείτης",
+   "en": "Nikodemos the Hagiorite"
+  },
+  "kind": "monastic",
+  "century": 19,
+  "feasts": [
+   {
+    "month": 7,
+    "day": 14,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στη Νάξο το 1749 και μόνασε στο Άγιον Όρος, όπου κοιμήθηκε στις 14 Ιουλίου 1809.",
+    "Μαζί με τον άγιο Μακάριο Κορίνθου επιμελήθηκε τη «Φιλοκαλία», συλλογή κειμένων για την προσευχή που διαβάζεται σε όλο τον ορθόδοξο κόσμο. Συνέταξε και το «Πηδάλιον», σχολιασμένη έκδοση των ιερών κανόνων."
+   ],
+   "en": [
+    "Born on Naxos in 1749, he became a monk on Mount Athos, where he died on 14 July 1809.",
+    "With Saint Makarios of Corinth he edited the Philokalia, a collection of texts on prayer that is read across the Orthodox world. He also compiled the Pedalion, an annotated edition of the sacred canons."
+   ]
+  },
+  "places": [
+   {
+    "place": "naxos",
+    "role": "born"
+   },
+   {
+    "place": "athos",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "gregory-palamas",
+    "relation": "tradition"
+   },
+   {
+    "saint": "paisios",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Νικόδημος",
+    "Νικοδήμη"
+   ],
+   "en": [
+    "Nikodemos"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nicodemus_the_Hagiorite"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "marina",
+  "name": {
+   "el": "Αγία Μαρίνα",
+   "en": "Marina the Great Martyr"
+  },
+  "kind": "martyr",
+  "century": 3,
+  "feasts": [
+   {
+    "month": 7,
+    "day": 17,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Κόρη ειδωλολάτρη ιερέα στην Αντιόχεια της Πισιδίας, έγινε χριστιανή και μαρτύρησε σε ηλικία δεκαπέντε ετών, σύμφωνα με τον βίο της.",
+    "Στη Δύση είναι γνωστή ως Μαργαρίτα. Στην Ελλάδα την τιμούν ως προστάτιδα των παιδιών, και ξωκλήσια με το όνομά της υπάρχουν σε όλα σχεδόν τα νησιά. Είναι πολιούχος της Λέρου."
+   ],
+   "en": [
+    "The daughter of a pagan priest in Antioch of Pisidia, she became a Christian and was martyred at the age of fifteen, according to her Life.",
+    "In the West she is known as Margaret. In Greece she is honoured as a protector of children, and chapels bearing her name stand on almost every island. She is the patron of Leros."
+   ]
+  },
+  "places": [
+   {
+    "place": "pisidian-antioch",
+    "role": "martyred"
+   }
+  ],
+  "links": [
+   {
+    "saint": "paraskevi",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Μαρίνα"
+   ],
+   "en": [
+    "Marina"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Margaret_the_Virgin"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "elijah",
+  "name": {
+   "el": "Προφήτης Ηλίας",
+   "en": "The Prophet Elijah"
+  },
+  "kind": "prophet",
+  "century": -9,
+  "feasts": [
+   {
+    "month": 7,
+    "day": 20,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Προφήτης του Ισραήλ τον 9ο αιώνα π.Χ., στα χρόνια του βασιλιά Αχαάβ. Η Βίβλος διηγείται την ξηρασία που προφήτευσε, τη συνάντησή του με τον Θεό στο όρος Χωρήβ και την ανάληψή του με πύρινο άρμα.",
+    "Στην Ελλάδα τα εκκλησάκια του βρίσκονται σχεδόν πάντα σε κορυφές βουνών και λόφων, όπου οι πιστοί ανεβαίνουν στις 20 Ιουλίου."
+   ],
+   "en": [
+    "He was a prophet of Israel in the 9th century BC, in the days of King Ahab. The Bible tells of the drought he foretold, his meeting with God on Mount Horeb and his ascent in a chariot of fire.",
+    "In Greece his chapels almost always stand on the tops of mountains and hills, and people climb to them on 20 July."
+   ]
+  },
+  "places": [
+   {
+    "place": "sinai",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "john-baptist",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Ηλίας",
+    "Ηλιάνα"
+   ],
+   "en": [
+    "Elias",
+    "Iliana"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Elijah"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "paraskevi",
+  "name": {
+   "el": "Αγία Παρασκευή",
+   "en": "Paraskevi the Martyr"
+  },
+  "kind": "martyr",
+  "century": 2,
+  "feasts": [
+   {
+    "month": 7,
+    "day": 26,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Κατά την παράδοση γεννήθηκε κοντά στη Ρώμη από χριστιανούς γονείς και πήρε το όνομα της ημέρας που ήρθε στον κόσμο. Μοίρασε την περιουσία της, κήρυξε και μαρτύρησε τον 2ο αιώνα.",
+    "Οι πιστοί την επικαλούνται για τις παθήσεις των ματιών. Είναι πολιούχος της Χαλκίδας, όπου ο ναός της είναι μεγάλη μεσαιωνική βασιλική."
+   ],
+   "en": [
+    "According to tradition she was born near Rome to Christian parents and was named after the day of her birth, Friday. She gave away her property, preached, and was martyred in the 2nd century.",
+    "People ask for her prayers for diseases of the eyes. She is the patron of Chalkida, where her church is a large medieval basilica."
+   ]
+  },
+  "places": [
+   {
+    "place": "rome",
+    "role": "born"
+   },
+   {
+    "place": "chalkida",
+    "role": "patron"
+   },
+   {
+    "place": "komotini",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "marina",
+    "relation": "tradition"
+   },
+   {
+    "saint": "panteleimon",
+    "relation": "tradition"
+   },
+   {
+    "saint": "haralambos",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Παρασκευή",
+    "Βούλα",
+    "Εύη"
+   ],
+   "en": [
+    "Paraskevi",
+    "Voula",
+    "Evi"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Paraskevi_of_Rome"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "panteleimon",
+  "name": {
+   "el": "Άγιος Παντελεήμων",
+   "en": "Panteleimon the Healer"
+  },
+  "kind": "healer",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 7,
+    "day": 27,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γιατρός από τη Νικομήδεια που θεράπευε τους αρρώστους χωρίς αμοιβή. Μαρτύρησε στον διωγμό του Διοκλητιανού, γύρω στο 305.",
+    "Στις εικόνες κρατά κουτί με φάρμακα και κουταλάκι. Στο Άγιον Όρος η μονή που φέρει το όνομά του είναι το ρωσικό μοναστήρι."
+   ],
+   "en": [
+    "A physician from Nicomedia, he treated the sick without payment. He was martyred in Diocletian's persecution, around 305.",
+    "In icons he holds a medicine box and a small spoon. On Mount Athos the monastery that bears his name is the Russian one."
+   ]
+  },
+  "places": [
+   {
+    "place": "nicomedia",
+    "role": "martyred"
+   },
+   {
+    "place": "athos",
+    "role": "honoured"
+   }
+  ],
+  "links": [
+   {
+    "saint": "anargyroi",
+    "relation": "tradition"
+   },
+   {
+    "saint": "barbara",
+    "relation": "tradition"
+   },
+   {
+    "saint": "paraskevi",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Παντελής",
+    "Παντελεήμων"
+   ],
+   "en": [
+    "Pantelis"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Pantaleon"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "kosmas-aitolos",
+  "name": {
+   "el": "Άγιος Κοσμάς ο Αιτωλός",
+   "en": "Kosmas of Aetolia"
+  },
+  "kind": "equal",
+  "century": 18,
+  "feasts": [
+   {
+    "month": 8,
+    "day": 24,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στην Αιτωλία γύρω στο 1714 και μόνασε στο Άγιον Όρος. Έφυγε από εκεί για να διδάξει τους χωρικούς στην τουρκοκρατούμενη Ελλάδα και στην Αλβανία.",
+    "Περπάτησε χιλιάδες χιλιόμετρα, ίδρυσε πολλά σχολεία και μιλούσε στη γλώσσα του λαού. Εκτελέστηκε στο Κολικόντασι της Αλβανίας στις 24 Αυγούστου 1779."
+   ],
+   "en": [
+    "Born in Aetolia around 1714, he became a monk on Mount Athos. He left it to teach villagers in Ottoman Greece and Albania.",
+    "He walked thousands of kilometres, founded many schools and spoke in the language of ordinary people. He was executed at Kolkondas in Albania on 24 August 1779."
+   ]
+  },
+  "places": [
+   {
+    "place": "aetolia",
+    "role": "born"
+   },
+   {
+    "place": "athos",
+    "role": "lived"
+   },
+   {
+    "place": "kolkondas",
+    "role": "martyred"
+   }
+  ],
+  "links": [
+   {
+    "saint": "george-ioannina",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Κοσμάς"
+   ],
+   "en": [
+    "Kosmas"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cosmas_of_Aetolia"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "mamas",
+  "name": {
+   "el": "Άγιος Μάμας",
+   "en": "Mamas of Caesarea"
+  },
+  "kind": "martyr",
+  "century": 3,
+  "feasts": [
+   {
+    "month": 9,
+    "day": 2,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Νεαρός βοσκός από την Καππαδοκία που μαρτύρησε γύρω στο 275. Στις εικόνες εικονίζεται πάνω σε λιοντάρι με ένα αρνί στην αγκαλιά.",
+    "Αγαπήθηκε πολύ στην Κύπρο, όπου υπάρχουν δεκάδες εκκλησίες του. Η πιο γνωστή βρίσκεται στη Μόρφου. Θεωρείται προστάτης των βοσκών."
+   ],
+   "en": [
+    "A young shepherd from Cappadocia, he was martyred around 275. Icons show him riding a lion with a lamb in his arms.",
+    "He is much loved in Cyprus, which has dozens of churches dedicated to him. The best known is in Morphou. He is regarded as the protector of shepherds."
+   ]
+  },
+  "places": [
+   {
+    "place": "caesarea",
+    "role": "lived"
+   },
+   {
+    "place": "morphou",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "basil",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Μάμας",
+    "Μάμαντας"
+   ],
+   "en": [
+    "Mamas"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Mammes_of_Caesarea"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "bessarion",
+  "name": {
+   "el": "Άγιος Βησσαρίων Λαρίσης",
+   "en": "Bessarion of Larissa"
+  },
+  "kind": "bishop",
+  "century": 16,
+  "feasts": [
+   {
+    "month": 9,
+    "day": 15,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε γύρω στο 1490 στην Πύλη Τρικάλων και έγινε αρχιεπίσκοπος Λαρίσης.",
+    "Ίδρυσε κοντά στην Πύλη τη Μονή του Σωτήρος, γνωστή ως Δούσικο. Είναι πολιούχος των Τρικάλων. Την ίδια ημέρα τιμάται και ένας παλαιότερος Βησσαρίων, επίσης αρχιεπίσκοπος Λαρίσης."
+   ],
+   "en": [
+    "He was born around 1490 at Pyli near Trikala and became Archbishop of Larissa.",
+    "Near Pyli he founded the Monastery of the Saviour, known as Dousiko. He is the patron of Trikala. An earlier Bessarion, who was also Archbishop of Larissa, is honoured on the same day."
+   ]
+  },
+  "places": [
+   {
+    "place": "trikala",
+    "role": "patron"
+   },
+   {
+    "place": "larissa",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "achillios",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Βησσαρίων"
+   ],
+   "en": [
+    "Vissarion"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://el.wikipedia.org/wiki/%CE%92%CE%B7%CF%83%CF%83%CE%B1%CF%81%CE%AF%CF%89%CE%BD_%CE%9B%CE%B1%CF%81%CE%AF%CF%83%CE%B7%CF%82"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "john-theologian",
+  "name": {
+   "el": "Άγιος Ιωάννης ο Θεολόγος",
+   "en": "John the Theologian"
+  },
+  "kind": "apostle",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 9,
+    "day": 26,
+    "kind": "main"
+   },
+   {
+    "month": 5,
+    "day": 8,
+    "kind": "synaxis"
+   }
+  ],
+  "story": {
+   "el": [
+    "Ο μαθητής που, κατά το Ευαγγέλιο, ο Χριστός του εμπιστεύθηκε τη μητέρα του από τον Σταυρό. Η παράδοση του αποδίδει το τέταρτο Ευαγγέλιο και την Αποκάλυψη.",
+    "Εξορίστηκε στην Πάτμο, όπου το Σπήλαιο της Αποκάλυψης και η μονή του 1088 είναι μνημεία παγκόσμιας κληρονομιάς της UNESCO. Κοιμήθηκε στην Έφεσο σε βαθιά γεράματα."
+   ],
+   "en": [
+    "He is the disciple to whom, in the Gospel, Christ entrusted his mother from the Cross. Tradition ascribes to him the fourth Gospel and the Book of Revelation.",
+    "He was exiled to Patmos, where the Cave of the Apocalypse and the monastery of 1088 are a UNESCO World Heritage Site. He died at Ephesus in great old age."
+   ]
+  },
+  "places": [
+   {
+    "place": "patmos",
+    "role": "lived"
+   },
+   {
+    "place": "ephesus",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "theotokos",
+    "relation": "companion"
+   },
+   {
+    "saint": "peter-paul",
+    "relation": "companion"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Γιάννης",
+    "Θεολόγος"
+   ],
+   "en": [
+    "John",
+    "Theologos"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_the_Evangelist"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "dionysius-areopagite",
+  "name": {
+   "el": "Άγιος Διονύσιος ο Αρεοπαγίτης",
+   "en": "Dionysius the Areopagite"
+  },
+  "kind": "bishop",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 10,
+    "day": 3,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Μέλος του Αρείου Πάγου, πίστεψε όταν άκουσε τον Απόστολο Παύλο να μιλά στην Αθήνα, όπως γράφουν οι Πράξεις των Αποστόλων.",
+    "Κατά την παράδοση έγινε επίσκοπος της πόλης. Η Αθήνα τον τιμά ως πολιούχο στις 3 Οκτωβρίου. Με το όνομά του κυκλοφόρησαν αργότερα σημαντικά θεολογικά συγγράμματα."
+   ],
+   "en": [
+    "A member of the court of the Areopagus, he came to believe when he heard the Apostle Paul speak in Athens, as the Acts of the Apostles records.",
+    "According to tradition he became bishop of the city. Athens honours him as its patron on 3 October. Important theological works later circulated under his name."
+   ]
+  },
+  "places": [
+   {
+    "place": "athens",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "peter-paul",
+    "relation": "companion"
+   },
+   {
+    "saint": "philothei",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Διονύσης",
+    "Διονυσία"
+   ],
+   "en": [
+    "Dionysis",
+    "Dionysia"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dionysius_the_Areopagite"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "thomas",
+  "name": {
+   "el": "Απόστολος Θωμάς",
+   "en": "Thomas the Apostle"
+  },
+  "kind": "apostle",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 10,
+    "day": 6,
+    "kind": "main"
+   },
+   {
+    "pascha": 7,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Ένας από τους δώδεκα. Δεν πίστεψε στην Ανάσταση ώσπου να δει ο ίδιος τις πληγές του Χριστού, και τότε ομολόγησε: «Ο Κύριός μου και ο Θεός μου».",
+    "Κατά την παράδοση κήρυξε ως την Ινδία και μαρτύρησε κοντά στο σημερινό Τσεννάι. Εκτός από τις 6 Οκτωβρίου, η πρώτη Κυριακή μετά το Πάσχα είναι αφιερωμένη στην ψηλάφησή του."
+   ],
+   "en": [
+    "One of the Twelve, he did not believe in the Resurrection until he himself saw the wounds of Christ, and then confessed: \"My Lord and my God.\"",
+    "According to tradition he preached as far as India and was martyred near today's Chennai. Besides 6 October, the first Sunday after Easter is dedicated to his encounter with the risen Christ."
+   ]
+  },
+  "places": [
+   {
+    "place": "chennai",
+    "role": "martyred"
+   }
+  ],
+  "links": [
+   {
+    "saint": "peter-paul",
+    "relation": "companion"
+   },
+   {
+    "saint": "andrew",
+    "relation": "companion"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Θωμάς",
+    "Θωμαή"
+   ],
+   "en": [
+    "Thomas"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Thomas_the_Apostle"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "luke",
+  "name": {
+   "el": "Άγιος Λουκάς ο Ευαγγελιστής",
+   "en": "Luke the Evangelist"
+  },
+  "kind": "apostle",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 10,
+    "day": 18,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γιατρός από την Αντιόχεια και συνεργάτης του Αποστόλου Παύλου. Έγραψε το τρίτο Ευαγγέλιο και τις Πράξεις των Αποστόλων.",
+    "Η παράδοση τον θεωρεί και πρώτο ζωγράφο εικόνων της Παναγίας. Κοιμήθηκε στη Θήβα, όπου δείχνουν ως σήμερα τον τάφο του. Είναι πολιούχος της Λαμίας και προστάτης των γιατρών."
+   ],
+   "en": [
+    "A physician from Antioch and a companion of the Apostle Paul, he wrote the third Gospel and the Acts of the Apostles.",
+    "Tradition also regards him as the first painter of icons of the Virgin Mary. He died in Thebes, where his tomb is still shown. He is the patron of Lamia and of physicians."
+   ]
+  },
+  "places": [
+   {
+    "place": "antioch",
+    "role": "born"
+   },
+   {
+    "place": "thebes",
+    "role": "martyred"
+   },
+   {
+    "place": "lamia",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "peter-paul",
+    "relation": "companion"
+   },
+   {
+    "saint": "theotokos",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Λουκάς",
+    "Λουκία"
+   ],
+   "en": [
+    "Luke"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Luke_the_Evangelist"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "gerasimos",
+  "name": {
+   "el": "Άγιος Γεράσιμος Κεφαλονιάς",
+   "en": "Gerasimos of Kefalonia"
+  },
+  "kind": "monastic",
+  "century": 16,
+  "feasts": [
+   {
+    "month": 10,
+    "day": 20,
+    "kind": "relics"
+   },
+   {
+    "month": 8,
+    "day": 16,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γόνος της οικογένειας Νοταρά από τα Τρίκαλα Κορινθίας. Έζησε στο Άγιον Όρος και στα Ιεροσόλυμα και κατέληξε στην Κεφαλονιά, όπου ίδρυσε μοναστήρι στα Ομαλά.",
+    "Κοιμήθηκε στις 15 Αυγούστου 1579. Επειδή η ημέρα ανήκει στην Παναγία, η μνήμη του είναι στις 16 Αυγούστου. Στις 20 Οκτωβρίου το νησί γιορτάζει την ανακομιδή του λειψάνου του, που λιτανεύεται ανάμεσα στους αρρώστους."
+   ],
+   "en": [
+    "A member of the Notaras family from Trikala in Corinthia, he lived on Mount Athos and in Jerusalem before settling on Kefalonia, where he founded a monastery at Omala.",
+    "He died on 15 August 1579. As that day belongs to the Virgin Mary, his memory is kept on 16 August. On 20 October the island celebrates the translation of his relics, which are carried in procession among the sick."
+   ]
+  },
+  "places": [
+   {
+    "place": "kefalonia",
+    "role": "patron"
+   },
+   {
+    "place": "corinth",
+    "role": "born"
+   }
+  ],
+  "links": [
+   {
+    "saint": "dionysios-zakynthos",
+    "relation": "contemporary"
+   },
+   {
+    "saint": "spyridon",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Γεράσιμος",
+    "Μάκης",
+    "Γερασιμούλα"
+   ],
+   "en": [
+    "Gerasimos",
+    "Makis"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gerasimus_of_Kefalonia"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "demetrios",
+  "name": {
+   "el": "Άγιος Δημήτριος ο Μυροβλύτης",
+   "en": "Demetrios the Myrrh-streaming"
+  },
+  "kind": "martyr",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 10,
+    "day": 26,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Νέος από επιφανή οικογένεια της Θεσσαλονίκης που μαρτύρησε εκεί γύρω στο 306. Λέγεται Μυροβλύτης επειδή, κατά την παράδοση, από τον τάφο του ανέβλυζε μύρο.",
+    "Η βασιλική του είναι χτισμένη πάνω στον τόπο του μαρτυρίου και ανήκει στα μνημεία της UNESCO. Στις 26 Οκτωβρίου η πόλη γιορτάζει μαζί τον πολιούχο και την απελευθέρωσή της το 1912."
+   ],
+   "en": [
+    "A young man from a leading family of Thessaloniki, he was martyred there around 306. He is called Myrrh-streaming because, according to tradition, fragrant oil flowed from his tomb.",
+    "His basilica stands over the place of his martyrdom and is a UNESCO monument. On 26 October the city celebrates both its patron and its liberation in 1912."
+   ]
+  },
+  "places": [
+   {
+    "place": "thessaloniki",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "george",
+    "relation": "tradition"
+   },
+   {
+    "saint": "gregory-palamas",
+    "relation": "tradition"
+   },
+   {
+    "saint": "theodora-arta",
+    "relation": "tradition"
+   },
+   {
+    "saint": "cyril-methodius",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Δημήτρης",
+    "Δήμητρα"
+   ],
+   "en": [
+    "Dimitris",
+    "Demetra"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Demetrius_of_Thessaloniki"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "nektarios",
+  "name": {
+   "el": "Άγιος Νεκτάριος",
+   "en": "Nektarios of Aegina"
+  },
+  "kind": "bishop",
+  "century": 20,
+  "feasts": [
+   {
+    "month": 11,
+    "day": 9,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στη Σηλυβρία της Θράκης το 1846. Έγινε μητροπολίτης Πενταπόλεως στην Αίγυπτο, όμως συκοφαντήθηκε και απομακρύνθηκε. Στην Αθήνα διηύθυνε τη Ριζάρειο Σχολή.",
+    "Πέρασε τα τελευταία του χρόνια στην Αίγινα, στο γυναικείο μοναστήρι που ίδρυσε. Κοιμήθηκε στις 8 Νοεμβρίου 1920 και ανακηρύχθηκε άγιος το 1961. Στις 9 Νοεμβρίου φτάνουν στο νησί χιλιάδες προσκυνητές."
+   ],
+   "en": [
+    "Born at Selymbria in Thrace in 1846, he became Metropolitan of Pentapolis in Egypt, but was slandered and removed. In Athens he directed the Rizarios School.",
+    "He spent his last years on Aegina at the women's monastery he founded. He died on 8 November 1920 and was declared a saint in 1961. Thousands of pilgrims reach the island on 9 November."
+   ]
+  },
+  "places": [
+   {
+    "place": "aegina",
+    "role": "lived"
+   },
+   {
+    "place": "alexandria",
+    "role": "lived"
+   },
+   {
+    "place": "athens",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "arsenios-paros",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Νεκτάριος",
+    "Νεκταρία"
+   ],
+   "en": [
+    "Nektarios",
+    "Nektaria"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Nectarios_of_Aegina"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "theoktisti",
+  "name": {
+   "el": "Οσία Θεοκτίστη",
+   "en": "Theoktiste of Paros"
+  },
+  "kind": "monastic",
+  "century": 9,
+  "feasts": [
+   {
+    "month": 11,
+    "day": 9,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Καταγόταν από τη Λέσβο. Πειρατές την αιχμαλώτισαν, εκείνη όμως ξέφυγε στην Πάρο, που τότε ήταν έρημη, και έζησε μόνη στο δάσος για πολλά χρόνια.",
+    "Κατά τον βίο της, τη βρήκε ένας κυνηγός στον ναό της Εκατονταπυλιανής και της έφερε τη Θεία Κοινωνία λίγο πριν κοιμηθεί. Είναι πολιούχος της Πάρου."
+   ],
+   "en": [
+    "She came from Lesbos. Pirates took her captive, but she escaped on Paros, which was then deserted, and lived alone in the woods for many years.",
+    "According to her Life, a hunter found her in the church of the Ekatontapyliani and brought her Holy Communion shortly before she died. She is the patron of Paros."
+   ]
+  },
+  "places": [
+   {
+    "place": "lesbos",
+    "role": "born"
+   },
+   {
+    "place": "paros",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "arsenios-paros",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Θεοκτίστη"
+   ],
+   "en": [
+    "Theoktisti"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://www.provlima.gr/front/category/196"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "minas",
+  "name": {
+   "el": "Άγιος Μηνάς",
+   "en": "Menas the Great Martyr"
+  },
+  "kind": "martyr",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 11,
+    "day": 11,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Αιγύπτιος στρατιωτικός που άφησε τον στρατό όταν άρχισαν οι διωγμοί και μαρτύρησε στη Φρυγία γύρω στο 309.",
+    "Ο τάφος του κοντά στην Αλεξάνδρεια έγινε μεγάλο κέντρο προσκυνήματος, το Αμπού Μένα. Είναι πολιούχος του Ηρακλείου, όπου ο ναός του είναι από τους μεγαλύτερους στην Ελλάδα, και της Καστοριάς."
+   ],
+   "en": [
+    "An Egyptian soldier, he left the army when the persecutions began and was martyred in Phrygia around 309.",
+    "His tomb near Alexandria became a great centre of pilgrimage, Abu Mena. He is the patron of Heraklion, where his church is among the largest in Greece, and of Kastoria."
+   ]
+  },
+  "places": [
+   {
+    "place": "heraklion",
+    "role": "patron"
+   },
+   {
+    "place": "alexandria",
+    "role": "honoured"
+   },
+   {
+    "place": "kastoria",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "catherine",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Μηνάς"
+   ],
+   "en": [
+    "Minas"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Menas"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "chrysostom",
+  "name": {
+   "el": "Άγιος Ιωάννης ο Χρυσόστομος",
+   "en": "John Chrysostom"
+  },
+  "kind": "bishop",
+  "century": 5,
+  "feasts": [
+   {
+    "month": 11,
+    "day": 13,
+    "kind": "main"
+   },
+   {
+    "month": 1,
+    "day": 27,
+    "kind": "relics"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στην Αντιόχεια και έγινε τόσο γνωστός για τα κηρύγματά του, ώστε ονομάστηκε Χρυσόστομος. Το 398 έγινε αρχιεπίσκοπος Κωνσταντινουπόλεως.",
+    "Μίλησε χωρίς φόβο για την πολυτέλεια των ισχυρών και εξορίστηκε. Πέθανε στα Κόμανα του Πόντου στις 14 Σεπτεμβρίου 407. Η Θεία Λειτουργία που τελείται τις περισσότερες Κυριακές φέρει το όνομά του."
+   ],
+   "en": [
+    "Born in Antioch, he became so famous for his sermons that he was called Chrysostom, the golden-mouthed. In 398 he became Archbishop of Constantinople.",
+    "He spoke fearlessly about the luxury of the powerful and was exiled. He died at Comana in Pontus on 14 September 407. The Divine Liturgy served on most Sundays bears his name."
+   ]
+  },
+  "places": [
+   {
+    "place": "antioch",
+    "role": "born"
+   },
+   {
+    "place": "constantinople",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "basil",
+    "relation": "sharedFeast"
+   },
+   {
+    "saint": "three-hierarchs",
+    "relation": "sharedFeast"
+   },
+   {
+    "saint": "epiphanius",
+    "relation": "contemporary"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Χρυσόστομος",
+    "Χρυσόστομη"
+   ],
+   "en": [
+    "Chrysostomos"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/John_Chrysostom"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "gregory-palamas",
+  "name": {
+   "el": "Άγιος Γρηγόριος ο Παλαμάς",
+   "en": "Gregory Palamas"
+  },
+  "kind": "bishop",
+  "century": 14,
+  "feasts": [
+   {
+    "month": 11,
+    "day": 14,
+    "kind": "main"
+   },
+   {
+    "pascha": -35,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στην Κωνσταντινούπολη το 1296 και έγινε μοναχός στο Άγιον Όρος. Υπερασπίστηκε τους ησυχαστές και τη διδασκαλία για το άκτιστο φως.",
+    "Υπήρξε αρχιεπίσκοπος Θεσσαλονίκης, όπου κοιμήθηκε το 1359. Τα λείψανά του βρίσκονται στον μητροπολιτικό ναό της πόλης. Τιμάται και τη δεύτερη Κυριακή της Μεγάλης Σαρακοστής."
+   ],
+   "en": [
+    "Born in Constantinople in 1296, he became a monk on Mount Athos. He defended the hesychasts and the teaching on the uncreated light.",
+    "He was Archbishop of Thessaloniki, where he died in 1359. His relics are in the city's cathedral. He is also honoured on the second Sunday of Great Lent."
+   ]
+  },
+  "places": [
+   {
+    "place": "constantinople",
+    "role": "born"
+   },
+   {
+    "place": "athos",
+    "role": "lived"
+   },
+   {
+    "place": "thessaloniki",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "nikodemos",
+    "relation": "tradition"
+   },
+   {
+    "saint": "demetrios",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Γρηγόρης"
+   ],
+   "en": [
+    "Gregory"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gregory_Palamas"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "catherine",
+  "name": {
+   "el": "Αγία Αικατερίνη",
+   "en": "Catherine of Alexandria"
+  },
+  "kind": "martyr",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 11,
+    "day": 25,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Κατά την παράδοση ήταν μορφωμένη κόρη από την Αλεξάνδρεια που νίκησε σε συζήτηση τους σοφούς του αυτοκράτορα και μαρτύρησε γύρω στο 305.",
+    "Τα λείψανά της τιμώνται στη μονή του Σινά, που ιδρύθηκε από τον Ιουστινιανό τον 6ο αιώνα και φέρει το όνομά της. Είναι πολιούχος της Κατερίνης και της Σητείας."
+   ],
+   "en": [
+    "According to tradition she was a learned young woman of Alexandria who defeated the emperor's philosophers in debate and was martyred around 305.",
+    "Her relics are venerated at the monastery of Sinai, founded by Justinian in the 6th century, which bears her name. She is the patron of Katerini and Sitia."
+   ]
+  },
+  "places": [
+   {
+    "place": "alexandria",
+    "role": "martyred"
+   },
+   {
+    "place": "sinai",
+    "role": "relics"
+   },
+   {
+    "place": "katerini",
+    "role": "patron"
+   },
+   {
+    "place": "sitia",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "barbara",
+    "relation": "tradition"
+   },
+   {
+    "saint": "minas",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Κατερίνα"
+   ],
+   "en": [
+    "Katerina",
+    "Catherine"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Catherine_of_Alexandria"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "andrew",
+  "name": {
+   "el": "Απόστολος Ανδρέας ο Πρωτόκλητος",
+   "en": "Andrew the First-called"
+  },
+  "kind": "apostle",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 11,
+    "day": 30,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Ψαράς από τη Βηθσαϊδά και αδελφός του Πέτρου, ήταν ο πρώτος που κάλεσε ο Χριστός. Κατά την παράδοση μαρτύρησε στην Πάτρα πάνω σε σταυρό.",
+    "Η Πάτρα τον τιμά ως πολιούχο, και στον ναό του φυλάσσεται η κάρα του, που επέστρεψε από τη Ρώμη το 1964. Είναι προστάτης του Οικουμενικού Πατριαρχείου, της Σκωτίας και της Ρουμανίας."
+   ],
+   "en": [
+    "A fisherman from Bethsaida and the brother of Peter, he was the first whom Christ called. According to tradition he was martyred at Patras on a cross.",
+    "Patras honours him as its patron, and his church keeps his skull, which returned from Rome in 1964. He is the patron of the Ecumenical Patriarchate, Scotland and Romania."
+   ]
+  },
+  "places": [
+   {
+    "place": "patras",
+    "role": "patron"
+   },
+   {
+    "place": "constantinople",
+    "role": "honoured"
+   }
+  ],
+  "links": [
+   {
+    "saint": "peter-paul",
+    "relation": "family"
+   },
+   {
+    "saint": "thomas",
+    "relation": "companion"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Ανδρέας",
+    "Ανδριάνα"
+   ],
+   "en": [
+    "Andrew",
+    "Andriana"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Andrew_the_Apostle"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "porphyrios",
+  "name": {
+   "el": "Άγιος Πορφύριος ο Καυσοκαλυβίτης",
+   "en": "Porphyrios of Kafsokalyvia"
+  },
+  "kind": "monastic",
+  "century": 20,
+  "feasts": [
+   {
+    "month": 12,
+    "day": 2,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στην Εύβοια το 1906 και πήγε παιδί ακόμη στα Καυσοκαλύβια του Αγίου Όρους. Για πολλά χρόνια ήταν εφημέριος στην Πολυκλινική Αθηνών, κοντά στην Ομόνοια.",
+    "Ίδρυσε μοναστήρι στο Μήλεσι Αττικής και γύρισε στο Άγιον Όρος, όπου κοιμήθηκε στις 2 Δεκεμβρίου 1991. Ανακηρύχθηκε άγιος το 2013."
+   ],
+   "en": [
+    "Born on Evia in 1906, he went to Kafsokalyvia on Mount Athos while still a boy. For many years he was chaplain of the Athens Polyclinic near Omonia Square.",
+    "He founded a convent at Milesi in Attica and returned to Mount Athos, where he died on 2 December 1991. He was declared a saint in 2013."
+   ]
+  },
+  "places": [
+   {
+    "place": "athos",
+    "role": "lived"
+   },
+   {
+    "place": "athens",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "paisios",
+    "relation": "contemporary"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Πορφύρης",
+    "Πορφυρία"
+   ],
+   "en": [
+    "Porphyrios"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Porphyrios_(Bairaktaris)_of_Kafsokalivia"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "barbara",
+  "name": {
+   "el": "Αγία Βαρβάρα",
+   "en": "Barbara the Great Martyr"
+  },
+  "kind": "martyr",
+  "century": 3,
+  "feasts": [
+   {
+    "month": 12,
+    "day": 4,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Κατά την παράδοση ο πατέρας της την έκλεισε σε πύργο για να την κρατήσει μακριά από τον κόσμο. Εκείνη έγινε χριστιανή και ζήτησε τρία παράθυρα για να τιμήσει την Αγία Τριάδα.",
+    "Είναι προστάτιδα του πυροβολικού και των μεταλλωρύχων, καθώς και πολιούχος της Δράμας. Σε πολλά μέρη της βόρειας Ελλάδας φτιάχνουν στη γιορτή της ένα γλυκό με σιτάρι, τη βαρβάρα."
+   ],
+   "en": [
+    "According to tradition her father shut her in a tower to keep her from the world. She became a Christian and asked for three windows in honour of the Holy Trinity.",
+    "She is the patron of artillerymen and miners, and of the city of Drama. In many parts of northern Greece people make a sweet wheat dish called varvara on her feast."
+   ]
+  },
+  "places": [
+   {
+    "place": "nicomedia",
+    "role": "martyred"
+   },
+   {
+    "place": "drama",
+    "role": "patron"
+   },
+   {
+    "place": "rethymno",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "catherine",
+    "relation": "tradition"
+   },
+   {
+    "saint": "panteleimon",
+    "relation": "tradition"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Βαρβάρα"
+   ],
+   "en": [
+    "Barbara",
+    "Varvara"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Barbara"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "nicholas",
+  "name": {
+   "el": "Άγιος Νικόλαος",
+   "en": "Nicholas of Myra"
+  },
+  "kind": "bishop",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 12,
+    "day": 6,
+    "kind": "main"
+   },
+   {
+    "month": 5,
+    "day": 20,
+    "kind": "relics"
+   }
+  ],
+  "story": {
+   "el": [
+    "Επίσκοπος Μύρων της Λυκίας τον 4ο αιώνα, γνωστός για τη γενναιοδωρία του. Ο βίος του διηγείται πώς έδωσε κρυφά χρήματα για την προίκα τριών φτωχών κοριτσιών.",
+    "Οι Έλληνες ναυτικοί τον έχουν προστάτη, και το εικόνισμά του υπάρχει σχεδόν σε κάθε καράβι. Το 1087 τα λείψανά του μεταφέρθηκαν στο Μπάρι. Στη Δύση η μορφή του έγινε η βάση για τον Santa Claus."
+   ],
+   "en": [
+    "Bishop of Myra in Lycia in the 4th century, he was known for his generosity. His Life tells how he secretly gave money for the dowries of three poor girls.",
+    "Greek sailors have him as their patron, and his icon is found on almost every ship. In 1087 his relics were taken to Bari. In the West he became the basis for Santa Claus."
+   ]
+  },
+  "places": [
+   {
+    "place": "myra",
+    "role": "lived"
+   },
+   {
+    "place": "bari",
+    "role": "relics"
+   },
+   {
+    "place": "syros",
+    "role": "patron"
+   },
+   {
+    "place": "volos",
+    "role": "patron"
+   },
+   {
+    "place": "kozani",
+    "role": "patron"
+   },
+   {
+    "place": "alexandroupoli",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "spyridon",
+    "relation": "contemporary"
+   },
+   {
+    "saint": "achillios",
+    "relation": "contemporary"
+   },
+   {
+    "saint": "constantine-helen",
+    "relation": "contemporary"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Νίκος",
+    "Νικολέτα"
+   ],
+   "en": [
+    "Nicholas",
+    "Nikoleta"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Nicholas"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "spyridon",
+  "name": {
+   "el": "Άγιος Σπυρίδων",
+   "en": "Spyridon of Trimythous"
+  },
+  "kind": "bishop",
+  "century": 4,
+  "feasts": [
+   {
+    "month": 12,
+    "day": 12,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Βοσκός από την Κύπρο που έγινε επίσκοπος Τριμυθούντας. Στη Σύνοδο της Νίκαιας, κατά την παράδοση, εξήγησε την Αγία Τριάδα κρατώντας ένα κεραμίδι.",
+    "Το λείψανό του βρίσκεται από τον 15ο αιώνα στην Κέρκυρα. Το νησί τον λιτανεύει τέσσερις φορές τον χρόνο, ανάμεσά τους την Κυριακή των Βαΐων και το Μεγάλο Σάββατο. Είναι πολιούχος και του Πειραιά."
+   ],
+   "en": [
+    "A shepherd from Cyprus, he became bishop of Trimythous. At the Council of Nicaea, according to tradition, he explained the Holy Trinity with a clay tile in his hand.",
+    "His relics have been on Corfu since the 15th century. The island carries them in procession four times a year, including Palm Sunday and Holy Saturday. He is also the patron of Piraeus."
+   ]
+  },
+  "places": [
+   {
+    "place": "trimythous",
+    "role": "lived"
+   },
+   {
+    "place": "corfu",
+    "role": "patron"
+   },
+   {
+    "place": "piraeus",
+    "role": "patron"
+   },
+   {
+    "place": "messolonghi",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "nicholas",
+    "relation": "contemporary"
+   },
+   {
+    "saint": "gerasimos",
+    "relation": "tradition"
+   },
+   {
+    "saint": "achillios",
+    "relation": "contemporary"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Σπύρος",
+    "Σπυριδούλα"
+   ],
+   "en": [
+    "Spyros",
+    "Spyridoula"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Spyridon"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "dionysios-zakynthos",
+  "name": {
+   "el": "Άγιος Διονύσιος Ζακύνθου",
+   "en": "Dionysios of Zakynthos"
+  },
+  "kind": "bishop",
+  "century": 17,
+  "feasts": [
+   {
+    "month": 12,
+    "day": 17,
+    "kind": "main"
+   },
+   {
+    "month": 8,
+    "day": 24,
+    "kind": "relics"
+   }
+  ],
+  "story": {
+   "el": [
+    "Γεννήθηκε στη Ζάκυνθο το 1547, έγινε μοναχός στα Στροφάδια και για ένα διάστημα αρχιεπίσκοπος Αίγινας.",
+    "Λέγεται άγιος της συγγνώμης, επειδή έκρυψε και φυγάδευσε τον δολοφόνο του ίδιου του αδελφού του. Κοιμήθηκε στις 17 Δεκεμβρίου 1622. Η Ζάκυνθος τον λιτανεύει δύο φορές τον χρόνο, τον Δεκέμβριο και στις 24 Αυγούστου."
+   ],
+   "en": [
+    "Born on Zakynthos in 1547, he became a monk on the Strofades islets and for a time was Archbishop of Aegina.",
+    "He is called the saint of forgiveness, because he hid the murderer of his own brother and helped him escape. He died on 17 December 1622. Zakynthos holds processions for him twice a year, in December and on 24 August."
+   ]
+  },
+  "places": [
+   {
+    "place": "zakynthos",
+    "role": "patron"
+   },
+   {
+    "place": "aegina",
+    "role": "lived"
+   }
+  ],
+  "links": [
+   {
+    "saint": "gerasimos",
+    "relation": "contemporary"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Διονύσης",
+    "Διονυσία"
+   ],
+   "en": [
+    "Dionysis",
+    "Dionysia"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Dionysios_of_Zakynthos"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "stephen",
+  "name": {
+   "el": "Άγιος Στέφανος ο Πρωτομάρτυρας",
+   "en": "Stephen the First Martyr"
+  },
+  "kind": "martyr",
+  "century": 1,
+  "feasts": [
+   {
+    "month": 12,
+    "day": 27,
+    "kind": "main"
+   },
+   {
+    "month": 8,
+    "day": 2,
+    "kind": "relics"
+   }
+  ],
+  "story": {
+   "el": [
+    "Ένας από τους επτά διακόνους που διάλεξε η πρώτη Εκκλησία στα Ιεροσόλυμα για να φροντίζουν τα κοινά τραπέζια. Μιλούσε με δύναμη και κατηγορήθηκε για βλασφημία.",
+    "Λιθοβολήθηκε ενώ προσευχόταν για τους διώκτες του, μπροστά στον Σαύλο, τον μετέπειτα Απόστολο Παύλο. Είναι ο πρώτος μάρτυρας της Εκκλησίας."
+   ],
+   "en": [
+    "One of the seven deacons chosen by the first Church in Jerusalem to look after the common tables, he spoke with power and was accused of blasphemy.",
+    "He was stoned to death while praying for his persecutors, in the presence of Saul, who later became the Apostle Paul. He is the first martyr of the Church."
+   ]
+  },
+  "places": [
+   {
+    "place": "jerusalem",
+    "role": "martyred"
+   }
+  ],
+  "links": [
+   {
+    "saint": "peter-paul",
+    "relation": "contemporary"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Στέφανος",
+    "Στεφανία"
+   ],
+   "en": [
+    "Stephen",
+    "Stefania"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saint_Stephen"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "lazarus",
+  "name": {
+   "el": "Άγιος Λάζαρος",
+   "en": "Lazarus the Righteous"
+  },
+  "kind": "bishop",
+  "century": 1,
+  "feasts": [
+   {
+    "pascha": -8,
+    "kind": "main"
+   },
+   {
+    "month": 10,
+    "day": 17,
+    "kind": "relics"
+   }
+  ],
+  "story": {
+   "el": [
+    "Φίλος του Χριστού από τη Βηθανία, αδελφός της Μάρθας και της Μαρίας. Το Ευαγγέλιο του Ιωάννη διηγείται πώς ο Χριστός τον ανέστησε τέσσερις ημέρες μετά τον θάνατό του.",
+    "Κατά την παράδοση έγινε επίσκοπος Κιτίου, της σημερινής Λάρνακας, όπου σώζεται ο τάφος του κάτω από τον ναό του. Το Σάββατο του Λαζάρου η πόλη λιτανεύει την εικόνα του."
+   ],
+   "en": [
+    "A friend of Christ from Bethany, he was the brother of Martha and Mary. The Gospel of John tells how Christ raised him four days after his death.",
+    "According to tradition he became bishop of Kition, today's Larnaca, where his tomb survives beneath his church. On Lazarus Saturday the city carries his icon in procession."
+   ]
+  },
+  "places": [
+   {
+    "place": "bethany",
+    "role": "lived"
+   },
+   {
+    "place": "larnaca",
+    "role": "patron"
+   }
+  ],
+  "links": [
+   {
+    "saint": "barnabas",
+    "relation": "contemporary"
+   }
+  ],
+  "nameDays": {
+   "el": [
+    "Λάζαρος"
+   ],
+   "en": [
+    "Lazarus"
+   ]
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lazarus_of_Bethany"
+  ],
+  "review": "pending"
+ },
+ {
+  "id": "all-saints",
+  "name": {
+   "el": "Άγιοι Πάντες",
+   "en": "All Saints"
+  },
+  "kind": "group",
+  "century": 1,
+  "feasts": [
+   {
+    "pascha": 56,
+    "kind": "main"
+   }
+  ],
+  "story": {
+   "el": [
+    "Την πρώτη Κυριακή μετά την Πεντηκοστή η Ορθόδοξη Εκκλησία τιμά όλους τους αγίους μαζί, γνωστούς και άγνωστους.",
+    "Η εορτή είναι κινητή, οκτώ εβδομάδες μετά το Πάσχα. Την ημέρα αυτή γιορτάζουν και όσοι το όνομά τους δεν αντιστοιχεί σε κάποιον άγιο."
+   ],
+   "en": [
+    "On the first Sunday after Pentecost the Orthodox Church honours all the saints together, known and unknown.",
+    "The feast is movable and falls eight weeks after Easter. It is also the name day of people whose name does not belong to any saint."
+   ]
+  },
+  "places": [
+   {
+    "place": "athens",
+    "role": "honoured"
+   }
+  ],
+  "links": [
+   {
+    "saint": "theotokos",
+    "relation": "sharedFeast"
+   }
+  ],
+  "nameDays": {
+   "el": [],
+   "en": []
+  },
+  "media": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/All_Saints'_Day"
+  ],
+  "review": "pending"
+ }
+]

@@ -1,0 +1,90 @@
+athens|Αθήνα|Athens|GR|city|37.98|23.73|byzantine
+piraeus|Πειραιάς|Piraeus|GR|city|37.94|23.65|aegean
+thessaloniki|Θεσσαλονίκη|Thessaloniki|GR|city|40.64|22.94|byzantine
+patras|Πάτρα|Patras|GR|city|38.25|21.73|ionian
+corinth|Κόρινθος|Corinth|GR|city|37.94|22.93|byzantine
+heraklion|Ηράκλειο|Heraklion|GR|city|35.34|25.13|aegean
+chania|Χανιά|Chania|GR|city|35.51|24.02|aegean
+rethymno|Ρέθυμνο|Rethymno|GR|city|35.37|24.47|aegean
+sitia|Σητεία|Sitia|GR|city|35.21|26.10|aegean
+larissa|Λάρισα|Larissa|GR|city|39.64|22.42|byzantine
+volos|Βόλος|Volos|GR|city|39.36|22.94|aegean
+trikala|Τρίκαλα|Trikala|GR|city|39.56|21.77|byzantine
+lamia|Λαμία|Lamia|GR|city|38.90|22.43|byzantine
+ioannina|Ιωάννινα|Ioannina|GR|city|39.66|20.85|byzantine
+arta|Άρτα|Arta|GR|city|39.16|20.99|byzantine
+preveza|Πρέβεζα|Preveza|GR|city|38.96|20.75|ionian
+messolonghi|Μεσολόγγι|Messolonghi|GR|city|38.37|21.43|ionian
+pyrgos|Πύργος|Pyrgos|GR|city|37.67|21.44|ionian
+kalamata|Καλαμάτα|Kalamata|GR|city|37.04|22.11|ionian
+nafplio|Ναύπλιο|Nafplio|GR|city|37.57|22.80|byzantine
+sparta|Σπάρτη|Sparta|GR|city|37.07|22.43|byzantine
+thebes|Θήβα|Thebes|GR|city|38.32|23.32|byzantine
+chalkida|Χαλκίδα|Chalkida|GR|city|38.46|23.60|aegean
+prokopi|Προκόπι Ευβοίας|Prokopi, Evia|GR|village|38.73|23.49|aegean
+kavala|Καβάλα|Kavala|GR|city|40.94|24.41|aegean
+drama|Δράμα|Drama|GR|city|41.15|24.15|byzantine
+serres|Σέρρες|Serres|GR|city|41.09|23.55|byzantine
+xanthi|Ξάνθη|Xanthi|GR|city|41.13|24.88|byzantine
+komotini|Κομοτηνή|Komotini|GR|city|41.12|25.40|byzantine
+alexandroupoli|Αλεξανδρούπολη|Alexandroupoli|GR|city|40.85|25.87|aegean
+veria|Βέροια|Veria|GR|city|40.52|22.20|byzantine
+katerini|Κατερίνη|Katerini|GR|city|40.27|22.50|byzantine
+kozani|Κοζάνη|Kozani|GR|city|40.30|21.79|byzantine
+kastoria|Καστοριά|Kastoria|GR|city|40.52|21.27|byzantine
+florina|Φλώρινα|Florina|GR|city|40.78|21.41|byzantine
+athos|Άγιον Όρος|Mount Athos|GR|monastic|40.16|24.33|athos
+souroti|Σουρωτή|Souroti|GR|monastic|40.48|23.06|athos
+aegina|Αίγινα|Aegina|GR|island|37.75|23.43|aegean
+paros|Πάρος|Paros|GR|island|37.09|25.15|aegean
+naxos|Νάξος|Naxos|GR|island|37.10|25.38|aegean
+syros|Σύρος|Syros|GR|island|37.44|24.94|aegean
+tinos|Τήνος|Tinos|GR|island|37.54|25.16|aegean
+santorini|Σαντορίνη|Santorini|GR|island|36.42|25.43|aegean
+patmos|Πάτμος|Patmos|GR|island|37.31|26.55|aegean
+rhodes|Ρόδος|Rhodes|GR|island|36.44|28.22|aegean
+lesbos|Λέσβος|Lesbos|GR|island|39.11|26.55|aegean
+chios|Χίος|Chios|GR|island|38.37|26.14|aegean
+samos|Σάμος|Samos|GR|island|37.75|26.98|aegean
+lemnos|Λήμνος|Lemnos|GR|island|39.88|25.06|aegean
+corfu|Κέρκυρα|Corfu|GR|island|39.62|19.92|ionian
+kefalonia|Κεφαλονιά|Kefalonia|GR|island|38.18|20.49|ionian
+zakynthos|Ζάκυνθος|Zakynthos|GR|island|37.79|20.90|ionian
+aetolia|Αιτωλία|Aetolia|GR|region|38.55|21.55|byzantine
+dodecanese|Δωδεκάνησα|Dodecanese|GR|region|36.43|27.80|aegean
+ionian-islands|Ιόνια Νησιά|Ionian Islands|GR|region|38.80|20.60|ionian
+crete|Κρήτη|Crete|GR|region|35.24|24.81|aegean
+nicosia|Λευκωσία|Nicosia|CY|city|35.17|33.36|cyprus
+larnaca|Λάρνακα|Larnaca|CY|city|34.92|33.63|cyprus
+limassol|Λεμεσός|Limassol|CY|city|34.68|33.04|cyprus
+paphos|Πάφος|Paphos|CY|city|34.78|32.42|cyprus
+salamis|Σαλαμίνα Κύπρου|Salamis, Cyprus|CY|city|35.18|33.90|cyprus
+morphou|Μόρφου|Morphou|CY|city|35.20|32.99|cyprus
+trimythous|Τριμυθούντα|Trimythous|CY|city|35.04|33.48|cyprus
+constantinople|Κωνσταντινούπολη|Constantinople (Istanbul)|TR|city|41.01|28.98|byzantine
+caesarea|Καισάρεια Καππαδοκίας|Caesarea in Cappadocia (Kayseri)|TR|city|38.73|35.49|byzantine
+nazianzus|Ναζιανζός|Nazianzus|TR|city|38.40|34.38|byzantine
+nicomedia|Νικομήδεια|Nicomedia (İzmit)|TR|city|40.77|29.92|byzantine
+myra|Μύρα Λυκίας|Myra in Lycia (Demre)|TR|city|36.24|29.99|aegean
+ephesus|Έφεσος|Ephesus|TR|city|37.94|27.34|aegean
+magnesia|Μαγνησία του Μαιάνδρου|Magnesia on the Maeander|TR|city|37.85|27.53|aegean
+pisidian-antioch|Αντιόχεια της Πισιδίας|Antioch in Pisidia|TR|city|38.31|31.19|byzantine
+urgup|Προκόπι Καππαδοκίας|Ürgüp, Cappadocia|TR|city|38.63|34.91|byzantine
+antioch|Αντιόχεια|Antioch (Antakya)|TR|city|36.20|36.16|byzantine
+jerusalem|Ιεροσόλυμα|Jerusalem|IL|city|31.78|35.22|desert
+lydda|Λύδδα|Lydda (Lod)|IL|city|31.95|34.90|desert
+machaerus|Μαχαιρούς|Machaerus|JO|city|31.57|35.62|desert
+bethany|Βηθανία|Bethany|PS|village|31.77|35.26|desert
+alexandria|Αλεξάνδρεια|Alexandria|EG|city|31.20|29.92|desert
+egypt-desert|Έρημος της Αιγύπτου|Desert of Egypt|EG|monastic|28.92|32.35|desert
+sinai|Όρος Σινά|Mount Sinai|EG|monastic|28.56|33.98|desert
+rome|Ρώμη|Rome|IT|city|41.90|12.50|byzantine
+bari|Μπάρι|Bari|IT|city|41.13|16.87|aegean
+chennai|Τσεννάι|Chennai|IN|city|13.00|80.19|desert
+kolkondas|Κολικόντασι|Kolkondas|AL|village|40.75|19.63|byzantine
+velehrad|Μεγάλη Μοραβία|Great Moravia (Velehrad)|CZ|region|49.11|17.39|byzantine
+melbourne|Μελβούρνη|Melbourne|AU|city|-37.81|144.96|aegean
+sydney|Σίδνεϊ|Sydney|AU|city|-33.87|151.21|aegean
+new-york|Νέα Υόρκη|New York|US|city|40.71|-74.01|aegean
+tarpon-springs|Τάρπον Σπρινγκς|Tarpon Springs, Florida|US|city|28.15|-82.76|aegean
+london|Λονδίνο|London|GB|city|51.51|-0.13|byzantine

@@ -1,0 +1,109 @@
+Karta se učitava od Applea tek kad je zatražite. Poveznice se otvaraju u vašem pregledniku.
+O aplikaciji
+Egejska obala
+Sve
+Svi sveci, mjesta i blagdani spremljeni su u aplikaciji i rade bez interneta.
+Navještenje
+Apostoli i evanđelisti
+Verzija aplikacije
+Biskupi i učitelji
+Rođen ovdje
+Bizantski grad
+Kalendar
+Slavi se danas
+%lld. stoljeće
+%lld. stoljeće pr. Kr.
+Crkveni kalendar
+Crkveni blagdan
+Očisti filtre
+Uskoro
+Suputnici
+Država
+Cipar
+Verzija podataka
+Datum
+Dan sjećanja
+Pustinja i Sveta zemlja
+Umro ovdje
+Usnuće
+Uvođenje u hram
+Jednaki apostolima
+Obitelj
+Dan blagdana
+Film na webu
+Prema mjestu
+Iscjelitelji
+Blagdani
+Ovdje se štuje
+Ako nema jezika uređaja
+Jonski otoci
+Jezik
+Oslobođenje ili ujedinjenje
+Život i priča
+Povezani sveci
+Živio ovdje
+Mjesna slavlja
+Mjesna svečanost
+Izgled
+Mnogo država
+Mučeništvo
+Mučenici
+Redovnici i redovnice
+Mjesec
+Majka Božja
+Sveta gora Atos
+Moje mjesto
+Imendani
+Ime ili mjesto
+Nacionalni praznik
+Rođenje
+Novi kalendar (Grčka, Cipar)
+Sljedeći dan
+Bez računa, bez oglasa, bez analitike i bez praćenja.
+Još nema licencirane slike
+Nijedno
+Ništa nije pronađeno. Pokušajte s manje filtara.
+Za ovaj dan još nema zapisa.
+Stari kalendar (Sveta gora Atos, Jeruzalem)
+Licenca otvorenog koda
+Pasha %@
+Svetac zaštitnik
+Slika na webu
+Mjesta
+Prethodni dan
+Privatnost
+Proroci
+Neradni dan
+Samo neradni dani
+Povezana priča
+Ovdje se čuvaju relikvije
+Rezultati: %lld
+Svetac dana
+Sveci
+Sveci dana
+Kao na uređaju
+Isto doba
+Ogledni zapis. Još mu je potrebna povijesna provjera.
+Školski praznik
+Postavke
+Zajednički blagdan
+Zajednički blagdani
+Prikaži u Apple Kartama
+Izvori
+Synaxari ne prikuplja ništa.
+Synaxari je slobodan softver. Možete ga koristiti, proučavati, dijeliti i mijenjati prema GNU General Public License, verzija 3 ili novija.
+Sinaksa
+Datum ovisi o Pashi
+Samo karta koristi internet. Apple tada prima područje koje gledate.
+Priča je dostupna na grčkom i engleskom.
+Tema
+Ovo je izbor svetaca i blagdana, još ne cijeli kalendar.
+Ovaj izbor još nema sveca za ovaj dan.
+Danas
+Današnji svetac i sljedeće slavlje.
+Prijenos relikvija
+Vrsta
+Kada
+Gdje
+Gdje se slavi
+Vaše postavke ostaju na ovom uređaju.
