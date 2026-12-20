@@ -32,28 +32,20 @@ On P310-01: the project, all build output, test results, archives, and the proje
 
 On the Mac's internal disk, and not movable by this project: Xcode itself, the simulator system images (about 23 GB, managed by macOS), and small caches and logs that Apple's tools always write to `~/Library` and `/private/var/folders`. At most 100 MB of those changed during a full run, part of it from other apps. No system path or setting was changed.
 
-## By hand, before TestFlight
+## TestFlight
 
-1. **Team ID and signing.** The team must be in `Config/Local.xcconfig`. Xcode must be signed in to that team, or there must be an App Store Connect key.
-2. **Identifiers** `uk.co.meltemiapps.synaxari`, `.widgets`, `.watchkitapp`, `.watchkitapp.widgets`, and the App Group `group.uk.co.meltemiapps.synaxari`. Automatic signing creates them when the account may do so.
-3. **App Store Connect record** for that bundle ID, with the name Synaxari if it is free.
-4. **Public source.** Publish the repository before people outside the team get a build, and add its address to the licence screen.
-5. **Review of the content** by someone with the right knowledge. Clear the rights before adding any picture or film.
+On 20 December 2026 build 1.0.0 (1) was signed with team 6Q7HCLY6C6 and uploaded with `bash scripts/ship-testflight.sh`. App Store Connect record "Synaxari: Orthodox Saints", Apple ID 6849978279, SKU synaxari, primary language English (U.K.). TestFlight group "Internal" with automatic distribution. Source: https://github.com/meltemiapps/synaxari
 
-## TestFlight checklist
-
-- [x] Unsigned release archive builds
-- [x] App icon 1024 × 1024, no transparency
-- [x] Privacy manifest: no tracking, nothing collected
-- [x] Export compliance answered (`ITSAppUsesNonExemptEncryption` is false)
-- [x] No permission prompts
-- [ ] The five steps above
-- [ ] Signed archive and upload:
+For each later upload:
 
 ```
-TEAM_ID=YOURTEAMID bash scripts/ship-testflight.sh
+BUMP=1 bash scripts/ship-testflight.sh
 ```
 
-For a signed `.ipa` without an upload: `EXPORT_ONLY=1 TEAM_ID=YOURTEAMID bash scripts/ship-testflight.sh`. For each later upload: `BUMP=1 bash scripts/ship-testflight.sh`.
+## Before App Review
 
-With fastlane and `ASC_KEY_ID`, `ASC_ISSUER_ID` and `ASC_KEY_PATH` set: `fastlane export`, then `fastlane pilot`.
+1. Review of the content by someone with the right knowledge, and the rights for any picture or film.
+2. Native readers for the translations.
+3. Testing on a real iPhone, iPad and Apple Watch.
+4. App Store texts, screenshots, privacy answer ("Data Not Collected"), age rating and a web page, as for the other apps.
+5. Submission only on the owner's explicit yes.
