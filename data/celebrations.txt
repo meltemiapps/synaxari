@@ -21,7 +21,7 @@ thessaloniki-patron|patron|GR|thessaloniki|10-26|Πολιούχος και απ�
 patras-patron|patron|GR|patras|11-30|Πολιούχος Πάτρας|Patron saint of Patras|andrew|https://www.saint.gr/2785/saint.aspx|y
 corinth-patron|patron|GR|corinth|6-29|Πολιούχος Κορίνθου|Patron saint of Corinth|peter-paul|https://www.saint.gr/642/saint.aspx|y
 heraklion-patron|patron|GR|heraklion|11-11|Πολιούχος Ηρακλείου|Patron saint of Heraklion|minas|https://www.saint.gr/2978/saint.aspx|y
-chania-patron|patron|GR|chania|11-21|Εισόδια της Θεοτόκου, πολιούχος Χανίων|Entrance of the Theotokos, patron of Chania|theotokos|https://www.saint.gr/771/saint.aspx|y
+chania-patron|patron|GR|chania|11-21|Εισόδια της Θεοτόκου, πολιούχος Χανίων|Entrance of the Theotokos, patron of Chania|theotokos|https://www.saint.gr/11/21/index.aspx|y
 rethymno-patron|patron|GR|rethymno|12-4|Πολιούχος Ρεθύμνου|Patron saint of Rethymno|barbara|https://www.saint.gr/3149/saint.aspx|y
 rethymno-arkadi|memorial|GR|rethymno|11-8|Ολοκαύτωμα της Μονής Αρκαδίου (1866)|Holocaust of Arkadi Monastery (1866)|-|https://www.arkadimonastery.gr|y
 crete-union|liberation|GR|crete|12-1|Ένωση της Κρήτης με την Ελλάδα (1913)|Union of Crete with Greece (1913)|-|https://www.crete.gov.gr|n
@@ -68,7 +68,7 @@ paros-dormition|patron|GR|paros|8-15|Πανήγυρις της Εκατοντα�
 paros-arsenios|patron|GR|paros|8-18|Πανήγυρις του Οσίου Αρσενίου|Feast of Saint Arsenios on Paros|arsenios-paros|https://www.saint.gr/3572/saint.aspx|n
 naxos-nikodemos|patron|GR|naxos|7-14|Πανήγυρις του Αγίου Νικοδήμου στη Νάξο|Feast of Saint Nikodemos on Naxos|nikodemos|https://www.saint.gr/701/saint.aspx|n
 syros-patron|patron|GR|syros|12-6|Πολιούχος Ερμούπολης|Patron saint of Ermoupoli, Syros|nicholas|https://www.saint.gr/3134/saint.aspx|y
-tinos-finding|patron|GR|tinos|1-30|Εύρεση της εικόνας της Παναγίας της Τήνου|Finding of the icon of Panagia of Tinos|theotokos|https://www.saint.gr/771/saint.aspx|y
+tinos-finding|patron|GR|tinos|1-30|Εύρεση της εικόνας της Παναγίας της Τήνου|Finding of the icon of Panagia of Tinos|theotokos|https://www.saint.gr/01/30/index.aspx|y
 tinos-dormition|patron|GR|tinos|8-15|Προσκύνημα στην Ευαγγελίστρια της Τήνου|Pilgrimage to the Evangelistria of Tinos|theotokos|https://www.saint.gr/771/saint.aspx|n
 santorini-patron|patron|GR|santorini|2-2|Υπαπαντή, πολιούχος Σαντορίνης|Presentation of Christ, patron feast of Santorini|-|https://www.saint.gr/02/02/index.aspx|y
 patmos-theologian|patron|GR|patmos|9-26|Πανήγυρις του Αγίου Ιωάννου του Θεολόγου|Feast of Saint John the Theologian on Patmos|john-theologian|https://www.saint.gr/2500/saint.aspx|n
@@ -82,7 +82,7 @@ lemnos-liberation|liberation|GR|lemnos|10-8|Απελευθέρωση της Λή
 ionian-union|liberation|GR|ionian-islands|5-21|Ένωση των Επτανήσων με την Ελλάδα (1864)|Union of the Ionian Islands with Greece (1864)|-|https://www.ionianislands.gr|y
 corfu-patron|patron|GR|corfu|12-12|Πολιούχος Κέρκυρας|Patron saint of Corfu|spyridon|https://www.saint.gr/3247/saint.aspx|y
 corfu-palm-sunday|patron|GR|corfu|P-7|Λιτανεία του Αγίου Σπυρίδωνα, Κυριακή των Βαΐων|Procession of Saint Spyridon, Palm Sunday|spyridon|https://www.saint.gr/3247/saint.aspx|n
-kefalonia-patron|patron|GR|kefalonia|10-20|Πολιούχος Κεφαλονιάς|Patron saint of Kefalonia|gerasimos|https://www.saint.gr/798/saint.aspx|y
+kefalonia-patron|patron|GR|kefalonia|10-20|Πολιούχος Κεφαλονιάς|Patron saint of Kefalonia|gerasimos|https://www.saint.gr/10/20/index.aspx|y
 kefalonia-august|patron|GR|kefalonia|8-16|Μνήμη του Αγίου Γερασίμου|Memorial of Saint Gerasimos|gerasimos|https://www.saint.gr/798/saint.aspx|n
 zakynthos-patron|patron|GR|zakynthos|8-24|Πολιούχος Ζακύνθου, θερινή πανήγυρις|Patron saint of Zakynthos, summer feast|dionysios-zakynthos|https://www.saint.gr/3287/saint.aspx|y
 zakynthos-december|patron|GR|zakynthos|12-17|Κοίμηση του Αγίου Διονυσίου, πολιούχου Ζακύνθου|Repose of Saint Dionysios, patron of Zakynthos|dionysios-zakynthos|https://www.saint.gr/3287/saint.aspx|y
