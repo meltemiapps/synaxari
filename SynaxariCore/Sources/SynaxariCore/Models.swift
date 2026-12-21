@@ -22,7 +22,7 @@ public struct Place: Codable, Hashable, Identifiable, Sendable {
 }
 
 public struct Feast: Codable, Hashable, Sendable {
-    public enum Kind: String, Codable, Sendable, CaseIterable { case main, synaxis, nativity, martyrdom, relics, annunciation, dormition, entrance }
+    public enum Kind: String, Codable, Sendable, CaseIterable { case main, synaxis, nativity, martyrdom, relics, annunciation, dormition, entrance, memorial }
     public let kind: Kind
     public let date: FeastDate
     public init(kind: Kind, date: FeastDate) { self.kind = kind; self.date = date }

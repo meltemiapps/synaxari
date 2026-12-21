@@ -1,0 +1,15 @@
+Target dependency graph (5 targets)
+Target 'AllIncludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'SynaxariCoreTests-product' in project 'SynaxariCore'
+➜ Dependency on target 'SynaxariCoreTests-product' in project 'SynaxariCore' via transitive dependency through 'SynaxariCoreTests-test-runner'
+➜ Explicit dependency on target 'SynaxariCore-product' in project 'SynaxariCore'
+➜ Explicit dependency on target 'SynaxariCore' in project 'SynaxariCore'
+➜ Explicit dependency on target 'SynaxariCore_SynaxariCore' in project 'SynaxariCore'
+Target 'SynaxariCore-product' in project 'SynaxariCore'
+➜ Explicit dependency on target 'SynaxariCore' in project 'SynaxariCore'
+➜ Explicit dependency on target 'SynaxariCore_SynaxariCore' in project 'SynaxariCore'
+Target 'SynaxariCoreTests-product' in project 'SynaxariCore'
+➜ Explicit dependency on target 'SynaxariCore' in project 'SynaxariCore'
+Target 'SynaxariCore' in project 'SynaxariCore'
+➜ Explicit dependency on target 'SynaxariCore_SynaxariCore' in project 'SynaxariCore'
+Target 'SynaxariCore_SynaxariCore' in project 'SynaxariCore' (no dependencies)

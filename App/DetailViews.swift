@@ -9,7 +9,7 @@ struct SaintView: View {
     let saint: Saint
     var body: some View {
         let seed = Seed.shared, style = Settings.shared.style, lang = Lang.shared.code, local = seed.celebrations(of: saint)
-        let next = saint.feasts.compactMap { f in f.date.next(from: Clock.today, style: style).map { Event(day: $0, item: .saint(saint, f)) } }.sorted { $0.day < $1.day }
+        let next = saint.feasts.compactMap { f in f.date.next(from: Clock.today, style: style).map { Event(day: $0, item: .saint(saint, f)) } } // main feast first, as the Synaxaristis lists it
         Page(look: Settings.shared.look(for: saint)) {
             VStack(spacing: 12) {
                 Gallery(saint: saint)

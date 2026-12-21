@@ -7,18 +7,19 @@ import calendar, hashlib, json, pathlib, re, sys, urllib.parse
 R = pathlib.Path(__file__).resolve().parent.parent; OUT = R / "SynaxariCore/Sources/SynaxariCore/Resources/Seed"; MEDIA = R / "SynaxariCore/Sources/SynaxariCore/Resources/Media"
 bad = []; err = lambda *a: bad.append(" ".join(map(str, a)))
 KINDS = "prophet apostle martyr bishop monastic healer equal theotokos group".split()
-FEASTS = "main synaxis nativity martyrdom relics annunciation dormition entrance".split()
+FEASTS = "main synaxis nativity martyrdom relics annunciation dormition entrance memorial".split()
 ROLES = "born lived martyred relics patron honoured".split()
 RELATIONS = "companion family tradition contemporary sharedFeast".split()
 CELEBRATIONS = "national liberation memorial patron religious school local".split()
 THEMES = "aegean ionian athos byzantine cyprus desert".split()
 LICENCES = {"OWN", "CC0-1.0", "PD", "CC-BY-4.0", "CC-BY-3.0", "CC-BY-SA-4.0", "CC-BY-SA-3.0"}
-SOURCES = {"holidays": "https://en.wikipedia.org/wiki/Public_holidays_in_Greece", "holidays-cy": "https://en.wikipedia.org/wiki/Public_holidays_in_Cyprus",
-           "el-patrons": "https://el.wikipedia.org/wiki/Κατάλογος_ελληνικών_πόλεων_και_πολιούχων_αγίων", "local-holidays": "https://www.provlima.gr/front/category/196",
-           "national-days": "https://en.wikipedia.org/wiki/List_of_national_independence_days"}
+# Official lists of public holidays. Feasts and patron saints cite the Orthodox Synaxaristis (saint.gr) row by row; Wikipedia is not used.
+SOURCES = {"holidays": "https://www.hli.gov.gr/ergasiakes-scheseis/nomothesia-ergasiakes-scheseis/amoivi/kyriaki-argies-amoivi/imeres-argias-2/",
+           "holidays-cy": "https://www.gov.cy/mfa-highcomnairobi/en/the-embassy/working-hours-and-holidays/"}
 def src(s):
+    s = s.strip()
     if s in SOURCES: s = SOURCES[s]
-    if not s.startswith("https://"): s = ("https://el.wikipedia.org/wiki/" if s.startswith("el:") else "https://en.wikipedia.org/wiki/") + s.removeprefix("el:").replace(" ", "_")
+    if not s.startswith("https://") or "wikipedia.org" in s: err("source must be an https link outside Wikipedia:", s)
     return urllib.parse.quote(s, safe=":/%,()'_-.")
 def date(s, who):
     if m := re.fullmatch(r"P([+-]\d+)", s): return {"pascha": int(m[1])}
@@ -58,6 +59,7 @@ for block in re.split(r"^@", (R / "data/saints.txt").read_text(), flags=re.M)[1:
         d, k, *late = x.split(":")
         if k not in FEASTS: err(i, "feast kind", k)
         feasts.append(date(d, i) | {"kind": k} | ({"notBeforePaschaPlus": int(late[0])} if late else {}))
+    if [x["kind"] for x in feasts].count("main") > 1 or ("main" in [x["kind"] for x in feasts] and feasts[0]["kind"] != "main"): err(i, "the main feast must be the only one and listed first")
     story = {"el": f["EL"].split("||"), "en": f["EN"].split("||")}
     if len(story["el"]) != len(story["en"]) or min(len(p) for l in story.values() for p in l) < 60: err(i, "story parts differ or are too short")
     if not re.search("[Α-ω]", f["EL"]) or re.search("[Α-ω]", f["EN"]): err(i, "story in the wrong language")

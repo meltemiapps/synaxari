@@ -88,3 +88,117 @@ sydney|Σίδνεϊ|Sydney|AU|city|-33.87|151.21|aegean
 new-york|Νέα Υόρκη|New York|US|city|40.71|-74.01|aegean
 tarpon-springs|Τάρπον Σπρινγκς|Tarpon Springs, Florida|US|city|28.15|-82.76|aegean
 london|Λονδίνο|London|GB|city|51.51|-0.13|byzantine
+agioi-anargyroi|Άγιοι Ανάργυροι Αιδηψού|Agioi Anargyroi|GR|city|38.95|23.16|aegean
+agioi-anargyroi-gr|Άγιοι Ανάργυροι Αττικής|Agioi Anargyroi|GR|city|38.03|23.72|aegean
+agios-dimitrios|Άγιος Δημήτριος Αττικής|Agios Dimitrios|GR|city|37.94|23.73|aegean
+agrinio|Αγρίνιο|Agrinio|GR|city|38.62|21.41|aegean
+aigio|Αίγιο|Aigio|GR|city|38.25|22.09|aegean
+etoliko|Αιτωλικό|Etoliko|GR|city|38.44|21.35|aegean
+akrolimni|Ακρολίμνη Πέλλας|Akrolimni|GR|village|40.68|22.26|byzantine
+almyros|Αλμυρός|Almyros|GR|city|39.18|22.76|aegean
+alpochori|Αλποχώρι Ηλείας|Alpochori|GR|village|37.73|21.37|aegean
+amaliada|Αμαλιάδα|Amaliada|GR|city|37.8|21.35|aegean
+amfilochia|Αμφιλοχία|Amfilochia|GR|city|38.86|21.17|ionian
+anthotopos|Ανθότοπος Άρτας|Anthotopos|GR|village|39.11|21.0|ionian
+antikythera|Αντικύθηρα|Antikythera|GR|island|35.86|23.3|aegean
+argos|Άργος|Argos|GR|city|37.63|22.73|aegean
+argostoli|Αργοστόλι|Argostoli|GR|city|38.18|20.49|ionian
+argyroupoli|Αργυρούπολη|Argyroupoli|GR|village|40.99|22.93|byzantine
+astakos|Αστακός|Astakos|GR|city|38.54|21.08|ionian
+astypalea|Αστυπάλαια|Astypalea|GR|island|36.58|26.3|aegean
+aylonas|Αυλώνας Αττικής|Aylonas|GR|village|38.25|23.69|aegean
+acharnes|Αχαρνές Αττικής|Acharnes|GR|city|38.08|23.74|aegean
+vasiliko|Βασιλικό Αχαΐας|Vasiliko|GR|village|38.12|21.72|aegean
+vevi|Βεύη Φλώρινας|Vevi|GR|city|40.77|21.57|byzantine
+vonitsa|Βόνιτσα|Vonitsa|GR|city|38.92|20.89|ionian
+vrastama|Βράσταμα Χαλκιδικής|Vrastama|GR|village|40.37|23.54|byzantine
+galaxeidi|Γαλαξείδι|Galaxeidi|GR|city|38.4|22.37|aegean
+galatsi|Γαλάτσι Αττικής|Galatsi|GR|city|38.01|23.75|aegean
+gastouni|Γαστούνη|Gastouni|GR|city|37.85|21.25|ionian
+gerakarou|Γερακαρού Θεσσαλονίκης|Gerakarou|GR|village|40.63|23.22|byzantine
+goumenissa|Γουμένισσα Κιλκίς|Goumenissa|GR|city|40.95|22.45|byzantine
+delphi|Δελφοί|Delphi|GR|city|38.48|22.5|aegean
+didymoteicho|Διδυμότειχο|Didymoteicho|GR|city|41.35|26.5|byzantine
+elassona-municipality|Ελασσόνα|Elassona Municipality|GR|city|39.89|22.19|byzantine
+elafonisos|Ελαφόνησος|Elafonisos|GR|island|36.48|22.96|aegean
+eratyra|Εράτυρα Κοζάνης|Eratyra|GR|village|40.34|21.51|byzantine
+zografou|Ζωγράφου|Zografou|GR|city|37.98|23.77|aegean
+ilioupoli|Ηλιούπολη|Ilioupoli|GR|city|37.93|23.76|aegean
+iraklio-attikis|Ηράκλειο Αττικής|Iraklio Attikis|GR|city|38.05|23.77|aegean
+candiashop-fashion-boutique|Ηράκλειο Κρήτης|Candiashop Fashion Boutique|GR|city|35.33|25.31|aegean
+theoktisto|Θεόκτιστο Αρκαδίας|Theoktisto|GR|village|37.8|22.13|aegean
+ithaca|Ιθάκη|Ithaca|GR|island|38.4|20.67|ionian
+ilion|Ίλιον Αττικής|Ilion|GR|city|38.03|23.71|aegean
+istiaia|Ιστιαία|Istiaia|GR|city|38.95|23.15|aegean
+kalambaka|Καλαμπάκα|Kalambaka|GR|city|39.71|21.63|byzantine
+kalymnos|Κάλυμνος|Kalymnos|GR|island|37.0|26.99|aegean
+kamatero|Καματερό Αττικής|Kamatero|GR|city|38.06|23.71|aegean
+karditsa|Καρδίτσα|Karditsa|GR|city|39.36|21.92|aegean
+karpenisi|Καρπενήσι|Karpenisi|GR|city|38.92|21.79|aegean
+kastelorizo-airport|Καστελόριζο|Kastelorizo Airport|GR|city|36.14|29.58|aegean
+kea|Κέα|Kea|GR|island|37.6|24.33|aegean
+keratea|Κερατέα|Keratea|GR|city|37.81|23.98|aegean
+kiato|Κιάτο|Kiato|GR|city|38.01|22.75|aegean
+kilkis|Κιλκίς|Kilkis|GR|city|40.78|23.02|byzantine
+kimolos|Κίμωλος|Kimolos|GR|island|36.81|24.56|aegean
+kissamos|Κίσαμος Χανίων|Kissamos|GR|city|35.49|23.66|aegean
+kolindros|Κολινδρός|Kolindros|GR|city|40.48|22.48|byzantine
+korydallos|Κορυδαλλός|Korydallos|GR|city|37.98|23.65|aegean
+kranidi|Κρανίδι|Kranidi|GR|city|37.38|23.16|aegean
+kythira|Κύθηρα|Kythira|GR|island|36.26|23.0|aegean
+kos|Κως|Kos|GR|island|36.79|27.08|aegean
+langadas|Λαγκαδάς|Langadas|GR|city|40.75|23.07|byzantine
+lavrio|Λαύριο|Lavrio|GR|city|37.71|24.05|aegean
+leros|Λέρος|Léros|GR|city|37.99|23.54|aegean
+lefkada|Λευκάδα|Lefkada|GR|island|38.71|20.64|ionian
+kerkyra|Λευκίμμη Κέρκυρα|Kerkyra|GR|city|39.47|19.91|ionian
+lixouri|Ληξούρι|Lixouri|GR|city|38.2|20.44|ionian
+livadia|Λιβαδειά|Livadia|GR|city|38.44|22.88|aegean
+litochoro|Λιτόχωρο|Litochoro|GR|city|40.1|22.5|byzantine
+megalopoli|Μεγαλόπολη Αρκαδίας|Megalopoli|GR|city|37.4|22.14|aegean
+melissia|Μελίσσια Αττικής|Melissia|GR|city|38.05|23.84|aegean
+monemvasia|Μονεμβασία|Monemvasia|GR|village|36.69|23.06|aegean
+mykonos|Μύκονος|Mykonos|GR|island|37.45|25.39|aegean
+mystras|Μυστράς|Mystras|GR|village|39.57|21.11|ionian
+mytilene|Μυτιλήνη|Mytilene|GR|city|39.1|26.55|aegean
+naoussa|Νάουσα Ημαθίας|Naoussa|GR|city|40.63|22.07|byzantine
+nafpaktos|Ναύπακτος|Nafpaktos|GR|city|38.39|21.83|aegean
+nea-alikarnassos|Νέα Αλικαρνασσός Κρήτης|Nea Alikarnassos|GR|city|35.34|25.16|aegean
+nea-smyrni|Νέα Σμύρνη|Nea Smyrni|GR|city|37.94|23.71|aegean
+nea-trapezouda|Νέα Τραπεζούντα Πιερίας|Nea Trapezouda|GR|village|40.33|22.52|byzantine
+neapoli|Νεάπολη Βοΐου Κοζάνης|Neapoli|GR|city|40.31|21.39|byzantine
+neapoli-gr|Νεάπολη Ηλείας|Neapoli|GR|village|38.02|21.42|aegean
+neapoli-gr-gr|Νεάπολη Μονεμβασιάς|Neapoli|GR|city|36.51|23.06|aegean
+nemea|Νεμέα|Nemea|GR|city|37.82|22.66|aegean
+nisyros|Νίσυρος|Nisyros|GR|island|36.59|27.17|aegean
+xylokastro|Ξυλόκαστρο|Xylokastro|GR|city|38.08|22.63|aegean
+oinousses|Οινούσσες|Oinousses|GR|island|38.52|26.23|aegean
+orestiada|Ορεστιάδα|Orestiada|GR|city|41.5|26.53|byzantine
+ossa|Όσσα Θεσσαλονίκης|Ossa|GR|village|40.84|23.2|byzantine
+paramythia|Παραμυθιά Θεσπρωτίας|Paramythia|GR|city|39.47|20.51|ionian
+parga|Πάργα|Parga|GR|city|39.29|20.4|ionian
+peristeri|Περιστέρι Αττικής|Peristeri|GR|city|38.01|23.7|aegean
+petroupoli|Πετρούπολη|Petroupoli|GR|city|38.04|23.68|aegean
+pikermi|Πικέρμι|Pikermi|GR|village|38.0|23.94|aegean
+polygyros|Πολύγυρος|Polygyros|GR|city|40.38|23.44|byzantine
+ptolemaida|Πτολεμαΐδα|Ptolemaida|GR|city|41.03|25.7|byzantine
+pylos|Πύλος|Pylos|GR|city|36.91|21.7|aegean
+pyrgos-general-hospital|Πύργος Ηλείας|Pyrgos General Hospital|GR|city|37.68|21.42|aegean
+rio|Ρίο Αχαΐας|Rio|GR|city|38.3|21.78|aegean
+roupaki|Ρουπάκι Ηλείας|Roupaki|GR|village|37.86|21.32|aegean
+salamis-gr|Σαλαμίνα|Salamis|GR|island|37.94|23.51|aegean
+servia|Σέρβια Κοζάνης|Servia|GR|city|40.18|22.0|byzantine
+sitia-gr|Σητεία Κρήτης|Sitia|GR|city|35.21|26.1|aegean
+siatista|Σιάτιστα|Siatista|GR|city|40.26|21.55|byzantine
+sikinos|Σίκινος|Sikinos|GR|island|36.68|25.12|aegean
+skiathos|Σκιάθος|Skiathos|GR|island|39.17|23.46|aegean
+skopelos|Σκόπελος|Skopelos|GR|island|39.14|23.68|aegean
+skydra|Σκύδρα|Skydra|GR|city|40.77|22.16|byzantine
+soufli|Σουφλί|Soufli|GR|city|41.19|26.3|byzantine
+tilos|Τήλος|Tilos|GR|island|36.43|27.32|aegean
+tripoli|Τρίπολη|Tripoli|GR|city|37.51|22.37|aegean
+tyrnavos-municipality|Τύρναβος|Tyrnavos Municipality|GR|city|39.74|22.29|byzantine
+hydra|Ύδρα|Hydra|GR|island|37.33|23.47|aegean
+filiatra|Φιλιατρά|Filiatra|GR|city|37.16|21.59|aegean
+chanakia|Χανάκια Ηλείας|Chanakia|GR|village|37.73|21.37|aegean
+chrysoupoli|Χρυσούπολη|Chrysoupoli|GR|city|40.98|24.7|byzantine

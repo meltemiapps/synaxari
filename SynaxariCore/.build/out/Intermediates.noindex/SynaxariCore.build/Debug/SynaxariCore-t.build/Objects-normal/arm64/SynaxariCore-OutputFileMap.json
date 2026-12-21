@@ -1,0 +1,59 @@
+{
+  "" : {
+    "diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/SynaxariCore-primary.dia",
+    "emit-module-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/SynaxariCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/SynaxariCore-primary-emit-module.dia",
+    "pch" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/SynaxariCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/SynaxariCore-primary.swiftdeps"
+  },
+  "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/DerivedSources/resource_bundle_accessor.swift" : {
+    "const-values" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/resource_bundle_accessor.swiftconstvalues",
+    "dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/resource_bundle_accessor.d",
+    "diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/resource_bundle_accessor.dia",
+    "index-unit-output-path" : "/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "llvm-bc" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/resource_bundle_accessor.bc",
+    "object" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/resource_bundle_accessor.o",
+    "swift-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/resource_bundle_accessor.swiftdeps",
+    "swiftmodule" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/resource_bundle_accessor~partial.swiftmodule"
+  },
+  "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/Sources/SynaxariCore/ChurchCalendar.swift" : {
+    "const-values" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/ChurchCalendar.swiftconstvalues",
+    "dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/ChurchCalendar.d",
+    "diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/ChurchCalendar.dia",
+    "index-unit-output-path" : "/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/ChurchCalendar.o",
+    "llvm-bc" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/ChurchCalendar.bc",
+    "object" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/ChurchCalendar.o",
+    "swift-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/ChurchCalendar.swiftdeps",
+    "swiftmodule" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/ChurchCalendar~partial.swiftmodule"
+  },
+  "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/Sources/SynaxariCore/Languages.swift" : {
+    "const-values" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Languages.swiftconstvalues",
+    "dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Languages.d",
+    "diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Languages.dia",
+    "index-unit-output-path" : "/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Languages.o",
+    "llvm-bc" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Languages.bc",
+    "object" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Languages.o",
+    "swift-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Languages.swiftdeps",
+    "swiftmodule" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Languages~partial.swiftmodule"
+  },
+  "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/Sources/SynaxariCore/Models.swift" : {
+    "const-values" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Models.swiftconstvalues",
+    "dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Models.d",
+    "diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Models.dia",
+    "index-unit-output-path" : "/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Models.o",
+    "swift-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Models.swiftdeps",
+    "swiftmodule" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Models~partial.swiftmodule"
+  },
+  "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/Sources/SynaxariCore/Seed.swift" : {
+    "const-values" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Seed.swiftconstvalues",
+    "dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Seed.d",
+    "diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Seed.dia",
+    "index-unit-output-path" : "/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Seed.o",
+    "llvm-bc" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Seed.bc",
+    "object" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Seed.o",
+    "swift-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Seed.swiftdeps",
+    "swiftmodule" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCore-t.build/Objects-normal/arm64/Seed~partial.swiftmodule"
+  }
+}

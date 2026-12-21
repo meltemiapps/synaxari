@@ -43,7 +43,7 @@ enum Texts {
     static func feast(_ k: Feast.Kind) -> String {
         switch k {
         case .main: L("Feast day"); case .synaxis: L("Synaxis"); case .nativity: L("Nativity"); case .martyrdom: L("Martyrdom"); case .relics: L("Translation of relics")
-        case .annunciation: L("Annunciation"); case .dormition: L("Dormition"); case .entrance: L("Entrance into the Temple")
+        case .annunciation: L("Annunciation"); case .dormition: L("Dormition"); case .entrance: L("Entrance into the Temple"); case .memorial: L("Also commemorated")
         }
     }
     static func role(_ r: Saint.Role) -> String {

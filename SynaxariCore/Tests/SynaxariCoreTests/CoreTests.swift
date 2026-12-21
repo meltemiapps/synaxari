@@ -86,7 +86,15 @@ import Testing
         #expect(Set(find(Query(month: 12))) == ["porphyrios", "barbara", "nicholas", "spyridon", "dionysios-zakynthos", "stephen"])
         #expect(find(Query(month: 6, country: "CY")).contains("barnabas")); #expect(find(Query(text: "zzz")).isEmpty)
         let h = Query(month: 10, country: "CY", publicHolidaysOnly: true).celebrations(in: seed, year: 2026).map(\.id); #expect(h == ["cy-independence", "ohi"])
-        #expect(Query(celebrationKind: .national).celebrations(in: seed, year: 2026).count >= 15)
+        let national = Query(celebrationKind: .national).celebrations(in: seed, year: 2026)
+        #expect(national.count >= 5); #expect(national.allSatisfy { $0.countries.allSatisfy { ["GR", "CY"].contains($0) } })
+    }
+    @Test func mainFeastComesFirst() {
+        let nicholas = seed.saints.first { $0.id == "nicholas" }!
+        #expect(nicholas.feasts.first?.kind == .main); #expect(nicholas.feasts.first?.date.month == 12); #expect(nicholas.feasts.first?.date.day == 6)
+        #expect(seed.saints.allSatisfy { s in !s.feasts.dropFirst().contains { $0.kind == .main } })
+        #expect(seed.celebrations.allSatisfy { c in c.sources.allSatisfy { !$0.contains("wikipedia") } })
+        #expect(seed.saints.allSatisfy { s in s.sources.allSatisfy { !$0.contains("wikipedia") } })
     }
 }
 

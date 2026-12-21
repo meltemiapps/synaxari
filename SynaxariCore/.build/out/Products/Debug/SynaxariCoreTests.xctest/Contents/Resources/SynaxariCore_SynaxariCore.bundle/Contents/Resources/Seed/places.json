@@ -1,0 +1,2450 @@
+[
+ {
+  "id": "athens",
+  "name": {
+   "el": "Αθήνα",
+   "en": "Athens"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.98,
+  "longitude": 23.73,
+  "theme": "byzantine"
+ },
+ {
+  "id": "piraeus",
+  "name": {
+   "el": "Πειραιάς",
+   "en": "Piraeus"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.94,
+  "longitude": 23.65,
+  "theme": "aegean"
+ },
+ {
+  "id": "thessaloniki",
+  "name": {
+   "el": "Θεσσαλονίκη",
+   "en": "Thessaloniki"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.64,
+  "longitude": 22.94,
+  "theme": "byzantine"
+ },
+ {
+  "id": "patras",
+  "name": {
+   "el": "Πάτρα",
+   "en": "Patras"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.25,
+  "longitude": 21.73,
+  "theme": "ionian"
+ },
+ {
+  "id": "corinth",
+  "name": {
+   "el": "Κόρινθος",
+   "en": "Corinth"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.94,
+  "longitude": 22.93,
+  "theme": "byzantine"
+ },
+ {
+  "id": "heraklion",
+  "name": {
+   "el": "Ηράκλειο",
+   "en": "Heraklion"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 35.34,
+  "longitude": 25.13,
+  "theme": "aegean"
+ },
+ {
+  "id": "chania",
+  "name": {
+   "el": "Χανιά",
+   "en": "Chania"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 35.51,
+  "longitude": 24.02,
+  "theme": "aegean"
+ },
+ {
+  "id": "rethymno",
+  "name": {
+   "el": "Ρέθυμνο",
+   "en": "Rethymno"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 35.37,
+  "longitude": 24.47,
+  "theme": "aegean"
+ },
+ {
+  "id": "sitia",
+  "name": {
+   "el": "Σητεία",
+   "en": "Sitia"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 35.21,
+  "longitude": 26.1,
+  "theme": "aegean"
+ },
+ {
+  "id": "larissa",
+  "name": {
+   "el": "Λάρισα",
+   "en": "Larissa"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.64,
+  "longitude": 22.42,
+  "theme": "byzantine"
+ },
+ {
+  "id": "volos",
+  "name": {
+   "el": "Βόλος",
+   "en": "Volos"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.36,
+  "longitude": 22.94,
+  "theme": "aegean"
+ },
+ {
+  "id": "trikala",
+  "name": {
+   "el": "Τρίκαλα",
+   "en": "Trikala"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.56,
+  "longitude": 21.77,
+  "theme": "byzantine"
+ },
+ {
+  "id": "lamia",
+  "name": {
+   "el": "Λαμία",
+   "en": "Lamia"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.9,
+  "longitude": 22.43,
+  "theme": "byzantine"
+ },
+ {
+  "id": "ioannina",
+  "name": {
+   "el": "Ιωάννινα",
+   "en": "Ioannina"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.66,
+  "longitude": 20.85,
+  "theme": "byzantine"
+ },
+ {
+  "id": "arta",
+  "name": {
+   "el": "Άρτα",
+   "en": "Arta"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.16,
+  "longitude": 20.99,
+  "theme": "byzantine"
+ },
+ {
+  "id": "preveza",
+  "name": {
+   "el": "Πρέβεζα",
+   "en": "Preveza"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.96,
+  "longitude": 20.75,
+  "theme": "ionian"
+ },
+ {
+  "id": "messolonghi",
+  "name": {
+   "el": "Μεσολόγγι",
+   "en": "Messolonghi"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.37,
+  "longitude": 21.43,
+  "theme": "ionian"
+ },
+ {
+  "id": "pyrgos",
+  "name": {
+   "el": "Πύργος",
+   "en": "Pyrgos"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.67,
+  "longitude": 21.44,
+  "theme": "ionian"
+ },
+ {
+  "id": "kalamata",
+  "name": {
+   "el": "Καλαμάτα",
+   "en": "Kalamata"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.04,
+  "longitude": 22.11,
+  "theme": "ionian"
+ },
+ {
+  "id": "nafplio",
+  "name": {
+   "el": "Ναύπλιο",
+   "en": "Nafplio"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.57,
+  "longitude": 22.8,
+  "theme": "byzantine"
+ },
+ {
+  "id": "sparta",
+  "name": {
+   "el": "Σπάρτη",
+   "en": "Sparta"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.07,
+  "longitude": 22.43,
+  "theme": "byzantine"
+ },
+ {
+  "id": "thebes",
+  "name": {
+   "el": "Θήβα",
+   "en": "Thebes"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.32,
+  "longitude": 23.32,
+  "theme": "byzantine"
+ },
+ {
+  "id": "chalkida",
+  "name": {
+   "el": "Χαλκίδα",
+   "en": "Chalkida"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.46,
+  "longitude": 23.6,
+  "theme": "aegean"
+ },
+ {
+  "id": "prokopi",
+  "name": {
+   "el": "Προκόπι Ευβοίας",
+   "en": "Prokopi, Evia"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 38.73,
+  "longitude": 23.49,
+  "theme": "aegean"
+ },
+ {
+  "id": "kavala",
+  "name": {
+   "el": "Καβάλα",
+   "en": "Kavala"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.94,
+  "longitude": 24.41,
+  "theme": "aegean"
+ },
+ {
+  "id": "drama",
+  "name": {
+   "el": "Δράμα",
+   "en": "Drama"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 41.15,
+  "longitude": 24.15,
+  "theme": "byzantine"
+ },
+ {
+  "id": "serres",
+  "name": {
+   "el": "Σέρρες",
+   "en": "Serres"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 41.09,
+  "longitude": 23.55,
+  "theme": "byzantine"
+ },
+ {
+  "id": "xanthi",
+  "name": {
+   "el": "Ξάνθη",
+   "en": "Xanthi"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 41.13,
+  "longitude": 24.88,
+  "theme": "byzantine"
+ },
+ {
+  "id": "komotini",
+  "name": {
+   "el": "Κομοτηνή",
+   "en": "Komotini"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 41.12,
+  "longitude": 25.4,
+  "theme": "byzantine"
+ },
+ {
+  "id": "alexandroupoli",
+  "name": {
+   "el": "Αλεξανδρούπολη",
+   "en": "Alexandroupoli"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.85,
+  "longitude": 25.87,
+  "theme": "aegean"
+ },
+ {
+  "id": "veria",
+  "name": {
+   "el": "Βέροια",
+   "en": "Veria"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.52,
+  "longitude": 22.2,
+  "theme": "byzantine"
+ },
+ {
+  "id": "katerini",
+  "name": {
+   "el": "Κατερίνη",
+   "en": "Katerini"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.27,
+  "longitude": 22.5,
+  "theme": "byzantine"
+ },
+ {
+  "id": "kozani",
+  "name": {
+   "el": "Κοζάνη",
+   "en": "Kozani"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.3,
+  "longitude": 21.79,
+  "theme": "byzantine"
+ },
+ {
+  "id": "kastoria",
+  "name": {
+   "el": "Καστοριά",
+   "en": "Kastoria"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.52,
+  "longitude": 21.27,
+  "theme": "byzantine"
+ },
+ {
+  "id": "florina",
+  "name": {
+   "el": "Φλώρινα",
+   "en": "Florina"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.78,
+  "longitude": 21.41,
+  "theme": "byzantine"
+ },
+ {
+  "id": "athos",
+  "name": {
+   "el": "Άγιον Όρος",
+   "en": "Mount Athos"
+  },
+  "country": "GR",
+  "kind": "monastic",
+  "latitude": 40.16,
+  "longitude": 24.33,
+  "theme": "athos"
+ },
+ {
+  "id": "souroti",
+  "name": {
+   "el": "Σουρωτή",
+   "en": "Souroti"
+  },
+  "country": "GR",
+  "kind": "monastic",
+  "latitude": 40.48,
+  "longitude": 23.06,
+  "theme": "athos"
+ },
+ {
+  "id": "aegina",
+  "name": {
+   "el": "Αίγινα",
+   "en": "Aegina"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.75,
+  "longitude": 23.43,
+  "theme": "aegean"
+ },
+ {
+  "id": "paros",
+  "name": {
+   "el": "Πάρος",
+   "en": "Paros"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.09,
+  "longitude": 25.15,
+  "theme": "aegean"
+ },
+ {
+  "id": "naxos",
+  "name": {
+   "el": "Νάξος",
+   "en": "Naxos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.1,
+  "longitude": 25.38,
+  "theme": "aegean"
+ },
+ {
+  "id": "syros",
+  "name": {
+   "el": "Σύρος",
+   "en": "Syros"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.44,
+  "longitude": 24.94,
+  "theme": "aegean"
+ },
+ {
+  "id": "tinos",
+  "name": {
+   "el": "Τήνος",
+   "en": "Tinos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.54,
+  "longitude": 25.16,
+  "theme": "aegean"
+ },
+ {
+  "id": "santorini",
+  "name": {
+   "el": "Σαντορίνη",
+   "en": "Santorini"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 36.42,
+  "longitude": 25.43,
+  "theme": "aegean"
+ },
+ {
+  "id": "patmos",
+  "name": {
+   "el": "Πάτμος",
+   "en": "Patmos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.31,
+  "longitude": 26.55,
+  "theme": "aegean"
+ },
+ {
+  "id": "rhodes",
+  "name": {
+   "el": "Ρόδος",
+   "en": "Rhodes"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 36.44,
+  "longitude": 28.22,
+  "theme": "aegean"
+ },
+ {
+  "id": "lesbos",
+  "name": {
+   "el": "Λέσβος",
+   "en": "Lesbos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 39.11,
+  "longitude": 26.55,
+  "theme": "aegean"
+ },
+ {
+  "id": "chios",
+  "name": {
+   "el": "Χίος",
+   "en": "Chios"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 38.37,
+  "longitude": 26.14,
+  "theme": "aegean"
+ },
+ {
+  "id": "samos",
+  "name": {
+   "el": "Σάμος",
+   "en": "Samos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.75,
+  "longitude": 26.98,
+  "theme": "aegean"
+ },
+ {
+  "id": "lemnos",
+  "name": {
+   "el": "Λήμνος",
+   "en": "Lemnos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 39.88,
+  "longitude": 25.06,
+  "theme": "aegean"
+ },
+ {
+  "id": "corfu",
+  "name": {
+   "el": "Κέρκυρα",
+   "en": "Corfu"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 39.62,
+  "longitude": 19.92,
+  "theme": "ionian"
+ },
+ {
+  "id": "kefalonia",
+  "name": {
+   "el": "Κεφαλονιά",
+   "en": "Kefalonia"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 38.18,
+  "longitude": 20.49,
+  "theme": "ionian"
+ },
+ {
+  "id": "zakynthos",
+  "name": {
+   "el": "Ζάκυνθος",
+   "en": "Zakynthos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.79,
+  "longitude": 20.9,
+  "theme": "ionian"
+ },
+ {
+  "id": "aetolia",
+  "name": {
+   "el": "Αιτωλία",
+   "en": "Aetolia"
+  },
+  "country": "GR",
+  "kind": "region",
+  "latitude": 38.55,
+  "longitude": 21.55,
+  "theme": "byzantine"
+ },
+ {
+  "id": "dodecanese",
+  "name": {
+   "el": "Δωδεκάνησα",
+   "en": "Dodecanese"
+  },
+  "country": "GR",
+  "kind": "region",
+  "latitude": 36.43,
+  "longitude": 27.8,
+  "theme": "aegean"
+ },
+ {
+  "id": "ionian-islands",
+  "name": {
+   "el": "Ιόνια Νησιά",
+   "en": "Ionian Islands"
+  },
+  "country": "GR",
+  "kind": "region",
+  "latitude": 38.8,
+  "longitude": 20.6,
+  "theme": "ionian"
+ },
+ {
+  "id": "crete",
+  "name": {
+   "el": "Κρήτη",
+   "en": "Crete"
+  },
+  "country": "GR",
+  "kind": "region",
+  "latitude": 35.24,
+  "longitude": 24.81,
+  "theme": "aegean"
+ },
+ {
+  "id": "nicosia",
+  "name": {
+   "el": "Λευκωσία",
+   "en": "Nicosia"
+  },
+  "country": "CY",
+  "kind": "city",
+  "latitude": 35.17,
+  "longitude": 33.36,
+  "theme": "cyprus"
+ },
+ {
+  "id": "larnaca",
+  "name": {
+   "el": "Λάρνακα",
+   "en": "Larnaca"
+  },
+  "country": "CY",
+  "kind": "city",
+  "latitude": 34.92,
+  "longitude": 33.63,
+  "theme": "cyprus"
+ },
+ {
+  "id": "limassol",
+  "name": {
+   "el": "Λεμεσός",
+   "en": "Limassol"
+  },
+  "country": "CY",
+  "kind": "city",
+  "latitude": 34.68,
+  "longitude": 33.04,
+  "theme": "cyprus"
+ },
+ {
+  "id": "paphos",
+  "name": {
+   "el": "Πάφος",
+   "en": "Paphos"
+  },
+  "country": "CY",
+  "kind": "city",
+  "latitude": 34.78,
+  "longitude": 32.42,
+  "theme": "cyprus"
+ },
+ {
+  "id": "salamis",
+  "name": {
+   "el": "Σαλαμίνα Κύπρου",
+   "en": "Salamis, Cyprus"
+  },
+  "country": "CY",
+  "kind": "city",
+  "latitude": 35.18,
+  "longitude": 33.9,
+  "theme": "cyprus"
+ },
+ {
+  "id": "morphou",
+  "name": {
+   "el": "Μόρφου",
+   "en": "Morphou"
+  },
+  "country": "CY",
+  "kind": "city",
+  "latitude": 35.2,
+  "longitude": 32.99,
+  "theme": "cyprus"
+ },
+ {
+  "id": "trimythous",
+  "name": {
+   "el": "Τριμυθούντα",
+   "en": "Trimythous"
+  },
+  "country": "CY",
+  "kind": "city",
+  "latitude": 35.04,
+  "longitude": 33.48,
+  "theme": "cyprus"
+ },
+ {
+  "id": "constantinople",
+  "name": {
+   "el": "Κωνσταντινούπολη",
+   "en": "Constantinople (Istanbul)"
+  },
+  "country": "TR",
+  "kind": "city",
+  "latitude": 41.01,
+  "longitude": 28.98,
+  "theme": "byzantine"
+ },
+ {
+  "id": "caesarea",
+  "name": {
+   "el": "Καισάρεια Καππαδοκίας",
+   "en": "Caesarea in Cappadocia (Kayseri)"
+  },
+  "country": "TR",
+  "kind": "city",
+  "latitude": 38.73,
+  "longitude": 35.49,
+  "theme": "byzantine"
+ },
+ {
+  "id": "nazianzus",
+  "name": {
+   "el": "Ναζιανζός",
+   "en": "Nazianzus"
+  },
+  "country": "TR",
+  "kind": "city",
+  "latitude": 38.4,
+  "longitude": 34.38,
+  "theme": "byzantine"
+ },
+ {
+  "id": "nicomedia",
+  "name": {
+   "el": "Νικομήδεια",
+   "en": "Nicomedia (İzmit)"
+  },
+  "country": "TR",
+  "kind": "city",
+  "latitude": 40.77,
+  "longitude": 29.92,
+  "theme": "byzantine"
+ },
+ {
+  "id": "myra",
+  "name": {
+   "el": "Μύρα Λυκίας",
+   "en": "Myra in Lycia (Demre)"
+  },
+  "country": "TR",
+  "kind": "city",
+  "latitude": 36.24,
+  "longitude": 29.99,
+  "theme": "aegean"
+ },
+ {
+  "id": "ephesus",
+  "name": {
+   "el": "Έφεσος",
+   "en": "Ephesus"
+  },
+  "country": "TR",
+  "kind": "city",
+  "latitude": 37.94,
+  "longitude": 27.34,
+  "theme": "aegean"
+ },
+ {
+  "id": "magnesia",
+  "name": {
+   "el": "Μαγνησία του Μαιάνδρου",
+   "en": "Magnesia on the Maeander"
+  },
+  "country": "TR",
+  "kind": "city",
+  "latitude": 37.85,
+  "longitude": 27.53,
+  "theme": "aegean"
+ },
+ {
+  "id": "pisidian-antioch",
+  "name": {
+   "el": "Αντιόχεια της Πισιδίας",
+   "en": "Antioch in Pisidia"
+  },
+  "country": "TR",
+  "kind": "city",
+  "latitude": 38.31,
+  "longitude": 31.19,
+  "theme": "byzantine"
+ },
+ {
+  "id": "urgup",
+  "name": {
+   "el": "Προκόπι Καππαδοκίας",
+   "en": "Ürgüp, Cappadocia"
+  },
+  "country": "TR",
+  "kind": "city",
+  "latitude": 38.63,
+  "longitude": 34.91,
+  "theme": "byzantine"
+ },
+ {
+  "id": "antioch",
+  "name": {
+   "el": "Αντιόχεια",
+   "en": "Antioch (Antakya)"
+  },
+  "country": "TR",
+  "kind": "city",
+  "latitude": 36.2,
+  "longitude": 36.16,
+  "theme": "byzantine"
+ },
+ {
+  "id": "jerusalem",
+  "name": {
+   "el": "Ιεροσόλυμα",
+   "en": "Jerusalem"
+  },
+  "country": "IL",
+  "kind": "city",
+  "latitude": 31.78,
+  "longitude": 35.22,
+  "theme": "desert"
+ },
+ {
+  "id": "lydda",
+  "name": {
+   "el": "Λύδδα",
+   "en": "Lydda (Lod)"
+  },
+  "country": "IL",
+  "kind": "city",
+  "latitude": 31.95,
+  "longitude": 34.9,
+  "theme": "desert"
+ },
+ {
+  "id": "machaerus",
+  "name": {
+   "el": "Μαχαιρούς",
+   "en": "Machaerus"
+  },
+  "country": "JO",
+  "kind": "city",
+  "latitude": 31.57,
+  "longitude": 35.62,
+  "theme": "desert"
+ },
+ {
+  "id": "bethany",
+  "name": {
+   "el": "Βηθανία",
+   "en": "Bethany"
+  },
+  "country": "PS",
+  "kind": "village",
+  "latitude": 31.77,
+  "longitude": 35.26,
+  "theme": "desert"
+ },
+ {
+  "id": "alexandria",
+  "name": {
+   "el": "Αλεξάνδρεια",
+   "en": "Alexandria"
+  },
+  "country": "EG",
+  "kind": "city",
+  "latitude": 31.2,
+  "longitude": 29.92,
+  "theme": "desert"
+ },
+ {
+  "id": "egypt-desert",
+  "name": {
+   "el": "Έρημος της Αιγύπτου",
+   "en": "Desert of Egypt"
+  },
+  "country": "EG",
+  "kind": "monastic",
+  "latitude": 28.92,
+  "longitude": 32.35,
+  "theme": "desert"
+ },
+ {
+  "id": "sinai",
+  "name": {
+   "el": "Όρος Σινά",
+   "en": "Mount Sinai"
+  },
+  "country": "EG",
+  "kind": "monastic",
+  "latitude": 28.56,
+  "longitude": 33.98,
+  "theme": "desert"
+ },
+ {
+  "id": "rome",
+  "name": {
+   "el": "Ρώμη",
+   "en": "Rome"
+  },
+  "country": "IT",
+  "kind": "city",
+  "latitude": 41.9,
+  "longitude": 12.5,
+  "theme": "byzantine"
+ },
+ {
+  "id": "bari",
+  "name": {
+   "el": "Μπάρι",
+   "en": "Bari"
+  },
+  "country": "IT",
+  "kind": "city",
+  "latitude": 41.13,
+  "longitude": 16.87,
+  "theme": "aegean"
+ },
+ {
+  "id": "chennai",
+  "name": {
+   "el": "Τσεννάι",
+   "en": "Chennai"
+  },
+  "country": "IN",
+  "kind": "city",
+  "latitude": 13.0,
+  "longitude": 80.19,
+  "theme": "desert"
+ },
+ {
+  "id": "kolkondas",
+  "name": {
+   "el": "Κολικόντασι",
+   "en": "Kolkondas"
+  },
+  "country": "AL",
+  "kind": "village",
+  "latitude": 40.75,
+  "longitude": 19.63,
+  "theme": "byzantine"
+ },
+ {
+  "id": "velehrad",
+  "name": {
+   "el": "Μεγάλη Μοραβία",
+   "en": "Great Moravia (Velehrad)"
+  },
+  "country": "CZ",
+  "kind": "region",
+  "latitude": 49.11,
+  "longitude": 17.39,
+  "theme": "byzantine"
+ },
+ {
+  "id": "melbourne",
+  "name": {
+   "el": "Μελβούρνη",
+   "en": "Melbourne"
+  },
+  "country": "AU",
+  "kind": "city",
+  "latitude": -37.81,
+  "longitude": 144.96,
+  "theme": "aegean"
+ },
+ {
+  "id": "sydney",
+  "name": {
+   "el": "Σίδνεϊ",
+   "en": "Sydney"
+  },
+  "country": "AU",
+  "kind": "city",
+  "latitude": -33.87,
+  "longitude": 151.21,
+  "theme": "aegean"
+ },
+ {
+  "id": "new-york",
+  "name": {
+   "el": "Νέα Υόρκη",
+   "en": "New York"
+  },
+  "country": "US",
+  "kind": "city",
+  "latitude": 40.71,
+  "longitude": -74.01,
+  "theme": "aegean"
+ },
+ {
+  "id": "tarpon-springs",
+  "name": {
+   "el": "Τάρπον Σπρινγκς",
+   "en": "Tarpon Springs, Florida"
+  },
+  "country": "US",
+  "kind": "city",
+  "latitude": 28.15,
+  "longitude": -82.76,
+  "theme": "aegean"
+ },
+ {
+  "id": "london",
+  "name": {
+   "el": "Λονδίνο",
+   "en": "London"
+  },
+  "country": "GB",
+  "kind": "city",
+  "latitude": 51.51,
+  "longitude": -0.13,
+  "theme": "byzantine"
+ },
+ {
+  "id": "agioi-anargyroi",
+  "name": {
+   "el": "Άγιοι Ανάργυροι Αιδηψού",
+   "en": "Agioi Anargyroi"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.95,
+  "longitude": 23.16,
+  "theme": "aegean"
+ },
+ {
+  "id": "agioi-anargyroi-gr",
+  "name": {
+   "el": "Άγιοι Ανάργυροι Αττικής",
+   "en": "Agioi Anargyroi"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.03,
+  "longitude": 23.72,
+  "theme": "aegean"
+ },
+ {
+  "id": "agios-dimitrios",
+  "name": {
+   "el": "Άγιος Δημήτριος Αττικής",
+   "en": "Agios Dimitrios"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.94,
+  "longitude": 23.73,
+  "theme": "aegean"
+ },
+ {
+  "id": "agrinio",
+  "name": {
+   "el": "Αγρίνιο",
+   "en": "Agrinio"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.62,
+  "longitude": 21.41,
+  "theme": "aegean"
+ },
+ {
+  "id": "aigio",
+  "name": {
+   "el": "Αίγιο",
+   "en": "Aigio"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.25,
+  "longitude": 22.09,
+  "theme": "aegean"
+ },
+ {
+  "id": "etoliko",
+  "name": {
+   "el": "Αιτωλικό",
+   "en": "Etoliko"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.44,
+  "longitude": 21.35,
+  "theme": "aegean"
+ },
+ {
+  "id": "akrolimni",
+  "name": {
+   "el": "Ακρολίμνη Πέλλας",
+   "en": "Akrolimni"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 40.68,
+  "longitude": 22.26,
+  "theme": "byzantine"
+ },
+ {
+  "id": "almyros",
+  "name": {
+   "el": "Αλμυρός",
+   "en": "Almyros"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.18,
+  "longitude": 22.76,
+  "theme": "aegean"
+ },
+ {
+  "id": "alpochori",
+  "name": {
+   "el": "Αλποχώρι Ηλείας",
+   "en": "Alpochori"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 37.73,
+  "longitude": 21.37,
+  "theme": "aegean"
+ },
+ {
+  "id": "amaliada",
+  "name": {
+   "el": "Αμαλιάδα",
+   "en": "Amaliada"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.8,
+  "longitude": 21.35,
+  "theme": "aegean"
+ },
+ {
+  "id": "amfilochia",
+  "name": {
+   "el": "Αμφιλοχία",
+   "en": "Amfilochia"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.86,
+  "longitude": 21.17,
+  "theme": "ionian"
+ },
+ {
+  "id": "anthotopos",
+  "name": {
+   "el": "Ανθότοπος Άρτας",
+   "en": "Anthotopos"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 39.11,
+  "longitude": 21.0,
+  "theme": "ionian"
+ },
+ {
+  "id": "antikythera",
+  "name": {
+   "el": "Αντικύθηρα",
+   "en": "Antikythera"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 35.86,
+  "longitude": 23.3,
+  "theme": "aegean"
+ },
+ {
+  "id": "argos",
+  "name": {
+   "el": "Άργος",
+   "en": "Argos"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.63,
+  "longitude": 22.73,
+  "theme": "aegean"
+ },
+ {
+  "id": "argostoli",
+  "name": {
+   "el": "Αργοστόλι",
+   "en": "Argostoli"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.18,
+  "longitude": 20.49,
+  "theme": "ionian"
+ },
+ {
+  "id": "argyroupoli",
+  "name": {
+   "el": "Αργυρούπολη",
+   "en": "Argyroupoli"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 40.99,
+  "longitude": 22.93,
+  "theme": "byzantine"
+ },
+ {
+  "id": "astakos",
+  "name": {
+   "el": "Αστακός",
+   "en": "Astakos"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.54,
+  "longitude": 21.08,
+  "theme": "ionian"
+ },
+ {
+  "id": "astypalea",
+  "name": {
+   "el": "Αστυπάλαια",
+   "en": "Astypalea"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 36.58,
+  "longitude": 26.3,
+  "theme": "aegean"
+ },
+ {
+  "id": "aylonas",
+  "name": {
+   "el": "Αυλώνας Αττικής",
+   "en": "Aylonas"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 38.25,
+  "longitude": 23.69,
+  "theme": "aegean"
+ },
+ {
+  "id": "acharnes",
+  "name": {
+   "el": "Αχαρνές Αττικής",
+   "en": "Acharnes"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.08,
+  "longitude": 23.74,
+  "theme": "aegean"
+ },
+ {
+  "id": "vasiliko",
+  "name": {
+   "el": "Βασιλικό Αχαΐας",
+   "en": "Vasiliko"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 38.12,
+  "longitude": 21.72,
+  "theme": "aegean"
+ },
+ {
+  "id": "vevi",
+  "name": {
+   "el": "Βεύη Φλώρινας",
+   "en": "Vevi"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.77,
+  "longitude": 21.57,
+  "theme": "byzantine"
+ },
+ {
+  "id": "vonitsa",
+  "name": {
+   "el": "Βόνιτσα",
+   "en": "Vonitsa"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.92,
+  "longitude": 20.89,
+  "theme": "ionian"
+ },
+ {
+  "id": "vrastama",
+  "name": {
+   "el": "Βράσταμα Χαλκιδικής",
+   "en": "Vrastama"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 40.37,
+  "longitude": 23.54,
+  "theme": "byzantine"
+ },
+ {
+  "id": "galaxeidi",
+  "name": {
+   "el": "Γαλαξείδι",
+   "en": "Galaxeidi"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.4,
+  "longitude": 22.37,
+  "theme": "aegean"
+ },
+ {
+  "id": "galatsi",
+  "name": {
+   "el": "Γαλάτσι Αττικής",
+   "en": "Galatsi"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.01,
+  "longitude": 23.75,
+  "theme": "aegean"
+ },
+ {
+  "id": "gastouni",
+  "name": {
+   "el": "Γαστούνη",
+   "en": "Gastouni"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.85,
+  "longitude": 21.25,
+  "theme": "ionian"
+ },
+ {
+  "id": "gerakarou",
+  "name": {
+   "el": "Γερακαρού Θεσσαλονίκης",
+   "en": "Gerakarou"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 40.63,
+  "longitude": 23.22,
+  "theme": "byzantine"
+ },
+ {
+  "id": "goumenissa",
+  "name": {
+   "el": "Γουμένισσα Κιλκίς",
+   "en": "Goumenissa"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.95,
+  "longitude": 22.45,
+  "theme": "byzantine"
+ },
+ {
+  "id": "delphi",
+  "name": {
+   "el": "Δελφοί",
+   "en": "Delphi"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.48,
+  "longitude": 22.5,
+  "theme": "aegean"
+ },
+ {
+  "id": "didymoteicho",
+  "name": {
+   "el": "Διδυμότειχο",
+   "en": "Didymoteicho"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 41.35,
+  "longitude": 26.5,
+  "theme": "byzantine"
+ },
+ {
+  "id": "elassona-municipality",
+  "name": {
+   "el": "Ελασσόνα",
+   "en": "Elassona Municipality"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.89,
+  "longitude": 22.19,
+  "theme": "byzantine"
+ },
+ {
+  "id": "elafonisos",
+  "name": {
+   "el": "Ελαφόνησος",
+   "en": "Elafonisos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 36.48,
+  "longitude": 22.96,
+  "theme": "aegean"
+ },
+ {
+  "id": "eratyra",
+  "name": {
+   "el": "Εράτυρα Κοζάνης",
+   "en": "Eratyra"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 40.34,
+  "longitude": 21.51,
+  "theme": "byzantine"
+ },
+ {
+  "id": "zografou",
+  "name": {
+   "el": "Ζωγράφου",
+   "en": "Zografou"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.98,
+  "longitude": 23.77,
+  "theme": "aegean"
+ },
+ {
+  "id": "ilioupoli",
+  "name": {
+   "el": "Ηλιούπολη",
+   "en": "Ilioupoli"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.93,
+  "longitude": 23.76,
+  "theme": "aegean"
+ },
+ {
+  "id": "iraklio-attikis",
+  "name": {
+   "el": "Ηράκλειο Αττικής",
+   "en": "Iraklio Attikis"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.05,
+  "longitude": 23.77,
+  "theme": "aegean"
+ },
+ {
+  "id": "candiashop-fashion-boutique",
+  "name": {
+   "el": "Ηράκλειο Κρήτης",
+   "en": "Candiashop Fashion Boutique"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 35.33,
+  "longitude": 25.31,
+  "theme": "aegean"
+ },
+ {
+  "id": "theoktisto",
+  "name": {
+   "el": "Θεόκτιστο Αρκαδίας",
+   "en": "Theoktisto"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 37.8,
+  "longitude": 22.13,
+  "theme": "aegean"
+ },
+ {
+  "id": "ithaca",
+  "name": {
+   "el": "Ιθάκη",
+   "en": "Ithaca"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 38.4,
+  "longitude": 20.67,
+  "theme": "ionian"
+ },
+ {
+  "id": "ilion",
+  "name": {
+   "el": "Ίλιον Αττικής",
+   "en": "Ilion"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.03,
+  "longitude": 23.71,
+  "theme": "aegean"
+ },
+ {
+  "id": "istiaia",
+  "name": {
+   "el": "Ιστιαία",
+   "en": "Istiaia"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.95,
+  "longitude": 23.15,
+  "theme": "aegean"
+ },
+ {
+  "id": "kalambaka",
+  "name": {
+   "el": "Καλαμπάκα",
+   "en": "Kalambaka"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.71,
+  "longitude": 21.63,
+  "theme": "byzantine"
+ },
+ {
+  "id": "kalymnos",
+  "name": {
+   "el": "Κάλυμνος",
+   "en": "Kalymnos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.0,
+  "longitude": 26.99,
+  "theme": "aegean"
+ },
+ {
+  "id": "kamatero",
+  "name": {
+   "el": "Καματερό Αττικής",
+   "en": "Kamatero"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.06,
+  "longitude": 23.71,
+  "theme": "aegean"
+ },
+ {
+  "id": "karditsa",
+  "name": {
+   "el": "Καρδίτσα",
+   "en": "Karditsa"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.36,
+  "longitude": 21.92,
+  "theme": "aegean"
+ },
+ {
+  "id": "karpenisi",
+  "name": {
+   "el": "Καρπενήσι",
+   "en": "Karpenisi"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.92,
+  "longitude": 21.79,
+  "theme": "aegean"
+ },
+ {
+  "id": "kastelorizo-airport",
+  "name": {
+   "el": "Καστελόριζο",
+   "en": "Kastelorizo Airport"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 36.14,
+  "longitude": 29.58,
+  "theme": "aegean"
+ },
+ {
+  "id": "kea",
+  "name": {
+   "el": "Κέα",
+   "en": "Kea"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.6,
+  "longitude": 24.33,
+  "theme": "aegean"
+ },
+ {
+  "id": "keratea",
+  "name": {
+   "el": "Κερατέα",
+   "en": "Keratea"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.81,
+  "longitude": 23.98,
+  "theme": "aegean"
+ },
+ {
+  "id": "kiato",
+  "name": {
+   "el": "Κιάτο",
+   "en": "Kiato"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.01,
+  "longitude": 22.75,
+  "theme": "aegean"
+ },
+ {
+  "id": "kilkis",
+  "name": {
+   "el": "Κιλκίς",
+   "en": "Kilkis"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.78,
+  "longitude": 23.02,
+  "theme": "byzantine"
+ },
+ {
+  "id": "kimolos",
+  "name": {
+   "el": "Κίμωλος",
+   "en": "Kimolos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 36.81,
+  "longitude": 24.56,
+  "theme": "aegean"
+ },
+ {
+  "id": "kissamos",
+  "name": {
+   "el": "Κίσαμος Χανίων",
+   "en": "Kissamos"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 35.49,
+  "longitude": 23.66,
+  "theme": "aegean"
+ },
+ {
+  "id": "kolindros",
+  "name": {
+   "el": "Κολινδρός",
+   "en": "Kolindros"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.48,
+  "longitude": 22.48,
+  "theme": "byzantine"
+ },
+ {
+  "id": "korydallos",
+  "name": {
+   "el": "Κορυδαλλός",
+   "en": "Korydallos"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.98,
+  "longitude": 23.65,
+  "theme": "aegean"
+ },
+ {
+  "id": "kranidi",
+  "name": {
+   "el": "Κρανίδι",
+   "en": "Kranidi"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.38,
+  "longitude": 23.16,
+  "theme": "aegean"
+ },
+ {
+  "id": "kythira",
+  "name": {
+   "el": "Κύθηρα",
+   "en": "Kythira"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 36.26,
+  "longitude": 23.0,
+  "theme": "aegean"
+ },
+ {
+  "id": "kos",
+  "name": {
+   "el": "Κως",
+   "en": "Kos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 36.79,
+  "longitude": 27.08,
+  "theme": "aegean"
+ },
+ {
+  "id": "langadas",
+  "name": {
+   "el": "Λαγκαδάς",
+   "en": "Langadas"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.75,
+  "longitude": 23.07,
+  "theme": "byzantine"
+ },
+ {
+  "id": "lavrio",
+  "name": {
+   "el": "Λαύριο",
+   "en": "Lavrio"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.71,
+  "longitude": 24.05,
+  "theme": "aegean"
+ },
+ {
+  "id": "leros",
+  "name": {
+   "el": "Λέρος",
+   "en": "Léros"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.99,
+  "longitude": 23.54,
+  "theme": "aegean"
+ },
+ {
+  "id": "lefkada",
+  "name": {
+   "el": "Λευκάδα",
+   "en": "Lefkada"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 38.71,
+  "longitude": 20.64,
+  "theme": "ionian"
+ },
+ {
+  "id": "kerkyra",
+  "name": {
+   "el": "Λευκίμμη Κέρκυρα",
+   "en": "Kerkyra"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.47,
+  "longitude": 19.91,
+  "theme": "ionian"
+ },
+ {
+  "id": "lixouri",
+  "name": {
+   "el": "Ληξούρι",
+   "en": "Lixouri"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.2,
+  "longitude": 20.44,
+  "theme": "ionian"
+ },
+ {
+  "id": "livadia",
+  "name": {
+   "el": "Λιβαδειά",
+   "en": "Livadia"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.44,
+  "longitude": 22.88,
+  "theme": "aegean"
+ },
+ {
+  "id": "litochoro",
+  "name": {
+   "el": "Λιτόχωρο",
+   "en": "Litochoro"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.1,
+  "longitude": 22.5,
+  "theme": "byzantine"
+ },
+ {
+  "id": "megalopoli",
+  "name": {
+   "el": "Μεγαλόπολη Αρκαδίας",
+   "en": "Megalopoli"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.4,
+  "longitude": 22.14,
+  "theme": "aegean"
+ },
+ {
+  "id": "melissia",
+  "name": {
+   "el": "Μελίσσια Αττικής",
+   "en": "Melissia"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.05,
+  "longitude": 23.84,
+  "theme": "aegean"
+ },
+ {
+  "id": "monemvasia",
+  "name": {
+   "el": "Μονεμβασία",
+   "en": "Monemvasia"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 36.69,
+  "longitude": 23.06,
+  "theme": "aegean"
+ },
+ {
+  "id": "mykonos",
+  "name": {
+   "el": "Μύκονος",
+   "en": "Mykonos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.45,
+  "longitude": 25.39,
+  "theme": "aegean"
+ },
+ {
+  "id": "mystras",
+  "name": {
+   "el": "Μυστράς",
+   "en": "Mystras"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 39.57,
+  "longitude": 21.11,
+  "theme": "ionian"
+ },
+ {
+  "id": "mytilene",
+  "name": {
+   "el": "Μυτιλήνη",
+   "en": "Mytilene"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.1,
+  "longitude": 26.55,
+  "theme": "aegean"
+ },
+ {
+  "id": "naoussa",
+  "name": {
+   "el": "Νάουσα Ημαθίας",
+   "en": "Naoussa"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.63,
+  "longitude": 22.07,
+  "theme": "byzantine"
+ },
+ {
+  "id": "nafpaktos",
+  "name": {
+   "el": "Ναύπακτος",
+   "en": "Nafpaktos"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.39,
+  "longitude": 21.83,
+  "theme": "aegean"
+ },
+ {
+  "id": "nea-alikarnassos",
+  "name": {
+   "el": "Νέα Αλικαρνασσός Κρήτης",
+   "en": "Nea Alikarnassos"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 35.34,
+  "longitude": 25.16,
+  "theme": "aegean"
+ },
+ {
+  "id": "nea-smyrni",
+  "name": {
+   "el": "Νέα Σμύρνη",
+   "en": "Nea Smyrni"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.94,
+  "longitude": 23.71,
+  "theme": "aegean"
+ },
+ {
+  "id": "nea-trapezouda",
+  "name": {
+   "el": "Νέα Τραπεζούντα Πιερίας",
+   "en": "Nea Trapezouda"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 40.33,
+  "longitude": 22.52,
+  "theme": "byzantine"
+ },
+ {
+  "id": "neapoli",
+  "name": {
+   "el": "Νεάπολη Βοΐου Κοζάνης",
+   "en": "Neapoli"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.31,
+  "longitude": 21.39,
+  "theme": "byzantine"
+ },
+ {
+  "id": "neapoli-gr",
+  "name": {
+   "el": "Νεάπολη Ηλείας",
+   "en": "Neapoli"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 38.02,
+  "longitude": 21.42,
+  "theme": "aegean"
+ },
+ {
+  "id": "neapoli-gr-gr",
+  "name": {
+   "el": "Νεάπολη Μονεμβασιάς",
+   "en": "Neapoli"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 36.51,
+  "longitude": 23.06,
+  "theme": "aegean"
+ },
+ {
+  "id": "nemea",
+  "name": {
+   "el": "Νεμέα",
+   "en": "Nemea"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.82,
+  "longitude": 22.66,
+  "theme": "aegean"
+ },
+ {
+  "id": "nisyros",
+  "name": {
+   "el": "Νίσυρος",
+   "en": "Nisyros"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 36.59,
+  "longitude": 27.17,
+  "theme": "aegean"
+ },
+ {
+  "id": "xylokastro",
+  "name": {
+   "el": "Ξυλόκαστρο",
+   "en": "Xylokastro"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.08,
+  "longitude": 22.63,
+  "theme": "aegean"
+ },
+ {
+  "id": "oinousses",
+  "name": {
+   "el": "Οινούσσες",
+   "en": "Oinousses"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 38.52,
+  "longitude": 26.23,
+  "theme": "aegean"
+ },
+ {
+  "id": "orestiada",
+  "name": {
+   "el": "Ορεστιάδα",
+   "en": "Orestiada"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 41.5,
+  "longitude": 26.53,
+  "theme": "byzantine"
+ },
+ {
+  "id": "ossa",
+  "name": {
+   "el": "Όσσα Θεσσαλονίκης",
+   "en": "Ossa"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 40.84,
+  "longitude": 23.2,
+  "theme": "byzantine"
+ },
+ {
+  "id": "paramythia",
+  "name": {
+   "el": "Παραμυθιά Θεσπρωτίας",
+   "en": "Paramythia"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.47,
+  "longitude": 20.51,
+  "theme": "ionian"
+ },
+ {
+  "id": "parga",
+  "name": {
+   "el": "Πάργα",
+   "en": "Parga"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.29,
+  "longitude": 20.4,
+  "theme": "ionian"
+ },
+ {
+  "id": "peristeri",
+  "name": {
+   "el": "Περιστέρι Αττικής",
+   "en": "Peristeri"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.01,
+  "longitude": 23.7,
+  "theme": "aegean"
+ },
+ {
+  "id": "petroupoli",
+  "name": {
+   "el": "Πετρούπολη",
+   "en": "Petroupoli"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.04,
+  "longitude": 23.68,
+  "theme": "aegean"
+ },
+ {
+  "id": "pikermi",
+  "name": {
+   "el": "Πικέρμι",
+   "en": "Pikermi"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 38.0,
+  "longitude": 23.94,
+  "theme": "aegean"
+ },
+ {
+  "id": "polygyros",
+  "name": {
+   "el": "Πολύγυρος",
+   "en": "Polygyros"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.38,
+  "longitude": 23.44,
+  "theme": "byzantine"
+ },
+ {
+  "id": "ptolemaida",
+  "name": {
+   "el": "Πτολεμαΐδα",
+   "en": "Ptolemaida"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 41.03,
+  "longitude": 25.7,
+  "theme": "byzantine"
+ },
+ {
+  "id": "pylos",
+  "name": {
+   "el": "Πύλος",
+   "en": "Pylos"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 36.91,
+  "longitude": 21.7,
+  "theme": "aegean"
+ },
+ {
+  "id": "pyrgos-general-hospital",
+  "name": {
+   "el": "Πύργος Ηλείας",
+   "en": "Pyrgos General Hospital"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.68,
+  "longitude": 21.42,
+  "theme": "aegean"
+ },
+ {
+  "id": "rio",
+  "name": {
+   "el": "Ρίο Αχαΐας",
+   "en": "Rio"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 38.3,
+  "longitude": 21.78,
+  "theme": "aegean"
+ },
+ {
+  "id": "roupaki",
+  "name": {
+   "el": "Ρουπάκι Ηλείας",
+   "en": "Roupaki"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 37.86,
+  "longitude": 21.32,
+  "theme": "aegean"
+ },
+ {
+  "id": "salamis-gr",
+  "name": {
+   "el": "Σαλαμίνα",
+   "en": "Salamis"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.94,
+  "longitude": 23.51,
+  "theme": "aegean"
+ },
+ {
+  "id": "servia",
+  "name": {
+   "el": "Σέρβια Κοζάνης",
+   "en": "Servia"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.18,
+  "longitude": 22.0,
+  "theme": "byzantine"
+ },
+ {
+  "id": "sitia-gr",
+  "name": {
+   "el": "Σητεία Κρήτης",
+   "en": "Sitia"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 35.21,
+  "longitude": 26.1,
+  "theme": "aegean"
+ },
+ {
+  "id": "siatista",
+  "name": {
+   "el": "Σιάτιστα",
+   "en": "Siatista"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.26,
+  "longitude": 21.55,
+  "theme": "byzantine"
+ },
+ {
+  "id": "sikinos",
+  "name": {
+   "el": "Σίκινος",
+   "en": "Sikinos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 36.68,
+  "longitude": 25.12,
+  "theme": "aegean"
+ },
+ {
+  "id": "skiathos",
+  "name": {
+   "el": "Σκιάθος",
+   "en": "Skiathos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 39.17,
+  "longitude": 23.46,
+  "theme": "aegean"
+ },
+ {
+  "id": "skopelos",
+  "name": {
+   "el": "Σκόπελος",
+   "en": "Skopelos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 39.14,
+  "longitude": 23.68,
+  "theme": "aegean"
+ },
+ {
+  "id": "skydra",
+  "name": {
+   "el": "Σκύδρα",
+   "en": "Skydra"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.77,
+  "longitude": 22.16,
+  "theme": "byzantine"
+ },
+ {
+  "id": "soufli",
+  "name": {
+   "el": "Σουφλί",
+   "en": "Soufli"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 41.19,
+  "longitude": 26.3,
+  "theme": "byzantine"
+ },
+ {
+  "id": "tilos",
+  "name": {
+   "el": "Τήλος",
+   "en": "Tilos"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 36.43,
+  "longitude": 27.32,
+  "theme": "aegean"
+ },
+ {
+  "id": "tripoli",
+  "name": {
+   "el": "Τρίπολη",
+   "en": "Tripoli"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.51,
+  "longitude": 22.37,
+  "theme": "aegean"
+ },
+ {
+  "id": "tyrnavos-municipality",
+  "name": {
+   "el": "Τύρναβος",
+   "en": "Tyrnavos Municipality"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 39.74,
+  "longitude": 22.29,
+  "theme": "byzantine"
+ },
+ {
+  "id": "hydra",
+  "name": {
+   "el": "Ύδρα",
+   "en": "Hydra"
+  },
+  "country": "GR",
+  "kind": "island",
+  "latitude": 37.33,
+  "longitude": 23.47,
+  "theme": "aegean"
+ },
+ {
+  "id": "filiatra",
+  "name": {
+   "el": "Φιλιατρά",
+   "en": "Filiatra"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 37.16,
+  "longitude": 21.59,
+  "theme": "aegean"
+ },
+ {
+  "id": "chanakia",
+  "name": {
+   "el": "Χανάκια Ηλείας",
+   "en": "Chanakia"
+  },
+  "country": "GR",
+  "kind": "village",
+  "latitude": 37.73,
+  "longitude": 21.37,
+  "theme": "aegean"
+ },
+ {
+  "id": "chrysoupoli",
+  "name": {
+   "el": "Χρυσούπολη",
+   "en": "Chrysoupoli"
+  },
+  "country": "GR",
+  "kind": "city",
+  "latitude": 40.98,
+  "longitude": 24.7,
+  "theme": "byzantine"
+ }
+]

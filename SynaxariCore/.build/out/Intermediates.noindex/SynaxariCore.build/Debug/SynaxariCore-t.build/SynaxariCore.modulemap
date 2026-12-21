@@ -1,0 +1,4 @@
+module SynaxariCore {
+header "SynaxariCore-Swift.h"
+export *
+}

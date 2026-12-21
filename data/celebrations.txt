@@ -1,7 +1,7 @@
 # id | kind | country | place | date | Greek | English | saint | source | public holiday
 new-year|religious|GR,CY|-|1-1|Πρωτοχρονιά, Αγίου Βασιλείου|New Year's Day, Saint Basil|basil|holidays|y
-theophany|religious|GR,CY|-|1-6|Άγια Θεοφάνια|Holy Theophany|-|holidays|y
-hierarchs-day|school|GR,CY|-|1-30|Τριών Ιεραρχών, γιορτή των γραμμάτων|Three Hierarchs, day of learning|three-hierarchs|holidays|n
+theophany|religious|GR,CY|-|1-6|Άγια Θεοφάνια και Μεγάλος Αγιασμός των υδάτων σε κάθε πόλη, λιμάνι και χωριό|Holy Theophany and the Great Blessing of the Waters in every town, harbour and village|-|holidays|y
+hierarchs-day|school|GR,CY|-|1-30|Τριών Ιεραρχών, γιορτή των γραμμάτων|Three Hierarchs, day of learning|three-hierarchs|https://www.saint.gr/3569/saint.aspx|n
 clean-monday|religious|GR,CY|-|P-48|Καθαρά Δευτέρα|Clean Monday|-|holidays|y
 gr-independence|national|GR|-|3-25|Ευαγγελισμός και Εθνική Εορτή|Annunciation and Independence Day|theotokos|holidays|y
 cy-march25|national|CY|-|3-25|Ευαγγελισμός και Ελληνική Εθνική Εορτή|Annunciation and Greek Independence Day|theotokos|holidays-cy|y
@@ -14,112 +14,215 @@ dormition|religious|GR,CY|-|8-15|Κοίμηση της Θεοτόκου|Dormitio
 cy-independence|national|CY|-|10-1|Ημέρα Ανεξαρτησίας της Κύπρου|Cyprus Independence Day|-|holidays-cy|y
 ohi|national|GR,CY|-|10-28|Ημέρα του Όχι|Ohi Day|-|holidays|y
 christmas|religious|GR,CY|-|12-25|Χριστούγεννα|Christmas|-|holidays|y
-athens-patron|patron|GR|athens|10-3|Πολιούχος Αθηνών|Patron saint of Athens|dionysius-areopagite|el-patrons|n
-athens-liberation|liberation|GR|athens|10-12|Απελευθέρωση της Αθήνας (1944)|Liberation of Athens (1944)|-|https://en.wikipedia.org/wiki/Axis_occupation_of_Greece|n
-piraeus-patron|patron|GR|piraeus|12-12|Πολιούχος Πειραιά|Patron saint of Piraeus|spyridon|el-patrons|y
-thessaloniki-patron|patron|GR|thessaloniki|10-26|Πολιούχος και απελευθέρωση της Θεσσαλονίκης (1912)|Patron saint and liberation of Thessaloniki (1912)|demetrios|el-patrons|y
-patras-patron|patron|GR|patras|11-30|Πολιούχος Πάτρας|Patron saint of Patras|andrew|el-patrons|y
-corinth-patron|patron|GR|corinth|6-29|Πολιούχος Κορίνθου|Patron saint of Corinth|peter-paul|local-holidays|y
-heraklion-patron|patron|GR|heraklion|11-11|Πολιούχος Ηρακλείου|Patron saint of Heraklion|minas|el-patrons|y
-chania-patron|patron|GR|chania|11-21|Εισόδια της Θεοτόκου, πολιούχος Χανίων|Entrance of the Theotokos, patron of Chania|theotokos|local-holidays|y
-rethymno-patron|patron|GR|rethymno|12-4|Πολιούχος Ρεθύμνου|Patron saint of Rethymno|barbara|el-patrons|y
-rethymno-arkadi|memorial|GR|rethymno|11-8|Ολοκαύτωμα της Μονής Αρκαδίου (1866)|Holocaust of Arkadi Monastery (1866)|-|local-holidays|y
-crete-union|liberation|GR|crete|12-1|Ένωση της Κρήτης με την Ελλάδα (1913)|Union of Crete with Greece (1913)|-|https://en.wikipedia.org/wiki/Cretan_State|n
-sitia-patron|patron|GR|sitia|11-25|Πολιούχος Σητείας|Patron saint of Sitia|catherine|el-patrons|y
-larissa-patron|patron|GR|larissa|5-15|Πολιούχος Λάρισας|Patron saint of Larissa|achillios|el-patrons|y
-volos-patron|patron|GR|volos|12-6|Πολιούχος Βόλου|Patron saint of Volos|nicholas|el-patrons|y
-trikala-patron|patron|GR|trikala|9-15|Πολιούχος Τρικάλων|Patron saint of Trikala|bessarion|local-holidays|y
-lamia-patron|patron|GR|lamia|10-18|Πολιούχος Λαμίας|Patron saint of Lamia|luke|local-holidays|y
-ioannina-patron|patron|GR|ioannina|1-17|Πολιούχος Ιωαννίνων|Patron saint of Ioannina|george-ioannina|local-holidays|y
-ioannina-liberation|liberation|GR|ioannina|2-21|Απελευθέρωση των Ιωαννίνων (1913)|Liberation of Ioannina (1913)|-|local-holidays|y
-arta-patron|patron|GR|arta|3-11|Πολιούχος Άρτας|Patron saint of Arta|theodora-arta|local-holidays|y
-preveza-patron|patron|GR|preveza|2-10|Πολιούχος Πρέβεζας|Patron saint of Preveza|haralambos|local-holidays|y
-messolonghi-patron|patron|GR|messolonghi|12-12|Πολιούχος Μεσολογγίου|Patron saint of Messolonghi|spyridon|el-patrons|y
-messolonghi-exodus|memorial|GR|messolonghi|P-7|Έξοδος του Μεσολογγίου (1826), Κυριακή των Βαΐων|Exodus of Messolonghi (1826), Palm Sunday|-|https://en.wikipedia.org/wiki/Third_siege_of_Missolonghi|n
-pyrgos-patron|patron|GR|pyrgos|2-10|Πολιούχος Πύργου|Patron saint of Pyrgos|haralambos|local-holidays|y
-kalamata-patron|patron|GR|kalamata|2-2|Υπαπαντή, πολιούχος Καλαμάτας|Presentation of Christ, patron feast of Kalamata|-|el-patrons|y
-kalamata-liberation|liberation|GR|kalamata|3-23|Απελευθέρωση της Καλαμάτας (1821)|Liberation of Kalamata (1821)|-|https://en.wikipedia.org/wiki/Kalamata|n
-nafplio-patron|patron|GR|nafplio|2-1|Άγιος Αναστάσιος, πολιούχος Ναυπλίου|Saint Anastasios, patron of Nafplio|-|el-patrons|y
-nafplio-liberation|liberation|GR|nafplio|11-30|Άλωση του Παλαμηδίου (1822)|Capture of Palamidi fortress (1822)|-|local-holidays|y
-sparta-patron|patron|GR|sparta|11-26|Όσιος Νίκων, πολιούχος Σπάρτης|Saint Nikon, patron of Sparta|-|local-holidays|y
-thebes-patron|patron|GR|thebes|4-29|Άγιος Ιωάννης ο Καλοκτένης, πολιούχος Θήβας|Saint John Kaloktenis, patron of Thebes|-|local-holidays|y
-chalkida-patron|patron|GR|chalkida|7-26|Πολιούχος Χαλκίδας|Patron saint of Chalkida|paraskevi|local-holidays|y
-prokopi-feast|patron|GR|prokopi|5-27|Πανήγυρις στο Προκόπι|Pilgrimage feast at Prokopi|john-russian|https://en.wikipedia.org/wiki/John_the_Russian|n
-kavala-patron|patron|GR|kavala|6-29|Πολιούχος Καβάλας|Patron saint of Kavala|peter-paul|local-holidays|y
-drama-patron|patron|GR|drama|12-4|Πολιούχος Δράμας|Patron saint of Drama|barbara|el-patrons|y
-drama-liberation|liberation|GR|drama|7-1|Απελευθέρωση της Δράμας (1913)|Liberation of Drama (1913)|-|local-holidays|y
-serres-patron|patron|GR|serres|6-21|Άγιος Νικήτας, πολιούχος Σερρών|Saint Nikitas, patron of Serres|-|local-holidays|y
-serres-liberation|liberation|GR|serres|6-29|Απελευθέρωση των Σερρών (1913)|Liberation of Serres (1913)|-|local-holidays|y
-xanthi-patron|patron|GR|xanthi|6-24|Πολιούχος Ξάνθης|Patron saint of Xanthi|john-baptist|local-holidays|y
-xanthi-liberation|liberation|GR|xanthi|10-4|Απελευθέρωση της Ξάνθης (1919)|Liberation of Xanthi (1919)|-|local-holidays|y
-komotini-patron|patron|GR|komotini|7-26|Πολιούχος Κομοτηνής|Patron saint of Komotini|paraskevi|local-holidays|y
-komotini-liberation|liberation|GR|komotini|5-14|Απελευθέρωση της Κομοτηνής (1920)|Liberation of Komotini (1920)|-|local-holidays|y
-alexandroupoli-patron|patron|GR|alexandroupoli|12-6|Πολιούχος Αλεξανδρούπολης|Patron saint of Alexandroupoli|nicholas|el-patrons|y
-alexandroupoli-liberation|liberation|GR|alexandroupoli|5-14|Απελευθέρωση της Αλεξανδρούπολης (1920)|Liberation of Alexandroupoli (1920)|-|local-holidays|y
-veria-patron|patron|GR|veria|1-17|Όσιος Αντώνιος ο Νέος, πολιούχος Βέροιας|Saint Anthony the New, patron of Veria|-|el-patrons|y
-veria-liberation|liberation|GR|veria|10-16|Απελευθέρωση της Βέροιας (1912)|Liberation of Veria (1912)|-|local-holidays|y
-katerini-patron|patron|GR|katerini|11-25|Πολιούχος Κατερίνης|Patron saint of Katerini|catherine|el-patrons|y
-katerini-liberation|liberation|GR|katerini|10-16|Απελευθέρωση της Κατερίνης (1912)|Liberation of Katerini (1912)|-|local-holidays|y
-kozani-patron|patron|GR|kozani|12-6|Πολιούχος Κοζάνης|Patron saint of Kozani|nicholas|el-patrons|y
-kozani-liberation|liberation|GR|kozani|10-11|Απελευθέρωση της Κοζάνης (1912)|Liberation of Kozani (1912)|-|local-holidays|y
-kastoria-patron|patron|GR|kastoria|11-11|Πολιούχος Καστοριάς|Patron saint of Kastoria|minas|el-patrons|y
-florina-liberation|liberation|GR|florina|11-8|Απελευθέρωση της Φλώρινας (1912)|Liberation of Florina (1912)|-|local-holidays|y
-aegina-nektarios|patron|GR|aegina|11-9|Πανήγυρις του Αγίου Νεκταρίου|Feast of Saint Nektarios on Aegina|nektarios|https://en.wikipedia.org/wiki/Nectarios_of_Aegina|n
-paros-patron|patron|GR|paros|11-9|Πολιούχος Πάρου|Patron saint of Paros|theoktisti|local-holidays|y
-paros-dormition|patron|GR|paros|8-15|Πανήγυρις της Εκατονταπυλιανής|Feast of the Ekatontapyliani on Paros|theotokos|https://en.wikipedia.org/wiki/Dormition_of_the_Mother_of_God|n
-paros-arsenios|patron|GR|paros|8-18|Πανήγυρις του Οσίου Αρσενίου|Feast of Saint Arsenios on Paros|arsenios-paros|https://www.oca.org/saints/lives/2006/08/18/102338-venerable-arsenius-of-paros|n
-naxos-nikodemos|patron|GR|naxos|7-14|Πανήγυρις του Αγίου Νικοδήμου στη Νάξο|Feast of Saint Nikodemos on Naxos|nikodemos|https://en.wikipedia.org/wiki/Nicodemus_the_Hagiorite|n
-syros-patron|patron|GR|syros|12-6|Πολιούχος Ερμούπολης|Patron saint of Ermoupoli, Syros|nicholas|el-patrons|y
-tinos-finding|patron|GR|tinos|1-30|Εύρεση της εικόνας της Παναγίας της Τήνου|Finding of the icon of Panagia of Tinos|theotokos|local-holidays|y
-tinos-dormition|patron|GR|tinos|8-15|Προσκύνημα στην Ευαγγελίστρια της Τήνου|Pilgrimage to the Evangelistria of Tinos|theotokos|https://en.wikipedia.org/wiki/Our_Lady_of_Tinos|n
-santorini-patron|patron|GR|santorini|2-2|Υπαπαντή, πολιούχος Σαντορίνης|Presentation of Christ, patron feast of Santorini|-|local-holidays|y
-patmos-theologian|patron|GR|patmos|9-26|Πανήγυρις του Αγίου Ιωάννου του Θεολόγου|Feast of Saint John the Theologian on Patmos|john-theologian|https://en.wikipedia.org/wiki/John_the_Evangelist|n
-rhodes-patron|patron|GR|rhodes|11-14|Άγιος Κωνσταντίνος ο Υδραίος, πολιούχος Ρόδου|Saint Constantine of Hydra, patron of Rhodes|-|local-holidays|y
-dodecanese-union|liberation|GR|dodecanese|3-7|Ενσωμάτωση της Δωδεκανήσου (1948)|Union of the Dodecanese with Greece (1948)|-|https://en.wikipedia.org/wiki/Italian_Islands_of_the_Aegean|y
-lesbos-liberation|liberation|GR|lesbos|11-8|Απελευθέρωση της Λέσβου (1912)|Liberation of Lesbos (1912)|-|local-holidays|y
-lesbos-raphael|patron|GR|lesbos|P+2|Πανήγυρις στη Θερμή Λέσβου|Pilgrimage feast at Thermi, Lesbos|raphael-lesbos|https://el.wikipedia.org/wiki/Άγιοι_Ραφαήλ,_Νικόλαος_και_Ειρήνη|n
-chios-liberation|liberation|GR|chios|11-11|Απελευθέρωση της Χίου (1912)|Liberation of Chios (1912)|-|local-holidays|y
-samos-feast|patron|GR|samos|8-6|Μεταμόρφωση του Σωτήρος, γιορτή της Σάμου|Transfiguration of Christ, feast of Samos|-|local-holidays|y
-lemnos-liberation|liberation|GR|lemnos|10-8|Απελευθέρωση της Λήμνου (1912)|Liberation of Lemnos (1912)|-|local-holidays|y
-ionian-union|liberation|GR|ionian-islands|5-21|Ένωση των Επτανήσων με την Ελλάδα (1864)|Union of the Ionian Islands with Greece (1864)|-|local-holidays|y
-corfu-patron|patron|GR|corfu|12-12|Πολιούχος Κέρκυρας|Patron saint of Corfu|spyridon|el-patrons|y
-corfu-palm-sunday|patron|GR|corfu|P-7|Λιτανεία του Αγίου Σπυρίδωνα, Κυριακή των Βαΐων|Procession of Saint Spyridon, Palm Sunday|spyridon|https://en.wikipedia.org/wiki/Saint_Spyridon|n
-kefalonia-patron|patron|GR|kefalonia|10-20|Πολιούχος Κεφαλονιάς|Patron saint of Kefalonia|gerasimos|el-patrons|y
-kefalonia-august|patron|GR|kefalonia|8-16|Μνήμη του Αγίου Γερασίμου|Memorial of Saint Gerasimos|gerasimos|https://en.wikipedia.org/wiki/Gerasimus_of_Kefalonia|n
-zakynthos-patron|patron|GR|zakynthos|8-24|Πολιούχος Ζακύνθου, θερινή πανήγυρις|Patron saint of Zakynthos, summer feast|dionysios-zakynthos|local-holidays|y
-zakynthos-december|patron|GR|zakynthos|12-17|Κοίμηση του Αγίου Διονυσίου, πολιούχου Ζακύνθου|Repose of Saint Dionysios, patron of Zakynthos|dionysios-zakynthos|el-patrons|y
-athos-dormition|religious|GR|athos|8-28|Κοίμηση της Θεοτόκου με το παλαιό ημερολόγιο|Dormition of the Theotokos by the old calendar|theotokos|https://en.wikipedia.org/wiki/Dormition_of_the_Mother_of_God|n
-salamis-barnabas|patron|CY|salamis|6-11|Ιδρυτής της Εκκλησίας της Κύπρου|Founder of the Church of Cyprus|barnabas|https://en.wikipedia.org/wiki/Barnabas|n
-larnaca-lazarus|patron|CY|larnaca|P-8|Σάββατο του Λαζάρου στη Λάρνακα|Lazarus Saturday in Larnaca|lazarus|https://en.wikipedia.org/wiki/Church_of_Saint_Lazarus,_Larnaca|n
-larnaca-kataklysmos|local|CY|larnaca|P+50|Κατακλυσμός στη Λάρνακα|Kataklysmos, Festival of the Flood in Larnaca|-|holidays-cy|y
-morphou-mamas|patron|CY|morphou|9-2|Άγιος Μάμας, πολιούχος Μόρφου|Saint Mamas, patron of Morphou|mamas|https://en.wikipedia.org/wiki/Mammes_of_Caesarea|n
-paphos-neophytos|patron|CY|paphos|1-24|Πανήγυρις στην Εγκλείστρα του Αγίου Νεοφύτου|Feast at the Enkleistra of Saint Neophytos|neophytos|https://el.wikipedia.org/wiki/Νεόφυτος_Κύπρου|n
-paphos-peter-paul|patron|CY|paphos|6-29|Αποστόλων Πέτρου και Παύλου στην Πάφο|Feast of the Apostles Peter and Paul in Paphos|peter-paul|https://en.wikipedia.org/wiki/Saint_Peter|n
-trimythous-spyridon|patron|CY|trimythous|12-12|Πανήγυρις στην Τρεμετουσιά|Feast of Saint Spyridon at Tremetousia|spyridon|https://en.wikipedia.org/wiki/Saint_Spyridon|n
-istanbul-andrew|patron|TR|constantinople|11-30|Θρονική εορτή του Οικουμενικού Πατριαρχείου|Thronal feast of the Ecumenical Patriarchate|andrew|https://en.wikipedia.org/wiki/Andrew_the_Apostle|n
-sinai-catherine|patron|EG|sinai|12-8|Αγία Αικατερίνη στο Σινά, παλαιό ημερολόγιο|Saint Catherine at Sinai, old calendar|catherine|https://en.wikipedia.org/wiki/Saint_Catherine%27s_Monastery|n
-bari-nicholas|patron|IT|bari|5-9|Μετακομιδή των λειψάνων του Αγίου Νικολάου στο Μπάρι|Arrival of the relics of Saint Nicholas in Bari|nicholas|https://en.wikipedia.org/wiki/Saint_Nicholas|n
-tarpon-epiphany|religious|US|tarpon-springs|1-6|Κατάδυση του Σταυρού στο Τάρπον Σπρινγκς|Epiphany cross dive at Tarpon Springs|-|https://en.wikipedia.org/wiki/Tarpon_Springs,_Florida|n
-ge-george-autumn|patron|GE|-|11-23|Γκιοργκόμπα, Αγίου Γεωργίου στη Γεωργία|Giorgoba, Saint George's Day in Georgia|george|https://en.wikipedia.org/wiki/Public_holidays_in_Georgia_(country)|y
-bg-george|patron|BG|-|5-6|Αγίου Γεωργίου και ημέρα του βουλγαρικού στρατού|Saint George's Day and Bulgarian Army Day|george|https://en.wikipedia.org/wiki/Public_holidays_in_Bulgaria|y
-bg-cyril|patron|BG|-|5-24|Κυρίλλου και Μεθοδίου, ημέρα των γραμμάτων|Cyril and Methodius, day of letters|cyril-methodius|https://en.wikipedia.org/wiki/Public_holidays_in_Bulgaria|y
-cz-cyril|patron|CZ|-|7-5|Κυρίλλου και Μεθοδίου στην Τσεχία|Saints Cyril and Methodius Day in Czechia|cyril-methodius|https://en.wikipedia.org/wiki/Public_holidays_in_the_Czech_Republic|y
-sk-cyril|patron|SK|-|7-5|Κυρίλλου και Μεθοδίου στη Σλοβακία|Saints Cyril and Methodius Day in Slovakia|cyril-methodius|https://en.wikipedia.org/wiki/Public_holidays_in_Slovakia|y
-ro-andrew|patron|RO|-|11-30|Απόστολος Ανδρέας, προστάτης της Ρουμανίας|Saint Andrew, patron of Romania|andrew|https://en.wikipedia.org/wiki/Public_holidays_in_Romania|y
-gb-george|patron|GB|-|4-23|Αγίου Γεωργίου στην Αγγλία|Saint George's Day in England|george|https://en.wikipedia.org/wiki/Saint_George%27s_Day|n
-gb-andrew|patron|GB|-|11-30|Αγίου Ανδρέα στη Σκωτία|Saint Andrew's Day in Scotland|andrew|https://en.wikipedia.org/wiki/Saint_Andrew%27s_Day|y
-bg-national|national|BG|-|3-3|Εθνική Εορτή της Βουλγαρίας|Liberation Day of Bulgaria|-|national-days|y
-ro-national|national|RO|-|12-1|Εθνική Εορτή της Ρουμανίας|National Day of Romania|-|national-days|y
-rs-national|national|RS|-|2-15|Εθνική Εορτή της Σερβίας|Statehood Day of Serbia|-|national-days|y
-ge-national|national|GE|-|5-26|Ημέρα Ανεξαρτησίας της Γεωργίας|Independence Day of Georgia|-|national-days|y
-ua-national|national|UA|-|8-24|Ημέρα Ανεξαρτησίας της Ουκρανίας|Independence Day of Ukraine|-|national-days|y
-al-national|national|AL|-|11-28|Ημέρα Ανεξαρτησίας της Αλβανίας|Independence Day of Albania|-|national-days|y
-it-national|national|IT|-|6-2|Εθνική Εορτή της Ιταλίας|Republic Day of Italy|-|https://en.wikipedia.org/wiki/Festa_della_Repubblica|y
-fr-national|national|FR|-|7-14|Εθνική Εορτή της Γαλλίας|National Day of France|-|national-days|y
-de-national|national|DE|-|10-3|Ημέρα της Γερμανικής Ενότητας|German Unity Day|-|national-days|y
-be-national|national|BE|-|7-21|Εθνική Εορτή του Βελγίου|National Day of Belgium|-|national-days|y
-us-national|national|US|-|7-4|Ημέρα Ανεξαρτησίας των ΗΠΑ|Independence Day of the United States|-|national-days|y
-ca-national|national|CA|-|7-1|Ημέρα του Καναδά|Canada Day|-|national-days|y
-au-national|national|AU|-|1-26|Ημέρα της Αυστραλίας|Australia Day|-|national-days|y
-eg-national|national|EG|-|7-23|Εθνική Εορτή της Αιγύπτου|Revolution Day of Egypt|-|national-days|y
-za-national|national|ZA|-|4-27|Ημέρα Ελευθερίας της Νότιας Αφρικής|Freedom Day of South Africa|-|national-days|y
+athens-patron|patron|GR|athens|10-3|Πολιούχος Αθηνών|Patron saint of Athens|dionysius-areopagite|https://www.saint.gr/2579/saint.aspx|n
+athens-liberation|liberation|GR|athens|10-12|Απελευθέρωση της Αθήνας (1944)|Liberation of Athens (1944)|-|https://www.cityofathens.gr|n
+piraeus-patron|patron|GR|piraeus|12-12|Πολιούχος Πειραιά|Patron saint of Piraeus|spyridon|https://www.saint.gr/3247/saint.aspx|y
+thessaloniki-patron|patron|GR|thessaloniki|10-26|Πολιούχος και απελευθέρωση της Θεσσαλονίκης (1912)|Patron saint and liberation of Thessaloniki (1912)|demetrios|https://www.saint.gr/2649/saint.aspx|y
+patras-patron|patron|GR|patras|11-30|Πολιούχος Πάτρας|Patron saint of Patras|andrew|https://www.saint.gr/2785/saint.aspx|y
+corinth-patron|patron|GR|corinth|6-29|Πολιούχος Κορίνθου|Patron saint of Corinth|peter-paul|https://www.saint.gr/642/saint.aspx|y
+heraklion-patron|patron|GR|heraklion|11-11|Πολιούχος Ηρακλείου|Patron saint of Heraklion|minas|https://www.saint.gr/2978/saint.aspx|y
+chania-patron|patron|GR|chania|11-21|Εισόδια της Θεοτόκου, πολιούχος Χανίων|Entrance of the Theotokos, patron of Chania|theotokos|https://www.saint.gr/771/saint.aspx|y
+rethymno-patron|patron|GR|rethymno|12-4|Πολιούχος Ρεθύμνου|Patron saint of Rethymno|barbara|https://www.saint.gr/3149/saint.aspx|y
+rethymno-arkadi|memorial|GR|rethymno|11-8|Ολοκαύτωμα της Μονής Αρκαδίου (1866)|Holocaust of Arkadi Monastery (1866)|-|https://www.arkadimonastery.gr|y
+crete-union|liberation|GR|crete|12-1|Ένωση της Κρήτης με την Ελλάδα (1913)|Union of Crete with Greece (1913)|-|https://www.crete.gov.gr|n
+sitia-patron|patron|GR|sitia|11-25|Πολιούχος Σητείας|Patron saint of Sitia|catherine|https://www.saint.gr/1060/saint.aspx|y
+larissa-patron|patron|GR|larissa|5-15|Πολιούχος Λάρισας|Patron saint of Larissa|achillios|https://www.saint.gr/1593/saint.aspx|y
+volos-patron|patron|GR|volos|12-6|Πολιούχος Βόλου|Patron saint of Volos|nicholas|https://www.saint.gr/3134/saint.aspx|y
+trikala-patron|patron|GR|trikala|9-15|Πολιούχος Τρικάλων|Patron saint of Trikala|bessarion|https://www.saint.gr/2441/saint.aspx|y
+lamia-patron|patron|GR|lamia|10-18|Πολιούχος Λαμίας|Patron saint of Lamia|luke|https://www.saint.gr/2759/saint.aspx|y
+ioannina-patron|patron|GR|ioannina|1-17|Πολιούχος Ιωαννίνων|Patron saint of Ioannina|george-ioannina|https://www.saint.gr/1115/saint.aspx|y
+ioannina-liberation|liberation|GR|ioannina|2-21|Απελευθέρωση των Ιωαννίνων (1913)|Liberation of Ioannina (1913)|-|https://www.ioannina.gr|y
+arta-patron|patron|GR|arta|3-11|Πολιούχος Άρτας|Patron saint of Arta|theodora-arta|https://www.saint.gr/3816/saint.aspx|y
+preveza-patron|patron|GR|preveza|2-10|Πολιούχος Πρέβεζας|Patron saint of Preveza|haralambos|https://www.saint.gr/1212/saint.aspx|y
+messolonghi-patron|patron|GR|messolonghi|12-12|Πολιούχος Μεσολογγίου|Patron saint of Messolonghi|spyridon|https://www.saint.gr/3247/saint.aspx|y
+messolonghi-exodus|memorial|GR|messolonghi|P-7|Έξοδος του Μεσολογγίου (1826), Κυριακή των Βαΐων|Exodus of Messolonghi (1826), Palm Sunday|-|https://www.messolonghi.gov.gr|n
+pyrgos-patron|patron|GR|pyrgos|2-10|Πολιούχος Πύργου|Patron saint of Pyrgos|haralambos|https://www.saint.gr/1212/saint.aspx|y
+kalamata-patron|patron|GR|kalamata|2-2|Υπαπαντή, πολιούχος Καλαμάτας|Presentation of Christ, patron feast of Kalamata|-|https://www.saint.gr/02/02/index.aspx|y
+kalamata-liberation|liberation|GR|kalamata|3-23|Απελευθέρωση της Καλαμάτας (1821)|Liberation of Kalamata (1821)|-|https://www.kalamata.gr|n
+nafplio-patron|patron|GR|nafplio|2-1|Άγιος Αναστάσιος, πολιούχος Ναυπλίου|Saint Anastasios, patron of Nafplio|-|https://www.saint.gr/02/01/index.aspx|y
+nafplio-liberation|liberation|GR|nafplio|11-30|Άλωση του Παλαμηδίου (1822)|Capture of Palamidi fortress (1822)|-|https://www.nafplio.gr|y
+sparta-patron|patron|GR|sparta|11-26|Όσιος Νίκων, πολιούχος Σπάρτης|Saint Nikon, patron of Sparta|-|https://www.saint.gr/11/26/index.aspx|y
+thebes-patron|patron|GR|thebes|4-29|Άγιος Ιωάννης ο Καλοκτένης, πολιούχος Θήβας|Saint John Kaloktenis, patron of Thebes|-|https://www.saint.gr/04/29/index.aspx|y
+chalkida-patron|patron|GR|chalkida|7-26|Πολιούχος Χαλκίδας|Patron saint of Chalkida|paraskevi|https://www.saint.gr/2161/saint.aspx|y
+prokopi-feast|patron|GR|prokopi|5-27|Πανήγυρις στο Προκόπι|Pilgrimage feast at Prokopi|john-russian|https://www.saint.gr/1780/saint.aspx|n
+kavala-patron|patron|GR|kavala|6-29|Πολιούχος Καβάλας|Patron saint of Kavala|peter-paul|https://www.saint.gr/642/saint.aspx|y
+drama-patron|patron|GR|drama|12-4|Πολιούχος Δράμας|Patron saint of Drama|barbara|https://www.saint.gr/3149/saint.aspx|y
+drama-liberation|liberation|GR|drama|7-1|Απελευθέρωση της Δράμας (1913)|Liberation of Drama (1913)|-|https://www.dimosdramas.gr|y
+serres-liberation|liberation|GR|serres|6-29|Απελευθέρωση των Σερρών (1913)|Liberation of Serres (1913)|-|https://www.serres.gr|y
+xanthi-liberation|liberation|GR|xanthi|10-4|Απελευθέρωση της Ξάνθης (1919)|Liberation of Xanthi (1919)|-|https://www.cityofxanthi.gr|y
+komotini-patron|patron|GR|komotini|7-26|Πολιούχος Κομοτηνής|Patron saint of Komotini|paraskevi|https://www.saint.gr/2161/saint.aspx|y
+komotini-liberation|liberation|GR|komotini|5-14|Απελευθέρωση της Κομοτηνής (1920)|Liberation of Komotini (1920)|-|https://www.komotini.gr|y
+alexandroupoli-patron|patron|GR|alexandroupoli|12-6|Πολιούχος Αλεξανδρούπολης|Patron saint of Alexandroupoli|nicholas|https://www.saint.gr/3134/saint.aspx|y
+alexandroupoli-liberation|liberation|GR|alexandroupoli|5-14|Απελευθέρωση της Αλεξανδρούπολης (1920)|Liberation of Alexandroupoli (1920)|-|https://www.alexpolis.gr|y
+veria-patron|patron|GR|veria|1-17|Όσιος Αντώνιος ο Νέος, πολιούχος Βέροιας|Saint Anthony the New, patron of Veria|-|https://www.saint.gr/01/17/index.aspx|y
+veria-liberation|liberation|GR|veria|10-16|Απελευθέρωση της Βέροιας (1912)|Liberation of Veria (1912)|-|https://www.veria.gr|y
+katerini-patron|patron|GR|katerini|11-25|Πολιούχος Κατερίνης|Patron saint of Katerini|catherine|https://www.saint.gr/1060/saint.aspx|y
+katerini-liberation|liberation|GR|katerini|10-16|Απελευθέρωση της Κατερίνης (1912)|Liberation of Katerini (1912)|-|https://www.katerini.gr|y
+kozani-patron|patron|GR|kozani|12-6|Πολιούχος Κοζάνης|Patron saint of Kozani|nicholas|https://www.saint.gr/3134/saint.aspx|y
+kozani-liberation|liberation|GR|kozani|10-11|Απελευθέρωση της Κοζάνης (1912)|Liberation of Kozani (1912)|-|https://www.ertnews.gr/uncategorized/kozani-apeleftherosis/|y
+kastoria-patron|patron|GR|kastoria|11-11|Πολιούχος Καστοριάς|Patron saint of Kastoria|minas|https://www.saint.gr/2978/saint.aspx|y
+florina-liberation|liberation|GR|florina|11-8|Απελευθέρωση της Φλώρινας (1912)|Liberation of Florina (1912)|-|https://www.florina.gr|y
+aegina-nektarios|patron|GR|aegina|11-9|Πανήγυρις του Αγίου Νεκταρίου|Feast of Saint Nektarios on Aegina|nektarios|https://www.saint.gr/2960/saint.aspx|n
+paros-patron|patron|GR|paros|11-9|Πανήγυρις της Οσίας Θεοκτίστης στην Πάρο|Feast of Saint Theoktisti on Paros|theoktisti|https://www.saint.gr/2951/saint.aspx|y
+paros-dormition|patron|GR|paros|8-15|Πανήγυρις της Εκατονταπυλιανής|Feast of the Ekatontapyliani on Paros|theotokos|https://www.saint.gr/771/saint.aspx|n
+paros-arsenios|patron|GR|paros|8-18|Πανήγυρις του Οσίου Αρσενίου|Feast of Saint Arsenios on Paros|arsenios-paros|https://www.saint.gr/3572/saint.aspx|n
+naxos-nikodemos|patron|GR|naxos|7-14|Πανήγυρις του Αγίου Νικοδήμου στη Νάξο|Feast of Saint Nikodemos on Naxos|nikodemos|https://www.saint.gr/701/saint.aspx|n
+syros-patron|patron|GR|syros|12-6|Πολιούχος Ερμούπολης|Patron saint of Ermoupoli, Syros|nicholas|https://www.saint.gr/3134/saint.aspx|y
+tinos-finding|patron|GR|tinos|1-30|Εύρεση της εικόνας της Παναγίας της Τήνου|Finding of the icon of Panagia of Tinos|theotokos|https://www.saint.gr/771/saint.aspx|y
+tinos-dormition|patron|GR|tinos|8-15|Προσκύνημα στην Ευαγγελίστρια της Τήνου|Pilgrimage to the Evangelistria of Tinos|theotokos|https://www.saint.gr/771/saint.aspx|n
+santorini-patron|patron|GR|santorini|2-2|Υπαπαντή, πολιούχος Σαντορίνης|Presentation of Christ, patron feast of Santorini|-|https://www.saint.gr/02/02/index.aspx|y
+patmos-theologian|patron|GR|patmos|9-26|Πανήγυρις του Αγίου Ιωάννου του Θεολόγου|Feast of Saint John the Theologian on Patmos|john-theologian|https://www.saint.gr/2500/saint.aspx|n
+rhodes-patron|patron|GR|rhodes|11-14|Άγιος Κωνσταντίνος ο Υδραίος, πολιούχος Ρόδου|Saint Constantine of Hydra, patron of Rhodes|-|https://www.saint.gr/11/14/index.aspx|y
+dodecanese-union|liberation|GR|dodecanese|3-7|Ενσωμάτωση της Δωδεκανήσου (1948)|Union of the Dodecanese with Greece (1948)|-|https://www.pnai.gov.gr|y
+lesbos-liberation|liberation|GR|lesbos|11-8|Απελευθέρωση της Λέσβου (1912)|Liberation of Lesbos (1912)|-|https://www.mytilene.gr|y
+lesbos-raphael|patron|GR|lesbos|P+2|Πανήγυρις στη Θερμή Λέσβου|Pilgrimage feast at Thermi, Lesbos|raphael-lesbos|https://www.saint.gr/214/saint.aspx|n
+chios-liberation|liberation|GR|chios|11-11|Απελευθέρωση της Χίου (1912)|Liberation of Chios (1912)|-|https://www.chios.gov.gr|y
+samos-feast|patron|GR|samos|8-6|Μεταμόρφωση του Σωτήρος, γιορτή της Σάμου|Transfiguration of Christ, feast of Samos|-|https://www.saint.gr/08/06/index.aspx|y
+lemnos-liberation|liberation|GR|lemnos|10-8|Απελευθέρωση της Λήμνου (1912)|Liberation of Lemnos (1912)|-|https://www.limnos.gov.gr|y
+ionian-union|liberation|GR|ionian-islands|5-21|Ένωση των Επτανήσων με την Ελλάδα (1864)|Union of the Ionian Islands with Greece (1864)|-|https://www.ionianislands.gr|y
+corfu-patron|patron|GR|corfu|12-12|Πολιούχος Κέρκυρας|Patron saint of Corfu|spyridon|https://www.saint.gr/3247/saint.aspx|y
+corfu-palm-sunday|patron|GR|corfu|P-7|Λιτανεία του Αγίου Σπυρίδωνα, Κυριακή των Βαΐων|Procession of Saint Spyridon, Palm Sunday|spyridon|https://www.saint.gr/3247/saint.aspx|n
+kefalonia-patron|patron|GR|kefalonia|10-20|Πολιούχος Κεφαλονιάς|Patron saint of Kefalonia|gerasimos|https://www.saint.gr/798/saint.aspx|y
+kefalonia-august|patron|GR|kefalonia|8-16|Μνήμη του Αγίου Γερασίμου|Memorial of Saint Gerasimos|gerasimos|https://www.saint.gr/798/saint.aspx|n
+zakynthos-patron|patron|GR|zakynthos|8-24|Πολιούχος Ζακύνθου, θερινή πανήγυρις|Patron saint of Zakynthos, summer feast|dionysios-zakynthos|https://www.saint.gr/3287/saint.aspx|y
+zakynthos-december|patron|GR|zakynthos|12-17|Κοίμηση του Αγίου Διονυσίου, πολιούχου Ζακύνθου|Repose of Saint Dionysios, patron of Zakynthos|dionysios-zakynthos|https://www.saint.gr/3287/saint.aspx|y
+athos-dormition|religious|GR|athos|8-28|Κοίμηση της Θεοτόκου με το παλαιό ημερολόγιο|Dormition of the Theotokos by the old calendar|theotokos|https://www.saint.gr/771/saint.aspx|n
+salamis-barnabas|patron|CY|salamis|6-11|Ιδρυτής της Εκκλησίας της Κύπρου|Founder of the Church of Cyprus|barnabas|https://www.saint.gr/571/saint.aspx|n
+larnaca-lazarus|patron|CY|larnaca|P-8|Σάββατο του Λαζάρου στη Λάρνακα|Lazarus Saturday in Larnaca|lazarus|https://www.saint.gr/269/saint.aspx|n
+larnaca-kataklysmos|local|CY|larnaca|P+50|Κατακλυσμός στη Λάρνακα|Kataklysmos, Festival of the Flood in Larnaca|-|https://www.larnaka.org.cy|y
+morphou-mamas|patron|CY|morphou|9-2|Άγιος Μάμας, πολιούχος Μόρφου|Saint Mamas, patron of Morphou|mamas|https://www.saint.gr/927/saint.aspx|n
+paphos-neophytos|patron|CY|paphos|1-24|Πανήγυρις στην Εγκλείστρα του Αγίου Νεοφύτου|Feast at the Enkleistra of Saint Neophytos|neophytos|https://www.saint.gr/287/saint.aspx|n
+paphos-peter-paul|patron|CY|paphos|6-29|Αποστόλων Πέτρου και Παύλου στην Πάφο|Feast of the Apostles Peter and Paul in Paphos|peter-paul|https://www.saint.gr/642/saint.aspx|n
+trimythous-spyridon|patron|CY|trimythous|12-12|Πανήγυρις στην Τρεμετουσιά|Feast of Saint Spyridon at Tremetousia|spyridon|https://www.saint.gr/3247/saint.aspx|n
+istanbul-andrew|patron|TR|constantinople|11-30|Θρονική εορτή του Οικουμενικού Πατριαρχείου|Thronal feast of the Ecumenical Patriarchate|andrew|https://www.ec-patr.org|n
+sinai-catherine|patron|EG|sinai|12-8|Αγία Αικατερίνη στο Σινά, παλαιό ημερολόγιο|Saint Catherine at Sinai, old calendar|catherine|https://www.saint.gr/1060/saint.aspx|n
+ge-george-autumn|patron|GE|-|11-23|Γκιοργκόμπα, Αγίου Γεωργίου στη Γεωργία|Giorgoba, Saint George's Day in Georgia|george|https://www.saint.gr/66/saint.aspx|y
+bg-george|patron|BG|-|5-6|Αγίου Γεωργίου στη Βουλγαρία|Saint George's Day in Bulgaria|george|https://www.saint.gr/66/saint.aspx|y
+bg-cyril|patron|BG|-|5-24|Κυρίλλου και Μεθοδίου, ημέρα των γραμμάτων|Cyril and Methodius, day of letters|cyril-methodius|https://www.saint.gr/405/saint.aspx|y
+ro-andrew|patron|RO|-|11-30|Απόστολος Ανδρέας, προστάτης της Ρουμανίας|Saint Andrew, patron of Romania|andrew|https://www.saint.gr/2785/saint.aspx|y
+agioi-anargyroi-patron|patron|GR|agioi-anargyroi|7-1|Άγιοι Κοσμάς και Δαμιανός οι Ανάργυροι, πολιούχος Άγιοι Ανάργυροι Αιδηψού|Saints Cosmas and Damian the Unmercenaries, patron saint of Agioi Anargyroi|-|https://www.saint.gr/1956/saint.aspx|n
+agioi-anargyroi-gr-patron|patron|GR|agioi-anargyroi-gr|7-1|Άγιοι Κοσμάς και Δαμιανός οι Ανάργυροι, πολιούχος Άγιοι Ανάργυροι Αττικής|Saints Cosmas and Damian the Unmercenaries, patron saint of Agioi Anargyroi|-|https://www.saint.gr/1956/saint.aspx|n
+agios-dimitrios-patron|patron|GR|agios-dimitrios|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Άγιος Δημήτριος Αττικής|Saint Demetrios the Myrrh-streaming, patron saint of Agios Dimitrios|demetrios|https://www.saint.gr/2649/saint.aspx|n
+agrinio-patron|patron|GR|agrinio|5-9|Άγιος Χριστόφορος ο Μεγαλομάρτυρας, πολιούχος Αγρίνιο|Saint Christopher the Great Martyr, patron saint of Agrinio|-|https://www.saint.gr/1496/saint.aspx|n
+aegina-patron-saint-dionysios-of-z|patron|GR|aegina|12-17|Άγιος Διονύσιος ο Νέος, ο Ζακυνθινός Αρχιεπίσκοπος Αιγίνης, πολιούχος Αίγινα|Saint Dionysios of Zakynthos, patron saint of Aegina|dionysios-zakynthos|https://www.saint.gr/3287/saint.aspx|n
+aigio-patron|patron|GR|aigio|P+5|Σύναξη της Παναγίας της Τρυπητής στο Αίγιο, πολιούχος Αίγιο|Synaxis of Panagia Trypiti in Aigio, patron saint of Aigio|-|https://www.saint.gr/4104/saint.aspx|n
+etoliko-patron|patron|GR|etoliko|11-8|Σύναξις των Αρχαγγέλων Μιχαήλ και Γαβριήλ και των λοιπών Ασωμάτων και Ουράνιων Αγγελικών Ταγμάτων, πολιούχος Αιτωλικό|Synaxis of the Archangels Michael and Gabriel, patron saint of Etoliko|-|https://www.saint.gr/2494/saint.aspx|n
+akrolimni-patron|patron|GR|akrolimni|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Ακρολίμνη Πέλλας|Saint Nicholas of Myra, patron saint of Akrolimni|nicholas|https://www.saint.gr/3134/saint.aspx|n
+almyros-patron|patron|GR|almyros|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Αλμυρός|Saint Demetrios the Myrrh-streaming, patron saint of Almyros|demetrios|https://www.saint.gr/2649/saint.aspx|n
+alpochori-patron|patron|GR|alpochori|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Αλποχώρι Ηλείας|Saint Nicholas of Myra, patron saint of Alpochori|nicholas|https://www.saint.gr/3134/saint.aspx|n
+amaliada-patron|patron|GR|amaliada|1-18|Άγιοι Αθανάσιος ο Μέγας και Κύριλλος Πατριάρχες Αλεξανδρείας, πολιούχος Αμαλιάδα|Saints Athanasius the Great and Cyril of Alexandria, patron saint of Amaliada|athanasius|https://www.saint.gr/1127/saint.aspx|n
+amfilochia-patron|patron|GR|amfilochia|1-18|Άγιοι Αθανάσιος ο Μέγας και Κύριλλος Πατριάρχες Αλεξανδρείας, πολιούχος Αμφιλοχία|Saints Athanasius the Great and Cyril of Alexandria, patron saint of Amfilochia|athanasius|https://www.saint.gr/1127/saint.aspx|n
+anthotopos-patron|patron|GR|anthotopos|P+5|Ζωοδόχος Πηγή, πολιούχος Ανθότοπος Άρτας|The Life-giving Spring, patron saint of Anthotopos|-|https://www.saint.gr/1475/saint.aspx|n
+antikythera-patron|patron|GR|antikythera|8-17|Άγιος Μύρων, πολιούχος Αντικύθηρα|Saint Myron, patron saint of Antikythera|-|https://www.saint.gr/824/saint.aspx|n
+argos-patron|patron|GR|argos|5-3|Άγιος Πέτρος ο Θαυματουργός Αρχιεπίσκοπος Άργους και Ναυπλίου, πολιούχος Άργος|Saint Peter the Wonderworker of Argos, patron saint of Argos|-|https://www.saint.gr/878/saint.aspx|n
+argostoli-patron|patron|GR|argostoli|9-24|Σύναξη της Παναγίας της Δραπανιώτισσας, πολιούχος Αργοστόλι|Synaxis of Panagia Drapaniotissa, patron saint of Argostoli|-|https://www.saint.gr/4/saint.aspx|n
+argyroupoli-patron|patron|GR|argyroupoli|12-4|Αγία Βαρβάρα η Μεγαλομάρτυς, πολιούχος Αργυρούπολη|Saint Barbara the Great Martyr, patron saint of Argyroupoli|barbara|https://www.saint.gr/3149/saint.aspx|n
+astakos-patron|patron|GR|astakos|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Αστακός|Saint Nicholas of Myra, patron saint of Astakos|nicholas|https://www.saint.gr/3134/saint.aspx|n
+astypalea-patron|patron|GR|astypalea|9-4|Όσιος Άνθιμος ο νέος ασκητής από την Κεφαλονιά, πολιούχος Αστυπάλαια|Saint Anthimos of Kefalonia, patron saint of Astypalea|-|https://www.saint.gr/2349/saint.aspx|n
+aylonas-patron|patron|GR|aylonas|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Αυλώνας Αττικής|Saint Demetrios the Myrrh-streaming, patron saint of Aylonas|demetrios|https://www.saint.gr/2649/saint.aspx|n
+acharnes-patron|patron|GR|acharnes|7-7|Άγιος Βλάσιος ο ιερομάρτυρας εξ Ακαρνανίας και οι συν αυτώ, πολιούχος Αχαρνές Αττικής|Saint Blaise of Akarnania and his companions, patron saint of Acharnes|-|https://www.saint.gr/3641/saint.aspx|n
+vasiliko-patron|patron|GR|vasiliko|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Βασιλικό Αχαΐας|Saint George the Trophy-bearer, patron saint of Vasiliko|george|https://www.saint.gr/66/saint.aspx|n
+vevi-patron|patron|GR|vevi|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Βεύη Φλώρινας|Saint George the Trophy-bearer, patron saint of Vevi|george|https://www.saint.gr/66/saint.aspx|n
+vonitsa-patron|patron|GR|vonitsa|12-12|Άγιος Σπυρίδων ο Θαυματουργός, επίσκοπος Τριμυθούντος Κύπρου, πολιούχος Βόνιτσα|Saint Spyridon of Trimythous, patron saint of Vonitsa|spyridon|https://www.saint.gr/3247/saint.aspx|n
+vrastama-patron|patron|GR|vrastama|3-25|Ευαγγελισμός της Υπεραγίας Θεοτόκου, πολιούχος Βράσταμα Χαλκιδικής|Annunciation of the Theotokos, patron saint of Vrastama|-|https://www.saint.gr/93/saint.aspx|n
+galaxeidi-patron|patron|GR|galaxeidi|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Γαλαξείδι|Saint Nicholas of Myra, patron saint of Galaxeidi|nicholas|https://www.saint.gr/3134/saint.aspx|n
+galatsi-patron|patron|GR|galatsi|5-13|Αγία Γλυκερία, πολιούχος Γαλάτσι Αττικής|Saint Glykeria, patron saint of Galatsi|-|https://www.saint.gr/1573/saint.aspx|n
+gastouni-patron|patron|GR|gastouni|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Γαστούνη|Saint Nicholas of Myra, patron saint of Gastouni|nicholas|https://www.saint.gr/3134/saint.aspx|n
+gerakarou-patron|patron|GR|gerakarou|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Γερακαρού Θεσσαλονίκης|Saint George the Trophy-bearer, patron saint of Gerakarou|george|https://www.saint.gr/66/saint.aspx|n
+goumenissa-patron|patron|GR|goumenissa|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Γουμένισσα Κιλκίς|Saint George the Trophy-bearer, patron saint of Goumenissa|george|https://www.saint.gr/66/saint.aspx|n
+delphi-patron|patron|GR|delphi|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Δελφοί|Saint Nicholas of Myra, patron saint of Delphi|nicholas|https://www.saint.gr/3134/saint.aspx|n
+didymoteicho-patron|patron|GR|didymoteicho|1-18|Άγιοι Αθανάσιος ο Μέγας και Κύριλλος Πατριάρχες Αλεξανδρείας, πολιούχος Διδυμότειχο|Saints Athanasius the Great and Cyril of Alexandria, patron saint of Didymoteicho|athanasius|https://www.saint.gr/1127/saint.aspx|n
+elassona-municipality-patron|patron|GR|elassona-municipality|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Ελασσόνα|Saint Demetrios the Myrrh-streaming, patron saint of Elassona Municipality|demetrios|https://www.saint.gr/2649/saint.aspx|n
+elafonisos-patron|patron|GR|elafonisos|12-12|Άγιος Σπυρίδων ο Θαυματουργός, επίσκοπος Τριμυθούντος Κύπρου, πολιούχος Ελαφόνησος|Saint Spyridon of Trimythous, patron saint of Elafonisos|spyridon|https://www.saint.gr/3247/saint.aspx|n
+eratyra-patron|patron|GR|eratyra|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Εράτυρα Κοζάνης|Saint George the Trophy-bearer, patron saint of Eratyra|george|https://www.saint.gr/66/saint.aspx|n
+zografou-patron|patron|GR|zografou|5-14|Άγιος Θεράπων επίσκοπος Κύπρου, πολιούχος Ζωγράφου|Saint Therapon of Cyprus, patron saint of Zografou|-|https://www.saint.gr/4018/saint.aspx|n
+ilioupoli-patron|patron|GR|ilioupoli|7-17|Αγία Μαρίνα, πολιούχος Ηλιούπολη|Saint Marina, patron saint of Ilioupoli|marina|https://www.saint.gr/722/saint.aspx|n
+iraklio-attikis-patron|patron|GR|iraklio-attikis|5-18|Άγιοι Πέτρος, Διονύσιος, Ανδρέας, Παύλος, Χριστίνα, Ηράκλειος, Παυλίνος και Βενέδιμος οι Μάρτυρες, πολιούχος Ηράκλειο Αττικής|Saints Peter, Dionysius, Andrew, Paul, Christina and their companions, patron saint of Iraklio Attikis|-|https://www.saint.gr/515/saint.aspx|n
+candiashop-fashion-boutique-patron|patron|GR|candiashop-fashion-boutique|11-11|Άγιος Μηνάς «ὁ ἐν τῷ Κοτυαείῳ» ο Μεγαλομάρτυρας, πολιούχος Ηράκλειο Κρήτης|Saint Menas the Great Martyr, patron saint of Candiashop Fashion Boutique|minas|https://www.saint.gr/2978/saint.aspx|n
+theoktisto-patron|patron|GR|theoktisto|P-43|Ανάμνηση Θαύματος κολλύβων Αγίου Θεοδώρου του Τήρωνος, πολιούχος Θεόκτιστο Αρκαδίας|Miracle of the kollyva of Saint Theodore the Recruit, patron saint of Theoktisto|-|https://www.saint.gr/2379/saint.aspx|n
+ithaca-patron|patron|GR|ithaca|9-8|Σύναξη της Παναγίας της Καθαριώτισσας στην Ιθάκη, πολιούχος Ιθάκη|Synaxis of Panagia Kathariotissa in Ithaca, patron saint of Ithaca|-|https://www.saint.gr/4103/saint.aspx|n
+ilion-patron|patron|GR|ilion|3-25|Ευαγγελισμός της Υπεραγίας Θεοτόκου, πολιούχος Ίλιον Αττικής|Annunciation of the Theotokos, patron saint of Ilion|-|https://www.saint.gr/93/saint.aspx|n
+istiaia-patron|patron|GR|istiaia|1-18|Άγιοι Αθανάσιος ο Μέγας και Κύριλλος Πατριάρχες Αλεξανδρείας, πολιούχος Ιστιαία|Saints Athanasius the Great and Cyril of Alexandria, patron saint of Istiaia|athanasius|https://www.saint.gr/1127/saint.aspx|n
+kalambaka-patron|patron|GR|kalambaka|9-15|Άγιος Βησσαρίων Αρχιεπίσκοπος Λαρίσης, πολιούχος Καλαμπάκα|Saint Bessarion of Larissa, patron saint of Kalambaka|bessarion|https://www.saint.gr/2441/saint.aspx|n
+kalymnos-patron|patron|GR|kalymnos|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Κάλυμνος|Saint Nicholas of Myra, patron saint of Kalymnos|nicholas|https://www.saint.gr/3134/saint.aspx|n
+kamatero-patron|patron|GR|kamatero|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Καματερό Αττικής|Saint George the Trophy-bearer, patron saint of Kamatero|george|https://www.saint.gr/66/saint.aspx|n
+karditsa-patron|patron|GR|karditsa|12-4|Άγιος Σεραφείμ ο Νέος Ιερομάρτυρας, πολιούχος Καρδίτσα|Saint Seraphim the New Hieromartyr, patron saint of Karditsa|-|https://www.saint.gr/3143/saint.aspx|n
+karpenisi-patron|patron|GR|karpenisi|9-23|Άγιος Νικόλαος ο παντοπώλης ο Νεομάρτυρας από το Καρπενήσι, πολιούχος Καρπενήσι|Saint Nicholas the Grocer, New Martyr of Karpenisi, patron saint of Karpenisi|-|https://www.saint.gr/2334/saint.aspx|n
+kastelorizo-airport-patron|patron|GR|kastelorizo-airport|5-21|Άγιοι Κωνσταντίνος και Ελένη οι Ισαπόστολοι, πολιούχος Καστελόριζο|Saints Constantine and Helen, patron saint of Kastelorizo Airport|constantine-helen|https://www.saint.gr/1685/saint.aspx|n
+kea-patron|patron|GR|kea|2-10|Άγιος Χαράλαμπος ο Ιερομάρτυρας, πολιούχος Κέα|Saint Haralambos, patron saint of Kea|haralambos|https://www.saint.gr/1212/saint.aspx|n
+keratea-patron|patron|GR|keratea|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Κερατέα|Saint Demetrios the Myrrh-streaming, patron saint of Keratea|demetrios|https://www.saint.gr/2649/saint.aspx|n
+kiato-patron|patron|GR|kiato|8-6|Μεταμόρφωση του Σωτήρος Χριστού, πολιούχος Κιάτο|Transfiguration of Christ, patron saint of Kiato|-|https://www.saint.gr/747/saint.aspx|n
+kilkis-patron|patron|GR|kilkis|11-28|Άγιοι Πεντεκαίδεκα Ιερομάρτυρες, πολιούχος Κιλκίς|The Fifteen Hieromartyrs of Tiberiopolis, patron saint of Kilkis|-|https://www.saint.gr/3104/saint.aspx|n
+kimolos-patron|patron|GR|kimolos|10-5|Οσία Μεθοδία της Κιμώλου, πολιούχος Κίμωλος|Saint Methodia of Kimolos, patron saint of Kimolos|-|https://www.saint.gr/2673/saint.aspx|n
+kissamos-patron|patron|GR|kissamos|12-12|Άγιος Σπυρίδων ο Θαυματουργός, επίσκοπος Τριμυθούντος Κύπρου, πολιούχος Κίσαμος Χανίων|Saint Spyridon of Trimythous, patron saint of Kissamos|spyridon|https://www.saint.gr/3247/saint.aspx|n
+kolindros-patron|patron|GR|kolindros|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Κολινδρός|Saint Demetrios the Myrrh-streaming, patron saint of Kolindros|demetrios|https://www.saint.gr/2649/saint.aspx|n
+korydallos-patron|patron|GR|korydallos|11-8|Σύναξις των Αρχαγγέλων Μιχαήλ και Γαβριήλ και των λοιπών Ασωμάτων και Ουράνιων Αγγελικών Ταγμάτων, πολιούχος Κορυδαλλός|Synaxis of the Archangels Michael and Gabriel, patron saint of Korydallos|-|https://www.saint.gr/2494/saint.aspx|n
+kranidi-patron|patron|GR|kranidi|8-29|Η Αποτομή της Τιμίας Κεφαλής του Αγίου Ιωάννου του Προδρόμου, πολιούχος Κρανίδι|Beheading of Saint John the Forerunner, patron saint of Kranidi|-|https://www.saint.gr/2322/saint.aspx|n
+kythira-patron|patron|GR|kythira|9-24|Σύναξη της Παναγιάς της Μυρτιδιώτισσας στα Κύθηρα και ανάμνηση της ιάσεως του παραλύτου, πολιούχος Κύθηρα|Synaxis of Panagia Myrtidiotissa in Kythira, patron saint of Kythira|-|https://www.saint.gr/3498/saint.aspx|n
+kos-patron|patron|GR|kos|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Κως|Saint Nicholas of Myra, patron saint of Kos|nicholas|https://www.saint.gr/3134/saint.aspx|n
+langadas-patron|patron|GR|langadas|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Λαγκαδάς|Saint Demetrios the Myrrh-streaming, patron saint of Langadas|demetrios|https://www.saint.gr/2649/saint.aspx|n
+lavrio-patron|patron|GR|lavrio|7-26|Αγία Παρασκευή η Οσιομάρτυς, πολιούχος Λαύριο|Saint Paraskevi, patron saint of Lavrio|paraskevi|https://www.saint.gr/2161/saint.aspx|n
+limassol-patron|patron|CY|limassol|11-12|Άγιος Ιωάννης ο Ελεήμονας Αρχιεπίσκοπος Αλεξανδρείας, πολιούχος Λεμεσός|Saint John the Merciful of Alexandria, patron saint of Limassol|-|https://www.saint.gr/3009/saint.aspx|n
+leros-patron|patron|GR|leros|7-17|Αγία Μαρίνα, πολιούχος Λέρος|Saint Marina, patron saint of Léros|marina|https://www.saint.gr/722/saint.aspx|n
+lefkada-patron|patron|GR|lefkada|P+50|Σύναξη της Παναγίας της Φανερωμένης στην Λευκάδα, πολιούχος Λευκάδα|Synaxis of Panagia Faneromeni in Lefkada, patron saint of Lefkada|-|https://www.saint.gr/3457/saint.aspx|n
+lefkada-patron-saints-timothy-and-m|patron|GR|lefkada|5-3|Άγιοι Τιμόθεος και Μαύρα, πολιούχος Λευκάδα (Πόλη)|Saints Timothy and Maura, patron saint of Lefkada|-|https://www.saint.gr/880/saint.aspx|n
+kerkyra-patron|patron|GR|kerkyra|1-19|Άγιος Αρσένιος Αρχιεπίσκοπος Κερκύρας, πολιούχος Λευκίμμη Κέρκυρα|Saint Arsenios of Corfu, patron saint of Kerkyra|-|https://www.saint.gr/1137/saint.aspx|n
+nicosia-patron|patron|CY|nicosia|6-13|Άγιος Τριφύλλιος Επίσκοπος Λήδρας, πολιούχος Λευκωσία|Saint Triphyllios of Ledra, patron saint of Nicosia|-|https://www.saint.gr/1854/saint.aspx|n
+lemnos-patron|patron|GR|lemnos|9-7|Άγιος Σώζων, πολιούχος Λήμνος|Saint Sozon, patron saint of Lemnos|-|https://www.saint.gr/947/saint.aspx|n
+lixouri-patron|patron|GR|lixouri|6-7|Όσιος Παναγής Μπασιάς (Παΐσιος), πολιούχος Ληξούρι|Saint Panagis Basias, patron saint of Lixouri|-|https://www.saint.gr/495/saint.aspx|n
+livadia-patron|patron|GR|livadia|5-6|Όσιος Σεραφείμ που ασκήτευσε στο όρος Δομπού Λεβαδείας, πολιούχος Λιβαδειά|Saint Seraphim of Mount Dompou, patron saint of Livadia|-|https://www.saint.gr/1522/saint.aspx|n
+litochoro-patron|patron|GR|litochoro|1-23|Άγιος Διονύσιος ο εν Ολύμπω, πολιούχος Λιτόχωρο|Saint Dionysios of Olympus, patron saint of Litochoro|-|https://www.saint.gr/3370/saint.aspx|n
+megalopoli-patron|patron|GR|megalopoli|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Μεγαλόπολη Αρκαδίας|Saint Nicholas of Myra, patron saint of Megalopoli|nicholas|https://www.saint.gr/3134/saint.aspx|n
+melissia-patron|patron|GR|melissia|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Μελίσσια Αττικής|Saint George the Trophy-bearer, patron saint of Melissia|george|https://www.saint.gr/66/saint.aspx|n
+monemvasia-patron|patron|GR|monemvasia|P+8|Σύναξη της Παναγίας Χρυσαφίτισσας στην Μονεμβασία, πολιούχος Μονεμβασία|Synaxis of Panagia Chrysafitissa in Monemvasia, patron saint of Monemvasia|-|https://www.saint.gr/4316/saint.aspx|n
+mykonos-patron|patron|GR|mykonos|10-20|Άγιος Αρτέμιος ο Μεγαλομάρτυρας, πολιούχος Μύκονος|Saint Artemios the Great Martyr, patron saint of Mykonos|-|https://www.saint.gr/814/saint.aspx|n
+mystras-patron|patron|GR|mystras|P+56|Όσιος Γρηγόριος Μυστριώτης ο εν Στρογγυλή των Λιχάδων, πολιούχος Μυστράς|Saint Gregory of Mystras in Strongyli of Lichades, patron saint of Mystras|-|https://www.saint.gr/3732/saint.aspx|n
+mytilene-patron|patron|GR|mytilene|2-17|Άγιος Θεόδωρος ο Νεομάρτυρας ο Βυζαντινός, πολιούχος Μυτιλήνη|Saint Theodore the Byzantine, New Martyr, patron saint of Mytilene|-|https://www.saint.gr/2384/saint.aspx|n
+naoussa-patron|patron|GR|naoussa|8-19|Όσιος Θεοφάνης ο νέος και θαυματουργός, πολιούχος Νάουσα Ημαθίας|Saint Theophanes the New Wonderworker, patron saint of Naoussa|-|https://www.saint.gr/2217/saint.aspx|n
+nafpaktos-patron|patron|GR|nafpaktos|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Ναύπακτος|Saint Demetrios the Myrrh-streaming, patron saint of Nafpaktos|demetrios|https://www.saint.gr/2649/saint.aspx|n
+nea-alikarnassos-patron|patron|GR|nea-alikarnassos|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Νέα Αλικαρνασσός Κρήτης|Saint Nicholas of Myra, patron saint of Nea Alikarnassos|nicholas|https://www.saint.gr/3134/saint.aspx|n
+nea-smyrni-patron|patron|GR|nea-smyrni|P+28|Κυριακή της Σαμαρείτιδος, πολιούχος Νέα Σμύρνη|Sunday of the Samaritan Woman, patron saint of Nea Smyrni|-|https://www.saint.gr/657/saint.aspx|n
+nea-trapezouda-patron|patron|GR|nea-trapezouda|1-21|Άγιοι Ευγένιος, Ουαλεριανός, Κάνδιδος και Ακύλας οι εκ Τραπεζούντας, πολιούχος Νέα Τραπεζούντα Πιερίας|Saints Eugene, Valerian, Candidus and Aquila of Trebizond, patron saint of Nea Trapezouda|-|https://www.saint.gr/964/saint.aspx|n
+neapoli-patron|patron|GR|neapoli|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Νεάπολη Βοΐου Κοζάνης|Saint George the Trophy-bearer, patron saint of Neapoli|george|https://www.saint.gr/66/saint.aspx|n
+neapoli-gr-patron|patron|GR|neapoli-gr|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Νεάπολη Ηλείας|Saint George the Trophy-bearer, patron saint of Neapoli|george|https://www.saint.gr/66/saint.aspx|n
+neapoli-gr-gr-patron|patron|GR|neapoli-gr-gr|P+50|Άγιο Πνεύμα, πολιούχος Νεάπολη Μονεμβασιάς|Monday of the Holy Spirit, patron saint of Neapoli|-|https://www.saint.gr/1833/saint.aspx|n
+nemea-patron|patron|GR|nemea|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Νεμέα|Saint George the Trophy-bearer, patron saint of Nemea|george|https://www.saint.gr/66/saint.aspx|n
+nisyros-patron|patron|GR|nisyros|6-21|Άγιος Νικήτας ο Νισύριος, πολιούχος Νίσυρος|Saint Nikitas of Nisyros, patron saint of Nisyros|-|https://www.saint.gr/605/saint.aspx|n
+xanthi-patron|patron|GR|xanthi|8-29|Η Αποτομή της Τιμίας Κεφαλής του Αγίου Ιωάννου του Προδρόμου, πολιούχος Ξάνθη|Beheading of Saint John the Forerunner, patron saint of Xanthi|-|https://www.saint.gr/2322/saint.aspx|n
+xylokastro-patron|patron|GR|xylokastro|2-11|Άγιος Βλάσιος επίσκοπος Σεβαστείας, πολιούχος Ξυλόκαστρο|Saint Blaise of Sebaste, patron saint of Xylokastro|-|https://www.saint.gr/3635/saint.aspx|n
+oinousses-patron|patron|GR|oinousses|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Οινούσσες|Saint Nicholas of Myra, patron saint of Oinousses|nicholas|https://www.saint.gr/3134/saint.aspx|n
+orestiada-patron|patron|GR|orestiada|P-43|Ανάμνηση Θαύματος κολλύβων Αγίου Θεοδώρου του Τήρωνος, πολιούχος Ορεστιάδα|Miracle of the kollyva of Saint Theodore the Recruit, patron saint of Orestiada|-|https://www.saint.gr/2379/saint.aspx|n
+ossa-patron|patron|GR|ossa|2-28|Αγία Κυράννα η Νεομάρτυς, πολιούχος Όσσα Θεσσαλονίκης|Saint Kyranna the New Martyr, patron saint of Ossa|-|https://www.saint.gr/1931/saint.aspx|n
+paramythia-patron|patron|GR|paramythia|4-30|Άγιος Δονάτος επίσκοπος Ευροίας Ηπείρου, πολιούχος Παραμυθιά Θεσπρωτίας|Saint Donatus of Euroea, patron saint of Paramythia|-|https://www.saint.gr/3993/saint.aspx|n
+parga-patron|patron|GR|parga|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Πάργα|Saint Nicholas of Myra, patron saint of Parga|nicholas|https://www.saint.gr/3134/saint.aspx|n
+paphos-patron-saint-constantia-of-|patron|CY|paphos|8-25|Αγία Κωνσταντία η εν Πάφω, πολιούχος Πάφος|Saint Constantia of Paphos, patron saint of Paphos|-|https://www.saint.gr/4337/saint.aspx|n
+peristeri-patron|patron|GR|peristeri|1-17|Άγιος Αντώνιος ο Μέγας, πολιούχος Περιστέρι Αττικής|Saint Anthony the Great, patron saint of Peristeri|anthony|https://www.saint.gr/1120/saint.aspx|n
+petroupoli-patron|patron|GR|petroupoli|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Πετρούπολη|Saint Demetrios the Myrrh-streaming, patron saint of Petroupoli|demetrios|https://www.saint.gr/2649/saint.aspx|n
+pikermi-patron|patron|GR|pikermi|5-9|Άγιος Χριστόφορος ο Μεγαλομάρτυρας, πολιούχος Πικέρμι|Saint Christopher the Great Martyr, patron saint of Pikermi|-|https://www.saint.gr/1496/saint.aspx|n
+polygyros-patron|patron|GR|polygyros|12-6|Άγιος Νικόλαος Αρχιεπίσκοπος Μύρων της Λυκίας, ο Θαυματουργός, πολιούχος Πολύγυρος|Saint Nicholas of Myra, patron saint of Polygyros|nicholas|https://www.saint.gr/3134/saint.aspx|n
+ptolemaida-patron|patron|GR|ptolemaida|8-29|Η Αποτομή της Τιμίας Κεφαλής του Αγίου Ιωάννου του Προδρόμου, πολιούχος Πτολεμαΐδα|Beheading of Saint John the Forerunner, patron saint of Ptolemaida|-|https://www.saint.gr/2322/saint.aspx|n
+pylos-patron|patron|GR|pylos|9-24|Σύναξη της Παναγιάς της Μυρτιδιώτισσας στα Κύθηρα και ανάμνηση της ιάσεως του παραλύτου, πολιούχος Πύλος|Synaxis of Panagia Myrtidiotissa in Kythira, patron saint of Pylos|-|https://www.saint.gr/3498/saint.aspx|n
+pyrgos-general-hospital-patron|patron|GR|pyrgos-general-hospital|2-10|Άγιος Χαράλαμπος ο Ιερομάρτυρας, πολιούχος Πύργος Ηλείας|Saint Haralambos, patron saint of Pyrgos General Hospital|haralambos|https://www.saint.gr/1212/saint.aspx|n
+rio-patron|patron|GR|rio|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Ρίο Αχαΐας|Saint George the Trophy-bearer, patron saint of Rio|george|https://www.saint.gr/66/saint.aspx|n
+rhodes-patron-saint-phanourios-the|patron|GR|rhodes|8-27|Άγιος Φανούριος ο Νεοφανής, ο Μεγαλομάρτυρας, πολιούχος Ρόδος|Saint Phanourios the Great Martyr, patron saint of Rhodes|-|https://www.saint.gr/908/saint.aspx|n
+roupaki-patron|patron|GR|roupaki|5-3|Άγιοι Τιμόθεος και Μαύρα, πολιούχος Ρουπάκι Ηλείας|Saints Timothy and Maura, patron saint of Roupaki|-|https://www.saint.gr/880/saint.aspx|n
+salamis-gr-patron|patron|GR|salamis-gr|11-11|Άγιος Μηνάς «ὁ ἐν τῷ Κοτυαείῳ» ο Μεγαλομάρτυρας, πολιούχος Σαλαμίνα|Saint Menas the Great Martyr, patron saint of Salamis|minas|https://www.saint.gr/2978/saint.aspx|n
+servia-patron|patron|GR|servia|7-7|Αγία Κυριακή η Μεγαλομάρτυς, πολιούχος Σέρβια Κοζάνης|Saint Kyriaki the Great Martyr, patron saint of Servia|-|https://www.saint.gr/691/saint.aspx|n
+serres-patron|patron|GR|serres|P+7|Άγιος Νικήτας ο Νέος Ιερομάρτυρας, πολιούχος Σέρρες|Saint Nikitas the New Hieromartyr, patron saint of Serres|-|https://www.saint.gr/175/saint.aspx|n
+sitia-gr-patron|patron|GR|sitia-gr|11-25|Αγία Αικατερίνη, πολιούχος Σητεία Κρήτης|Saint Catherine, patron saint of Sitia|catherine|https://www.saint.gr/1060/saint.aspx|n
+siatista-patron|patron|GR|siatista|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Σιάτιστα|Saint Demetrios the Myrrh-streaming, patron saint of Siatista|demetrios|https://www.saint.gr/2649/saint.aspx|n
+sikinos-patron|patron|GR|sikinos|P-42|Σύναξη της Παναγιάς της Παντάνασσας στην Σίκινο, πολιούχος Σίκινος|Synaxis of Panagia Pantanassa in Sikinos, patron saint of Sikinos|-|https://www.saint.gr/3500/saint.aspx|n
+skiathos-patron|patron|GR|skiathos|11-21|Σύναξη της Παναγίας της Κουνίστρας στην Σκιάθο, πολιούχος Σκιάθος|Synaxis of Panagia Kounistra in Skiathos, patron saint of Skiathos|-|https://www.saint.gr/3441/saint.aspx|n
+skopelos-patron|patron|GR|skopelos|2-25|Άγιος Ρηγίνος ο Ιερομάρτυρας επίσκοπος Σκοπέλου, πολιούχος Σκόπελος|Saint Riginos of Skopelos, patron saint of Skopelos|-|https://www.saint.gr/3669/saint.aspx|n
+skydra-patron|patron|GR|skydra|12-27|Άγιος Στέφανος ο Πρωτομάρτυρας και Αρχιδιάκονος, πολιούχος Σκύδρα|Saint Stephen the First Martyr, patron saint of Skydra|stephen|https://www.saint.gr/3153/saint.aspx|n
+soufli-patron|patron|GR|soufli|4-23|Άγιος Γεώργιος ο Μεγαλομάρτυρας και Τροπαιοφόρος, πολιούχος Σουφλί|Saint George the Trophy-bearer, patron saint of Soufli|george|https://www.saint.gr/66/saint.aspx|n
+tilos-patron|patron|GR|tilos|7-27|Άγιος Παντελεήμων ο Μεγαλομάρτυς και Ιαματικός, πολιούχος Τήλος|Saint Panteleimon, patron saint of Tilos|panteleimon|https://www.saint.gr/2075/saint.aspx|n
+tripoli-patron|patron|GR|tripoli|5-22|Άγιος Παύλος ο Πελοποννήσιος ο Οσιομάρτυρας, πολιούχος Τρίπολη|Saint Paul of the Peloponnese, patron saint of Tripoli|-|https://www.saint.gr/1743/saint.aspx|n
+tripoli-patron-saint-mitros|patron|GR|tripoli|5-28|Άγιος Μήτρος, πολιούχος Τρίπολη|Saint Mitros, patron saint of Tripoli|-|https://www.saint.gr/1765/saint.aspx|n
+tyrnavos-municipality-patron|patron|GR|tyrnavos-municipality|12-30|Άγιος Γεδεών ο Νέος Οσιομάρτυρας, πολιούχος Τύρναβος|Saint Gideon the New Martyr, patron saint of Tyrnavos Municipality|-|https://www.saint.gr/1070/saint.aspx|n
+hydra-patron|patron|GR|hydra|11-14|Άγιος Κωνσταντίνος ο Υδραίος Νεομάρτυρας, πολιούχος Ύδρα|Saint Constantine of Hydra, New Martyr, patron saint of Hydra|-|https://www.saint.gr/169/saint.aspx|n
+filiatra-patron|patron|GR|filiatra|2-10|Άγιος Χαράλαμπος ο Ιερομάρτυρας, πολιούχος Φιλιατρά|Saint Haralambos, patron saint of Filiatra|haralambos|https://www.saint.gr/1212/saint.aspx|n
+florina-patron|patron|GR|florina|7-27|Άγιος Παντελεήμων ο Μεγαλομάρτυς και Ιαματικός, πολιούχος Φλώρινα|Saint Panteleimon, patron saint of Florina|panteleimon|https://www.saint.gr/2075/saint.aspx|n
+chanakia-patron|patron|GR|chanakia|2-10|Άγιος Χαράλαμπος ο Ιερομάρτυρας, πολιούχος Χανάκια Ηλείας|Saint Haralambos, patron saint of Chanakia|haralambos|https://www.saint.gr/1212/saint.aspx|n
+chios-patron|patron|GR|chios|7-22|Αγία Μαρκέλλα η Παρθενομάρτυς η Χιοπολίτιδα, πολιούχος Χίος|Saint Markella of Chios, patron saint of Chios|-|https://www.saint.gr/733/saint.aspx|n
+chrysoupoli-patron|patron|GR|chrysoupoli|10-26|Άγιος Δημήτριος ο Μυροβλύτης, πολιούχος Χρυσούπολη|Saint Demetrios the Myrrh-streaming, patron saint of Chrysoupoli|demetrios|https://www.saint.gr/2649/saint.aspx|n

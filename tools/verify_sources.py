@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Looks for every date of the data in the page named as its source, and writes docs/DATA_CHECK.md. Needs the internet; the app never does.
+"""Looks for every date of the data in the page named as its source (the Orthodox Synaxaristis at saint.gr, or an official site), and writes docs/DATA_CHECK.md. Needs the internet; the app never does.
 A date that is found is a first check, not a historical review: a person still has to read the entry."""
 import datetime, html, json, pathlib, re, time, urllib.parse, urllib.request
 R = pathlib.Path(__file__).resolve().parent.parent; D = R / "SynaxariCore/Sources/SynaxariCore/Resources/Seed"; C = R / "build/sources"; C.mkdir(parents=True, exist_ok=True)
@@ -16,31 +16,13 @@ def get(url):
     return ""
 def file(url): return C / (re.sub(r"\W+", "_", urllib.parse.unquote(url))[-120:] + ".txt")
 def load(urls):
-    wiki = {}
     for u in urls:
-        if file(u).exists(): continue
-        if m := re.match(r"https://(\w+)\.wikipedia\.org/wiki/(.+)", u): wiki.setdefault(m[1], {})[urllib.parse.unquote(m[2]).replace("_", " ")] = u
-        else: file(u).write_text(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", get(u)))))
-    for lang, pages in wiki.items():
-        names = list(pages)
-        for i in range(0, len(names), 15):
-            q = dict(action="query", prop="revisions", rvprop="content", rvslots="main", redirects=1, format="json", formatversion=2, titles="|".join(names[i:i + 15])); to = {}
-            while True:
-                d = json.loads(get(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(q)) or "{}")
-                for r in d.get("query", {}).get("normalized", []) + d.get("query", {}).get("redirects", []): to[r["from"]] = r["to"]
-                for p in d.get("query", {}).get("pages", []):
-                    if "revisions" in p:
-                        for n in names[i:i + 15]:
-                            t = n
-                            for _ in range(3): t = to.get(t, t)
-                            if t == p["title"]: file(pages[n]).write_text(p["revisions"][0]["slots"]["main"]["content"])
-                if "continue" not in d: break
-                q.update(d["continue"]); time.sleep(2)
-            time.sleep(3)
+        if not file(u).exists(): file(u).write_text(re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>", "", get(u), flags=re.S))))); time.sleep(0.5)
 def found(url, d):
     if not file(url).exists() or not file(url).read_text(): return None
     t = file(url).read_text(); t = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]|&nbsp;", lambda m: m[1] or " ", t)
     if "pascha" in d: return "movable"
+    if m := re.search(r"saint\.gr/(\d\d)/(\d\d)/index\.aspx", url): return (int(m[1]), int(m[2])) == (d["month"], d["day"])
     e, g, n = EN[d["month"] - 1], EL[d["month"] - 1], d["day"]
     ab = e[:3]
     return bool(re.search(rf"(?<!\d)0?{n}(?:st|nd|rd|th|η|ης)?(?:\s+of)?(?:[\s{{}}|,–-]|&ndash;)+(?:\d+\s+)?(?:{e}|{g})|(?:{e}|{ab}\.?)[\s|]+0?{n}(?!\d)|\|0?{d['month']}\|0?{n}(?!\d)", t, re.I)) or bool(re.search(rf"(?<!\d){n}\s*(?:and|&|,|και|–)\s*\d+\s+(?:{e}|{g})", t, re.I))

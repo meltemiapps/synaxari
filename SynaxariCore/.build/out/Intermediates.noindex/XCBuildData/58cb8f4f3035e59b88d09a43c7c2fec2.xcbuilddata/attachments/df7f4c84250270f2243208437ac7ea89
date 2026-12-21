@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/SynaxariCoreTests-primary.dia",
+    "emit-module-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/SynaxariCoreTests-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/SynaxariCoreTests-primary-emit-module.dia",
+    "pch" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/SynaxariCoreTests-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/SynaxariCoreTests-primary.swiftdeps"
+  },
+  "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/DerivedSources/test_entry_point.swift" : {
+    "const-values" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/test_entry_point.swiftconstvalues",
+    "dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/test_entry_point.d",
+    "diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/test_entry_point.dia",
+    "index-unit-output-path" : "/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "llvm-bc" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/test_entry_point.bc",
+    "object" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/test_entry_point.o",
+    "swift-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/test_entry_point.swiftdeps",
+    "swiftmodule" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/test_entry_point~partial.swiftmodule"
+  },
+  "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/Tests/SynaxariCoreTests/CoreTests.swift" : {
+    "const-values" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/CoreTests.swiftconstvalues",
+    "dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/CoreTests.d",
+    "diagnostics" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/CoreTests.dia",
+    "index-unit-output-path" : "/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/CoreTests.o",
+    "llvm-bc" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/CoreTests.bc",
+    "object" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/CoreTests.o",
+    "swift-dependencies" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/CoreTests.swiftdeps",
+    "swiftmodule" : "/Volumes/P310-01/Developer/Synaxari/SynaxariCore/.build/out/Intermediates.noindex/SynaxariCore.build/Debug/SynaxariCoreTests-p.build/Objects-normal/arm64/CoreTests~partial.swiftmodule"
+  }
+}
