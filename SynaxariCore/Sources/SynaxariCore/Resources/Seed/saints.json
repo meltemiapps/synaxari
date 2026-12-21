@@ -2653,7 +2653,15 @@
     "Makis"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "gerasimos-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://www.saint.gr/798/saint.aspx",
    "https://www.saint.gr/797/saint.aspx"
