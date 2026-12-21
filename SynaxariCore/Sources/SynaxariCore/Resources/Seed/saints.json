@@ -2387,7 +2387,15 @@
     "Theologos"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "john-theologian-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://www.saint.gr/2500/saint.aspx",
    "https://www.saint.gr/1527/saint.aspx"
