@@ -69,7 +69,7 @@ final class FlowTests: XCTestCase {
     }
     func testSaintPageLeadsToPlacesAndLinkedSaints() {
         launch(); see(id("today-demetrios")); id("today-demetrios").tap()
-        see(id("saint-name")); XCTAssertTrue(id("no-picture").exists); shot("saint")
+        see(id("saint-name")); see(id("saint-art")); XCTAssertTrue(id("art-note").exists); shot("saint")
         tap("place-thessaloniki"); see(id("place-name")); XCTAssertTrue(id("show-map").exists); shot("place")
         back(); see(id("saint-name"))
         tap("link-george"); see(id("saint-name")); XCTAssertTrue(id("saint-name").label.contains("George"))

@@ -58,7 +58,15 @@
     "Vasiliki"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "basil-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Basil_of_Caesarea"
   ],
@@ -133,7 +141,15 @@
     "Joanna"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "john-baptist-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/John_the_Baptist"
   ],
@@ -194,7 +210,15 @@
     "Georgia"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "george-ioannina-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://el.wikipedia.org/wiki/%CE%9D%CE%B5%CE%BF%CE%BC%CE%AC%CF%81%CF%84%CF%85%CF%81%CE%B1%CF%82_%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%93%CE%B5%CF%8E%CF%81%CE%B3%CE%B9%CE%BF%CF%82_%CE%BF_%CE%B5%CE%BD_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CE%BF%CE%B9%CF%82"
   ],
@@ -251,7 +275,15 @@
     "Antonia"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "anthony-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Anthony_the_Great"
   ],
@@ -309,7 +341,15 @@
     "Athanasia"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "athanasius-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Athanasius_of_Alexandria"
   ],
@@ -370,7 +410,15 @@
     "Neophytos"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "neophytos-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://el.wikipedia.org/wiki/%CE%9D%CE%B5%CF%8C%CF%86%CF%85%CF%84%CE%BF%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85"
   ],
@@ -430,7 +478,15 @@
     "Gregory"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "gregory-theologian-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Gregory_of_Nazianzus"
   ],
@@ -485,7 +541,15 @@
    "el": [],
    "en": []
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "three-hierarchs-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Three_Holy_Hierarchs"
   ],
@@ -550,7 +614,15 @@
     "Arsenios"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "arsenios-paros-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://www.oca.org/saints/lives/2006/08/18/102338-venerable-arsenius-of-paros"
   ],
@@ -611,7 +683,15 @@
     "Harry"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "haralambos-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Charalambos"
   ],
@@ -662,7 +742,15 @@
     "Philothei"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "philothei-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Philothei"
   ],
@@ -718,7 +806,15 @@
     "Theodora"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "theodora-arta-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Theodora_of_Arta"
   ],
@@ -812,7 +908,15 @@
     "Despina"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "theotokos-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Mary,_mother_of_Jesus",
    "https://en.wikipedia.org/wiki/Presentation_of_Mary"
@@ -944,7 +1048,15 @@
     "Mark"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "mark-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Mark_the_Evangelist"
   ],
@@ -999,7 +1111,15 @@
     "Irene"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "raphael-lesbos-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CE%B9_%CE%A1%CE%B1%CF%86%CE%B1%CE%AE%CE%BB,_%CE%9D%CE%B9%CE%BA%CF%8C%CE%BB%CE%B1%CE%BF%CF%82_%CE%BA%CE%B1%CE%B9_%CE%95%CE%B9%CF%81%CE%AE%CE%BD%CE%B7"
   ],
@@ -1064,7 +1184,15 @@
     "Methodius"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "cyril-methodius-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Saints_Cyril_and_Methodius"
   ],
@@ -1124,7 +1252,15 @@
     "Epiphanios"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "epiphanius-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Epiphanius_of_Salamis"
   ],
@@ -1183,7 +1319,15 @@
     "Achilleas"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "achillios-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Achillius_of_Larissa"
   ],
@@ -1315,7 +1459,15 @@
     "Joanna"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "john-russian-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/John_the_Russian"
   ],
@@ -1382,7 +1534,15 @@
     "Barnabas"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "barnabas-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Barnabas"
   ],
@@ -1477,7 +1637,15 @@
     "Pavlina"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "peter-paul-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Saint_Peter"
   ],
@@ -1537,7 +1705,15 @@
     "Argyris"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "anargyroi-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Saints_Cosmas_and_Damian"
   ],
@@ -1596,7 +1772,15 @@
     "Paisios"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "paisios-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Paisios_of_Mount_Athos"
   ],
@@ -1656,7 +1840,15 @@
     "Nikodemos"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "nikodemos-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Nicodemus_the_Hagiorite"
   ],
@@ -1707,7 +1899,15 @@
     "Marina"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "marina-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Margaret_the_Virgin"
   ],
@@ -1760,7 +1960,15 @@
     "Iliana"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "elijah-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Elijah"
   ],
@@ -1831,7 +2039,15 @@
     "Evi"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "paraskevi-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Paraskevi_of_Rome"
   ],
@@ -1895,7 +2111,15 @@
     "Pantelis"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "panteleimon-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Saint_Pantaleon"
   ],
@@ -1954,7 +2178,15 @@
     "Kosmas"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "kosmas-aitolos-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Cosmas_of_Aetolia"
   ],
@@ -2010,7 +2242,15 @@
     "Mamas"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "mamas-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Mammes_of_Caesarea"
   ],
@@ -2065,7 +2305,15 @@
     "Vissarion"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "bessarion-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://el.wikipedia.org/wiki/%CE%92%CE%B7%CF%83%CF%83%CE%B1%CF%81%CE%AF%CF%89%CE%BD_%CE%9B%CE%B1%CF%81%CE%AF%CF%83%CE%B7%CF%82"
   ],
@@ -2248,7 +2496,15 @@
     "Thomas"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "thomas-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Thomas_the_Apostle"
   ],
@@ -2312,7 +2568,15 @@
     "Luke"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "luke-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Luke_the_Evangelist"
   ],
@@ -2444,7 +2708,15 @@
     "Demetra"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "demetrios-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Demetrius_of_Thessaloniki"
   ],
@@ -2505,7 +2777,15 @@
     "Nektaria"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "nektarios-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Nectarios_of_Aegina"
   ],
@@ -2560,7 +2840,15 @@
     "Theoktisti"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "theoktisti-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://www.provlima.gr/front/category/196"
   ],
@@ -2688,7 +2976,15 @@
     "Chrysostomos"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "chrysostom-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/John_Chrysostom"
   ],
@@ -2755,7 +3051,15 @@
     "Gregory"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "gregory-palamas-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Gregory_Palamas"
   ],
@@ -2823,7 +3127,15 @@
     "Catherine"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "catherine-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Catherine_of_Alexandria"
   ],
@@ -2884,7 +3196,15 @@
     "Andriana"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "andrew-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Andrew_the_Apostle"
   ],
@@ -2940,7 +3260,15 @@
     "Porphyrios"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "porphyrios-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Porphyrios_(Bairaktaris)_of_Kafsokalivia"
   ],
@@ -3004,7 +3332,15 @@
     "Varvara"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "barbara-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Saint_Barbara"
   ],
@@ -3171,7 +3507,15 @@
     "Spyridoula"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "spyridon-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Saint_Spyridon"
   ],
@@ -3233,7 +3577,15 @@
     "Dionysia"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "dionysios-zakynthos-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Dionysios_of_Zakynthos"
   ],
@@ -3291,7 +3643,15 @@
     "Stefania"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "stephen-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Saint_Stephen"
   ],
@@ -3350,7 +3710,15 @@
     "Lazarus"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "lazarus-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/Lazarus_of_Bethany"
   ],
@@ -3396,7 +3764,15 @@
    "el": [],
    "en": []
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "all-saints-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://en.wikipedia.org/wiki/All_Saints'_Day"
   ],
