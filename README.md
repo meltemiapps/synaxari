@@ -1,5 +1,7 @@
 # Orthodox Saints
 
+**Coming soon to the App Store.** Website: [meltemiapps.co.uk/orthodox-saints](https://meltemiapps.co.uk/orthodox-saints/)
+
 The app is called Orthodox Saints on the App Store. Its code name, project and repository are Synaxari (Συναξάρι).
 
 The saints of the Greek Orthodox Church for iPhone, iPad and Apple Watch: their stories, feasts and places, with the national and local holidays of Greece, Cyprus and Orthodox communities abroad. It works offline and collects nothing ([PRIVACY.md](PRIVACY.md)).
