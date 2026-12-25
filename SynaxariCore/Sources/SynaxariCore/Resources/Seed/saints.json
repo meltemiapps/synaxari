@@ -2453,7 +2453,15 @@
     "Dionysia"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "dionysius-areopagite-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://www.saint.gr/2579/saint.aspx"
   ],
@@ -2934,7 +2942,15 @@
     "Minas"
    ]
   },
-  "media": [],
+  "media": [
+   {
+    "type": "art",
+    "file": "minas-art.jpg",
+    "credit": "Meltemi Apps",
+    "licence": "OWN",
+    "source": "https://www.meltemiapps.co.uk"
+   }
+  ],
   "sources": [
    "https://www.saint.gr/2978/saint.aspx"
   ],
