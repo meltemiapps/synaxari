@@ -1,0 +1,26 @@
+SCREEN RECORDING
+Attached: recorded on a physical iPhone on the latest iOS with this build, starting from launch.
+
+1. PURPOSE AND AUDIENCE
+Orthodox Saints is a free, open-source (GNU GPLv3) guide to the saints of the Greek Orthodox Church and the holidays of Greece and Cyprus. It is for Orthodox Christians, Greeks and Cypriots at home and abroad, and anyone who wants to know who is celebrated today, when a name day falls, or which saint a town honours. Each saint has a story in Greek and English, feast days, linked places and patron towns, with sources linked on every page.
+
+2. HOW TO TEST
+No account or sign-in is needed, and the app asks for no permissions.
+1. Today: saint of the day, coming feasts and name days, and coming holidays. Tap a saint to open the story.
+2. Saints: search in Greek or English (try "Νικόλαος" or "Nicholas") and open a saint. Scroll to see the feasts (main feast first), places and sources. Tap a place, then "Show on Apple Maps" to see the map.
+3. Holidays: public holidays of Greece and Cyprus, liberation days and patron saint feasts; filter by month, country and type.
+4. Calendar: pick any date to see who is celebrated.
+5. Settings: language (24 EU languages), new or old church calendar, theme, privacy and licence.
+6. Widgets: search for Orthodox Saints in the Home Screen or Lock Screen widget gallery.
+7. Apple Watch: saint of the day and coming feasts, with complications.
+
+3. EXTERNAL SERVICES
+None. There are no servers, accounts, analytics or third-party code. All saints, places and holidays are bundled and work offline. A map loads from Apple MapKit only when the user taps "Show on Apple Maps". Source links open in the browser. Apple frameworks: SwiftUI, MapKit, WidgetKit, AppIntents, ImageIO.
+
+4. REGIONAL DIFFERENCES
+None. The app works the same in every region offered. China mainland is excluded.
+
+5. REGULATED INDUSTRY / THIRD-PARTY MATERIAL
+Not applicable: an educational and religious reference, not a regulated service. The stories are our own text, written from the Orthodox Synaxaristis (saint.gr) and official public pages (hli.gov.gr, gov.cy, municipality sites), each linked in the app. The pictures of the saints are artwork made by the developer for this app and are labelled in the app as artistic depictions, not historical icons.
+
+No accounts, no In-App Purchases, no paid features and no user-generated content.
