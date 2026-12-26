@@ -85,7 +85,6 @@ Sveci
 Sveci dana
 Kao na uređaju
 Isto doba
-Ogledni zapis. Još mu je potrebna povijesna provjera.
 Školski praznik
 Postavke
 Zajednički blagdan
@@ -99,8 +98,7 @@ Datum ovisi o Pashi
 Samo karta koristi internet. Apple tada prima područje koje gledate.
 Priča je dostupna na grčkom i engleskom.
 Tema
-Ovo je izbor svetaca i blagdana, još ne cijeli kalendar.
-Ovaj izbor još nema sveca za ovaj dan.
+Aplikacija još nema sveca za ovaj dan.
 Danas
 Današnji svetac i sljedeće slavlje.
 Prijenos relikvija

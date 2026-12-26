@@ -13268,155 +13268,6 @@
         }
       }
     },
-    "Sample entry. It still needs a historical review.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sample entry. It still needs a historical review."
-          }
-        },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Δοκιμαστική καταχώριση. Χρειάζεται ακόμη ιστορικό έλεγχο."
-          }
-        },
-        "bg": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Примерен запис. Нуждае се от историческа проверка."
-          }
-        },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ukázkový záznam. Ještě potřebuje historickou kontrolu."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eksempel. Teksten mangler stadig historisk gennemgang."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Beispieleintrag. Er muss noch historisch geprüft werden."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Entrada de muestra. Todavía necesita una revisión histórica."
-          }
-        },
-        "et": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Näidiskirje. See vajab veel ajaloolist kontrolli."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esimerkkimerkintä. Se tarvitsee vielä historiallisen tarkistuksen."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Entrée d'exemple. Elle doit encore être vérifiée par un historien."
-          }
-        },
-        "ga": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Iontráil shamplach. Teastaíonn athbhreithniú staire uaithi fós."
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ogledni zapis. Još mu je potrebna povijesna provjera."
-          }
-        },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mintabejegyzés. Még történeti ellenőrzésre szorul."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Voce di esempio. Ha ancora bisogno di una revisione storica."
-          }
-        },
-        "lt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pavyzdinis įrašas. Jį dar reikia istoriškai patikrinti."
-          }
-        },
-        "lv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Parauga ieraksts. Tam vēl vajadzīga vēsturiska pārbaude."
-          }
-        },
-        "mt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kitba ta' prova. Għad teħtieġ reviżjoni storika."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Voorbeeldtekst. Een historische controle is nog nodig."
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Wpis przykładowy. Wymaga jeszcze sprawdzenia historycznego."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Entrada de amostra. Ainda precisa de revisão histórica."
-          }
-        },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Intrare de probă. Are încă nevoie de o verificare istorică."
-          }
-        },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ukážkový záznam. Ešte potrebuje historickú kontrolu."
-          }
-        },
-        "sl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vzorčni zapis. Potrebuje še zgodovinski pregled."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Exempelpost. Den behöver fortfarande granskas historiskt."
-          }
-        }
-      }
-    },
     "School celebration": {
       "extractionState": "manual",
       "localizations": {
@@ -15056,300 +14907,151 @@
         }
       }
     },
-    "This is a sample of saints and holidays, not yet the full calendar.": {
+    "There is no saint in the app for this day yet.": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This is a sample of saints and holidays, not yet the full calendar."
+            "value": "There is no saint in the app for this day yet."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Αυτό είναι ένα δείγμα αγίων και εορτών, όχι ακόμη το πλήρες εορτολόγιο."
+            "value": "Δεν υπάρχει ακόμη άγιος στην εφαρμογή για αυτή την ημέρα."
           }
         },
         "bg": {
           "stringUnit": {
             "state": "translated",
-            "value": "Това е извадка от светци и празници, все още не пълният календар."
+            "value": "Приложението все още няма светец за този ден."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toto je ukázka světců a svátků, zatím ne úplný kalendář."
+            "value": "Aplikace pro tento den zatím nemá žádného světce."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dette er et udvalg af helgener og helligdage, endnu ikke hele kalenderen."
+            "value": "Appen har endnu ingen helgen for denne dag."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dies ist eine Auswahl von Heiligen und Feiertagen, noch nicht der vollständige Kalender."
+            "value": "Für diesen Tag gibt es in der App noch keinen Heiligen."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta es una muestra de santos y fiestas, todavía no el calendario completo."
+            "value": "La app aún no tiene un santo para este día."
           }
         },
         "et": {
           "stringUnit": {
             "state": "translated",
-            "value": "See on valik pühakuid ja pühi, mitte veel täielik kalender."
+            "value": "Rakenduses pole sellele päevale veel pühakut."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tämä on valikoima pyhiä ja juhlapäiviä, ei vielä koko kalenteri."
+            "value": "Sovelluksessa ei ole vielä pyhimystä tälle päivälle."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ceci est un échantillon de saints et de fêtes, pas encore le calendrier complet."
+            "value": "L'app n'a pas encore de saint pour ce jour."
           }
         },
         "ga": {
           "stringUnit": {
             "state": "translated",
-            "value": "Is sampla de naoimh agus d'fhéilte é seo, ní an féilire iomlán fós."
+            "value": "Níl naomh san aip don lá seo fós."
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ovo je izbor svetaca i blagdana, još ne cijeli kalendar."
+            "value": "Aplikacija još nema sveca za ovaj dan."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ez szentek és ünnepek válogatása, még nem a teljes naptár."
+            "value": "Az alkalmazásban erre a napra még nincs szent."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questo è un campione di santi e feste, non ancora il calendario completo."
+            "value": "L'app non ha ancora un santo per questo giorno."
           }
         },
         "lt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tai šventųjų ir švenčių pavyzdys, dar ne visas kalendorius."
+            "value": "Programėlėje šiai dienai dar nėra šventojo."
           }
         },
         "lv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Šī ir svēto un svētku izlase, vēl ne pilns kalendārs."
+            "value": "Lietotnē šai dienai vēl nav svētā."
           }
         },
         "mt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dan huwa kampjun ta' qaddisin u festi, għadu mhux il-kalendarju sħiħ."
+            "value": "L-app għad m'għandhiex qaddis għal din il-ġurnata."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dit is een selectie van heiligen en feestdagen, nog niet de volledige kalender."
+            "value": "De app heeft nog geen heilige voor deze dag."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "To wybór świętych i świąt, a nie jeszcze pełny kalendarz."
+            "value": "Aplikacja nie ma jeszcze świętego na ten dzień."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta é uma amostra de santos e festas, ainda não o calendário completo."
+            "value": "A app ainda não tem um santo para este dia."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aceasta este o selecție de sfinți și sărbători, nu încă întregul calendar."
+            "value": "Aplicația nu are încă un sfânt pentru această zi."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toto je ukážka svätcov a sviatkov, zatiaľ nie úplný kalendár."
+            "value": "Aplikácia zatiaľ nemá pre tento deň žiadneho svätca."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "To je izbor svetnikov in praznikov, še ne celoten koledar."
+            "value": "Aplikacija za ta dan še nima svetnika."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Detta är ett urval av helgon och helgdagar, ännu inte hela kalendern."
-          }
-        }
-      }
-    },
-    "This sample has no saint for this day yet.": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "This sample has no saint for this day yet."
-          }
-        },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Αυτό το δείγμα δεν έχει ακόμη άγιο για αυτή την ημέρα."
-          }
-        },
-        "bg": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "В тази извадка все още няма светец за този ден."
-          }
-        },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tato ukázka zatím nemá pro tento den světce."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dette udvalg har endnu ingen helgen for denne dag."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Diese Auswahl hat für diesen Tag noch keinen Heiligen."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esta muestra aún no tiene santo para este día."
-          }
-        },
-        "et": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Selles valikus ei ole selle päeva jaoks veel pühakut."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tässä valikoimassa ei ole vielä pyhää tälle päivälle."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cet échantillon n'a pas encore de saint pour ce jour."
-          }
-        },
-        "ga": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Níl naomh don lá seo sa sampla fós."
-          }
-        },
-        "hr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ovaj izbor još nema sveca za ovaj dan."
-          }
-        },
-        "hu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ebben a válogatásban még nincs szent erre a napra."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Questo campione non ha ancora un santo per questo giorno."
-          }
-        },
-        "lt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Šiame pavyzdyje šiai dienai šventojo dar nėra."
-          }
-        },
-        "lv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Šajā izlasē šai dienai vēl nav svētā."
-          }
-        },
-        "mt": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dan il-kampjun għad m'għandux qaddis għal dan il-jum."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Deze selectie heeft nog geen heilige voor deze dag."
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "W tym wyborze nie ma jeszcze świętego na ten dzień."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esta amostra ainda não tem santo para este dia."
-          }
-        },
-        "ro": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Această selecție nu are încă un sfânt pentru această zi."
-          }
-        },
-        "sk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Táto ukážka zatiaľ nemá na tento deň svätca."
-          }
-        },
-        "sl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ta izbor za ta dan še nima svetnika."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Urvalet har inget helgon för den här dagen ännu."
+            "value": "Appen har ännu inget helgon för den här dagen."
           }
         }
       }

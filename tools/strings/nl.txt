@@ -85,7 +85,6 @@ Heiligen
 Heiligen van de dag
 Zelfde als dit apparaat
 Zelfde tijd
-Voorbeeldtekst. Een historische controle is nog nodig.
 Schoolfeest
 Instellingen
 Gedeeld feest
@@ -99,8 +98,7 @@ De datum hangt af van Pascha
 Alleen de kaart gebruikt internet. Apple ontvangt dan het gebied dat je bekijkt.
 Het verhaal is beschikbaar in het Grieks en Engels.
 Thema
-Dit is een selectie van heiligen en feestdagen, nog niet de volledige kalender.
-Deze selectie heeft nog geen heilige voor deze dag.
+De app heeft nog geen heilige voor deze dag.
 Vandaag
 De heilige van vandaag en de volgende viering.
 Overbrenging van de relieken

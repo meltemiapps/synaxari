@@ -85,7 +85,6 @@ Sfinți
 Sfinții zilei
 Ca pe acest dispozitiv
 Aceeași epocă
-Intrare de probă. Are încă nevoie de o verificare istorică.
 Sărbătoare școlară
 Configurări
 Sărbătoare comună
@@ -99,8 +98,7 @@ Data depinde de Paști
 Harta este singura parte care folosește internetul. Apple primește atunci zona pe care o privești.
 Istoria este disponibilă în greacă și engleză.
 Temă
-Aceasta este o selecție de sfinți și sărbători, nu încă întregul calendar.
-Această selecție nu are încă un sfânt pentru această zi.
+Aplicația nu are încă un sfânt pentru această zi.
 Astăzi
 Sfântul de astăzi și următoarea sărbătoare.
 Aducerea moaștelor

@@ -85,7 +85,6 @@ Santos
 Santos do dia
 Igual a este dispositivo
 Mesma época
-Entrada de amostra. Ainda precisa de revisão histórica.
 Festa escolar
 Definições
 Festa partilhada
@@ -99,8 +98,7 @@ A data depende da Páscoa
 O mapa é a única parte que usa a internet. A Apple recebe então a área que está a ver.
 A história está disponível em grego e inglês.
 Tema
-Esta é uma amostra de santos e festas, ainda não o calendário completo.
-Esta amostra ainda não tem santo para este dia.
+A app ainda não tem um santo para este dia.
 Hoje
 O santo de hoje e a próxima celebração.
 Trasladação das relíquias

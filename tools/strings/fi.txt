@@ -85,7 +85,6 @@ Pyhät
 Päivän pyhät
 Sama kuin laitteessa
 Sama aikakausi
-Esimerkkimerkintä. Se tarvitsee vielä historiallisen tarkistuksen.
 Koulujuhla
 Asetukset
 Yhteinen juhla
@@ -99,8 +98,7 @@ Päivä riippuu pääsiäisestä
 Vain kartta käyttää internetiä. Apple saa silloin tiedon alueesta, jota katsot.
 Tarina on saatavilla kreikaksi ja englanniksi.
 Teema
-Tämä on valikoima pyhiä ja juhlapäiviä, ei vielä koko kalenteri.
-Tässä valikoimassa ei ole vielä pyhää tälle päivälle.
+Sovelluksessa ei ole vielä pyhimystä tälle päivälle.
 Tänään
 Päivän pyhä ja seuraava juhla.
 Reliikkien siirto

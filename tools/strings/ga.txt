@@ -85,7 +85,6 @@ Naoimh
 Naoimh an lae
 Mar an gcéanna leis an ngléas seo
 An ré chéanna
-Iontráil shamplach. Teastaíonn athbhreithniú staire uaithi fós.
 Ceiliúradh scoile
 Socruithe
 Féile chomónta
@@ -99,8 +98,7 @@ Braitheann an dáta ar an gCáisc
 Is í an léarscáil an t-aon chuid a úsáideann an t-idirlíon. Faigheann Apple an ceantar a bhfuil tú ag féachaint air ansin.
 Tá an scéal ar fáil i nGréigis agus i mBéarla.
 Téama
-Is sampla de naoimh agus d'fhéilte é seo, ní an féilire iomlán fós.
-Níl naomh don lá seo sa sampla fós.
+Níl naomh san aip don lá seo fós.
 Inniu
 Naomh an lae inniu agus an chéad cheiliúradh eile.
 Aistriú na dtaisí

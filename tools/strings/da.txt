@@ -85,7 +85,6 @@ Helgener
 Dagens helgener
 Samme som denne enhed
 Samme tid
-Eksempel. Teksten mangler stadig historisk gennemgang.
 Skolefest
 Indstillinger
 Fælles festdag
@@ -99,8 +98,7 @@ Datoen afhænger af Pascha
 Kun kortet bruger internettet. Apple modtager så det område, du ser på.
 Historien findes på græsk og engelsk.
 Tema
-Dette er et udvalg af helgener og helligdage, endnu ikke hele kalenderen.
-Dette udvalg har endnu ingen helgen for denne dag.
+Appen har endnu ingen helgen for denne dag.
 I dag
 Dagens helgen og den næste fejring.
 Overførsel af relikvier

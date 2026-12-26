@@ -85,7 +85,6 @@ Světci
 Světci dne
 Stejný jako zařízení
 Stejná doba
-Ukázkový záznam. Ještě potřebuje historickou kontrolu.
 Školní svátek
 Nastavení
 Společný svátek
@@ -99,8 +98,7 @@ Datum závisí na Pasše
 Internet používá jen mapa. Apple pak obdrží oblast, kterou si prohlížíte.
 Příběh je k dispozici v řečtině a angličtině.
 Motiv
-Toto je ukázka světců a svátků, zatím ne úplný kalendář.
-Tato ukázka zatím nemá pro tento den světce.
+Aplikace pro tento den zatím nemá žádného světce.
 Dnes
 Dnešní světec a nejbližší svátek.
 Přenesení ostatků

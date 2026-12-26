@@ -85,7 +85,6 @@ Svētie
 Dienas svētie
 Tāpat kā ierīcē
 Tas pats laikmets
-Parauga ieraksts. Tam vēl vajadzīga vēsturiska pārbaude.
 Skolas svētki
 Iestatījumi
 Kopīgi svētki
@@ -99,8 +98,7 @@ Datums ir atkarīgs no Lieldienām
 Internetu izmanto tikai karte. Apple tad saņem apgabalu, kuru skatāt.
 Stāsts ir pieejams grieķu un angļu valodā.
 Motīvs
-Šī ir svēto un svētku izlase, vēl ne pilns kalendārs.
-Šajā izlasē šai dienai vēl nav svētā.
+Lietotnē šai dienai vēl nav svētā.
 Šodien
 Šodienas svētais un nākamie svētki.
 Relikviju pārvešana

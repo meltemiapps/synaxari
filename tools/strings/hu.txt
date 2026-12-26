@@ -85,7 +85,6 @@ Szentek
 A nap szentjei
 Mint az eszközön
 Azonos korszak
-Mintabejegyzés. Még történeti ellenőrzésre szorul.
 Iskolai ünnep
 Beállítások
 Közös ünnep
@@ -99,8 +98,7 @@ A dátum húsvéttól függ
 Csak a térkép használja az internetet. Az Apple ilyenkor megkapja a nézett területet.
 A történet görögül és angolul érhető el.
 Téma
-Ez szentek és ünnepek válogatása, még nem a teljes naptár.
-Ebben a válogatásban még nincs szent erre a napra.
+Az alkalmazásban erre a napra még nincs szent.
 Ma
 A mai szent és a következő ünnep.
 Ereklyék átvitele

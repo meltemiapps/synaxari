@@ -54,7 +54,7 @@ struct SaintView: View {
                 .glassCard()
             }
             if !saint.nameDays(lang).isEmpty { VStack(alignment: .leading, spacing: 8) { Heading(L("Name days")); Text(saint.nameDays(lang).joined(separator: ", ")) }.glassCard() }
-            Sources(links: saint.sources, pending: saint.review == "pending")
+            Sources(links: saint.sources)
         }
         .navigationTitle(Texts.name(saint)).navigationBarTitleDisplayMode(.inline)
         .toolbar { ShareLink(item: ([Texts.name(saint)] + next.prefix(1).map { Texts.long($0.day) } + saint.story(lang)).joined(separator: "\n\n")).accessibilityIdentifier("share") }
@@ -107,12 +107,10 @@ private struct Film: View {
 
 struct Sources: View {
     let links: [String]
-    var pending = false
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             Heading(L("Sources"))
             ForEach(links, id: \.self) { s in if let u = URL(string: s) { Link(u.host() ?? s, destination: u).font(.subheadline) } }
-            if pending { Text(L("Sample entry. It still needs a historical review.")).font(.footnote).foregroundStyle(Color.soft).accessibilityIdentifier("pending-review") }
         }
         .glassCard()
     }

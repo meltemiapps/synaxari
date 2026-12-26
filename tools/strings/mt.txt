@@ -85,7 +85,6 @@ Qaddisin
 Il-qaddisin tal-jum
 Bħal dan l-apparat
 L-istess żmien
-Kitba ta' prova. Għad teħtieġ reviżjoni storika.
 Festa tal-iskola
 Settings
 Festa komuni
@@ -99,8 +98,7 @@ Id-data tiddependi mill-Għid
 Il-mappa biss tuża l-internet. Apple mbagħad tirċievi ż-żona li qed tara.
 L-istorja hija disponibbli bil-Grieg u bl-Ingliż.
 Tema
-Dan huwa kampjun ta' qaddisin u festi, għadu mhux il-kalendarju sħiħ.
-Dan il-kampjun għad m'għandux qaddis għal dan il-jum.
+L-app għad m'għandhiex qaddis għal din il-ġurnata.
 Illum
 Il-qaddis tal-lum u ċ-ċelebrazzjoni li jmiss.
 Trasferiment tar-relikwi

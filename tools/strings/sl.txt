@@ -85,7 +85,6 @@ Svetniki
 Svetniki dneva
 Enako kot naprava
 Isto obdobje
-Vzorčni zapis. Potrebuje še zgodovinski pregled.
 Šolski praznik
 Nastavitve
 Skupni praznik
@@ -99,8 +98,7 @@ Datum je odvisen od pashe
 Internet uporablja samo zemljevid. Apple takrat prejme območje, ki ga gledate.
 Zgodba je na voljo v grščini in angleščini.
 Tema
-To je izbor svetnikov in praznikov, še ne celoten koledar.
-Ta izbor za ta dan še nima svetnika.
+Aplikacija za ta dan še nima svetnika.
 Danes
 Današnji svetnik in naslednji praznik.
 Prenos relikvij

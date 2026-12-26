@@ -85,7 +85,6 @@ Heilige
 Heilige des Tages
 Wie dieses Gerät
 Gleiche Zeit
-Beispieleintrag. Er muss noch historisch geprüft werden.
 Schulfeier
 Einstellungen
 Gemeinsames Fest
@@ -99,8 +98,7 @@ Das Datum richtet sich nach Pascha
 Nur die Karte nutzt das Internet. Apple erfährt dann, welches Gebiet du ansiehst.
 Die Geschichte gibt es auf Griechisch und Englisch.
 Thema
-Dies ist eine Auswahl von Heiligen und Feiertagen, noch nicht der vollständige Kalender.
-Diese Auswahl hat für diesen Tag noch keinen Heiligen.
+Für diesen Tag gibt es in der App noch keinen Heiligen.
 Heute
 Der Heilige des Tages und die nächste Feier.
 Übertragung der Reliquien

@@ -85,7 +85,6 @@ Saints
 Saints of the day
 Same as this device
 Same era
-Sample entry. It still needs a historical review.
 School celebration
 Settings
 Shared feast
@@ -99,8 +98,7 @@ The date depends on Pascha
 The map is the only part that uses the internet. Apple then receives the area you look at.
 The story is available in Greek and English.
 Theme
-This is a sample of saints and holidays, not yet the full calendar.
-This sample has no saint for this day yet.
+There is no saint in the app for this day yet.
 Today
 Today's saint and the next celebration.
 Translation of relics

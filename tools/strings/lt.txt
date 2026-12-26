@@ -85,7 +85,6 @@ Dienos šventasis
 Dienos šventieji
 Kaip šiame įrenginyje
 Ta pati epocha
-Pavyzdinis įrašas. Jį dar reikia istoriškai patikrinti.
 Mokyklos šventė
 Nustatymai
 Bendra šventė
@@ -99,8 +98,7 @@ Data priklauso nuo Velykų
 Internetą naudoja tik žemėlapis. Tada „Apple“ gauna jūsų žiūrimą vietovę.
 Istorija pateikiama graikų ir anglų kalbomis.
 Tema
-Tai šventųjų ir švenčių pavyzdys, dar ne visas kalendorius.
-Šiame pavyzdyje šiai dienai šventojo dar nėra.
+Programėlėje šiai dienai dar nėra šventojo.
 Šiandien
 Šiandienos šventasis ir artimiausia šventė.
 Relikvijų perkėlimas

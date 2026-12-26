@@ -28,7 +28,6 @@ struct SettingsView: View {
             section(L("About")) {
                 NavigationLink { PrivacyView() } label: { Label(L("Privacy"), systemImage: "hand.raised.fill") }.accessibilityIdentifier("privacy")
                 NavigationLink { LicenceView() } label: { Label(L("Open source licence"), systemImage: "chevron.left.forwardslash.chevron.right") }.accessibilityIdentifier("licence")
-                Text(L("This is a sample of saints and holidays, not yet the full calendar.")).font(.footnote).foregroundStyle(Color.soft)
                 LabeledContent(L("Data version"), value: Seed.shared.meta.version)
                 LabeledContent(L("App version"), value: Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")
             }

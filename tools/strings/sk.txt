@@ -85,7 +85,6 @@ Svätci
 Svätci dňa
 Rovnaký ako zariadenie
 Rovnaká doba
-Ukážkový záznam. Ešte potrebuje historickú kontrolu.
 Školský sviatok
 Nastavenia
 Spoločný sviatok
@@ -99,8 +98,7 @@ Dátum závisí od Paschy
 Internet používa iba mapa. Apple potom dostane oblasť, ktorú si prezeráte.
 Príbeh je dostupný v gréčtine a angličtine.
 Motív
-Toto je ukážka svätcov a sviatkov, zatiaľ nie úplný kalendár.
-Táto ukážka zatiaľ nemá na tento deň svätca.
+Aplikácia zatiaľ nemá pre tento deň žiadneho svätca.
 Dnes
 Dnešný svätec a najbližší sviatok.
 Prenesenie ostatkov

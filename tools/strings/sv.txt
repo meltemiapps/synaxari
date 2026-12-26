@@ -85,7 +85,6 @@ Helgon
 Dagens helgon
 Samma som enheten
 Samma tid
-Exempelpost. Den behöver fortfarande granskas historiskt.
 Skolhögtid
 Inställningar
 Gemensam högtid
@@ -99,8 +98,7 @@ Datumet beror på Pascha
 Bara kartan använder internet. Apple får då veta vilket område du tittar på.
 Berättelsen finns på grekiska och engelska.
 Tema
-Detta är ett urval av helgon och helgdagar, ännu inte hela kalendern.
-Urvalet har inget helgon för den här dagen ännu.
+Appen har ännu inget helgon för den här dagen.
 I dag
 Dagens helgon och nästa firande.
 Överföring av reliker

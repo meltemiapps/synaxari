@@ -85,7 +85,6 @@ Santi
 Santi del giorno
 Come questo dispositivo
 Stessa epoca
-Voce di esempio. Ha ancora bisogno di una revisione storica.
 Festa della scuola
 Impostazioni
 Festa comune
@@ -99,8 +98,7 @@ La data dipende dalla Pasqua
 La mappa è l'unica parte che usa internet. Apple riceve allora la zona che guardi.
 La storia è disponibile in greco e inglese.
 Tema
-Questo è un campione di santi e feste, non ancora il calendario completo.
-Questo campione non ha ancora un santo per questo giorno.
+L'app non ha ancora un santo per questo giorno.
 Oggi
 Il santo di oggi e la prossima celebrazione.
 Traslazione delle reliquie

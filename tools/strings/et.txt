@@ -85,7 +85,6 @@ Pühakud
 Päeva pühakud
 Sama mis seadmel
 Sama ajastu
-Näidiskirje. See vajab veel ajaloolist kontrolli.
 Koolipüha
 Seaded
 Ühine püha
@@ -99,8 +98,7 @@ Kuupäev sõltub paasapühast
 Ainult kaart kasutab internetti. Apple saab siis teada piirkonna, mida vaatad.
 Lugu on saadaval kreeka ja inglise keeles.
 Teema
-See on valik pühakuid ja pühi, mitte veel täielik kalender.
-Selles valikus ei ole selle päeva jaoks veel pühakut.
+Rakenduses pole sellele päevale veel pühakut.
 Täna
 Tänane pühak ja järgmine püha.
 Säilmete ülekandmine

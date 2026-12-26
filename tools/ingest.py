@@ -105,7 +105,7 @@ for i, kind, countries, place, d, el, en, saint, source, public in rows("celebra
 unique(celebrations, "celebration")
 files = {"places.json": places, "saints.json": saints, "celebrations.json": celebrations}
 body = {k: json.dumps(v, ensure_ascii=False, indent=1) + "\n" for k, v in files.items()}
-body["meta.json"] = json.dumps({"schema": 1, "version": (R / "data/VERSION").read_text().strip(), "status": "sample"}) + "\n"
+body["meta.json"] = json.dumps({"schema": 1, "version": (R / "data/VERSION").read_text().strip(), "status": "release"}) + "\n"
 if "--check" in sys.argv:
     for k, v in body.items():
         if not (OUT / k).exists() or (OUT / k).read_text() != v: err(k, "is not up to date: run tools/ingest.py")

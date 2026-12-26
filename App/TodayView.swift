@@ -29,7 +29,7 @@ struct TodayView: View {
             }
             VStack(alignment: .leading, spacing: 14) {
                 Heading(L("Saints of the day"))
-                if saints.isEmpty { Text(L("This sample has no saint for this day yet.")).foregroundStyle(Color.soft).accessibilityIdentifier("no-saint") }
+                if saints.isEmpty { Text(L("There is no saint in the app for this day yet.")).foregroundStyle(Color.soft).accessibilityIdentifier("no-saint") }
                 ForEach(saints) { EventRow(event: $0).accessibilityIdentifier("today-\($0.saint?.id ?? "")") }
             }
             .glassCard()

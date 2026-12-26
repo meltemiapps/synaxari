@@ -85,7 +85,6 @@ Saints
 Saints du jour
 Comme cet appareil
 Même époque
-Entrée d'exemple. Elle doit encore être vérifiée par un historien.
 Fête des écoles
 Réglages
 Fête commune
@@ -99,8 +98,7 @@ La date dépend de Pâques
 Seule la carte utilise Internet. Apple reçoit alors la zone que vous regardez.
 L'histoire est disponible en grec et en anglais.
 Thème
-Ceci est un échantillon de saints et de fêtes, pas encore le calendrier complet.
-Cet échantillon n'a pas encore de saint pour ce jour.
+L'app n'a pas encore de saint pour ce jour.
 Aujourd'hui
 Le saint du jour et la prochaine célébration.
 Translation des reliques

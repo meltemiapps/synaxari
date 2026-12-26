@@ -85,7 +85,6 @@ Santos
 Santos del día
 Igual que este dispositivo
 Misma época
-Entrada de muestra. Todavía necesita una revisión histórica.
 Fiesta escolar
 Ajustes
 Fiesta compartida
@@ -99,8 +98,7 @@ La fecha depende de la Pascua
 El mapa es la única parte que usa internet. Apple recibe entonces la zona que miras.
 La historia está disponible en griego e inglés.
 Tema
-Esta es una muestra de santos y fiestas, todavía no el calendario completo.
-Esta muestra aún no tiene santo para este día.
+La app aún no tiene un santo para este día.
 Hoy
 El santo de hoy y la próxima celebración.
 Traslado de las reliquias
