@@ -5,7 +5,7 @@ import XCTest
 @MainActor
 final class FlowTests: XCTestCase {
     private var app: XCUIApplication!
-    private let sections = ["today", "saints", "holidays", "calendar", "settings"]
+    private let sections = ["today", "saints", "calendar", "places", "settings"]
 
     override func setUp() async throws { continueAfterFailure = false }
 
@@ -62,7 +62,7 @@ final class FlowTests: XCTestCase {
     }
     func testSearchWithoutResults() { launch(); go("saints"); search("zzzz"); see(id("results")); XCTAssertEqual(id("results").label, "Nothing found. Try fewer filters.") }
     func testFiltersAndClearing() {
-        launch(); go("holidays"); see(id("results")); let all = id("results").label
+        launch(); go("places"); tap("go-holidays"); see(id("results")); let all = id("results").label
         choose("filter-country", "Cyprus"); choose("filter-month", "October")
         see(id("clear-filters")); XCTAssertNotEqual(id("results").label, all); see(id("holiday-cy-independence")); shot("filters")
         id("clear-filters").tap(); XCTAssertEqual(id("results").label, all)
@@ -76,6 +76,12 @@ final class FlowTests: XCTestCase {
         see(id("saint-art")); XCTAssertTrue(id("art-note").exists); XCTAssertFalse(id("no-picture").exists); shot("saint-art")
     }
     func testLinksFromWidgetsOpenTheSaint() throws { launch(); app.open(try XCTUnwrap(URL(string: "synaxari://saint/nicholas"))); see(id("saint-name")); XCTAssertTrue(id("saint-name").label.contains("Nicholas")) }
+    func testTodayLeadsToCategoriesNameDaysAndPlaces() {
+        launch(); tap("kind-martyr"); see(id("results")); XCTAssertTrue(id("saint-demetrios").exists); shot("category"); back()
+        tap("chip-name-days"); see(id("name-day-demetrios")); shot("name-days"); back()
+        tap("chip-places"); see(id("place-thessaloniki")); shot("places")
+        go("today"); tap("search"); see(app.searchFields.firstMatch)
+    }
     func testPaschaInTheCalendar() { launch(); go("calendar"); _ = find("pascha"); XCTAssertTrue(id("pascha").label.contains("12 April 2026") || id("pascha").label.contains("April 12, 2026"), id("pascha").label) }
 
     func testDeviceLanguageIsUsedWhenSupported() {

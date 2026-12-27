@@ -9,16 +9,22 @@ struct SynaxariApp: App {
 }
 
 enum Section: String, CaseIterable, Identifiable {
-    case today, saints, holidays, calendar, settings
+    case today, saints, calendar, places, settings
     var id: String { rawValue }
     @MainActor var title: String {
-        switch self { case .today: L("Today"); case .saints: L("Saints"); case .holidays: L("Holidays"); case .calendar: L("Calendar"); case .settings: L("Settings") }
+        switch self { case .today: L("Today"); case .saints: L("Saints"); case .calendar: L("Calendar"); case .places: L("Places"); case .settings: L("Settings") }
     }
-    var symbol: String {
-        switch self { case .today: "sun.horizon.fill"; case .saints: "person.2.fill"; case .holidays: "flag.fill"; case .calendar: "calendar"; case .settings: "gearshape.fill" }
+    /// The Orthodox cross for the first tab, system symbols for the others.
+    var icon: Image {
+        switch self { case .today: Image("OrthodoxCross"); case .saints: Image(systemName: "person.2.fill"); case .calendar: Image(systemName: "calendar"); case .places: Image(systemName: "building.columns.fill"); case .settings: Image(systemName: "gearshape.fill") }
     }
 }
-enum Route: Hashable { case saint(String), place(String), celebration(String) }
+enum Route: Hashable { case saint(String), place(String), celebration(String), kind(Saint.Kind), holidays, nameDays }
+struct OpenSection { let go: (Section) -> Void; func callAsFunction(_ s: Section) { go(s) } }
+extension EnvironmentValues {
+    /// Opens another section, as the search button of the Today header does.
+    @Entry var open = OpenSection { _ in }
+}
 
 /// Tabs on iPhone and in narrow windows, a sidebar on iPad.
 struct RootView: View {
@@ -32,20 +38,21 @@ struct RootView: View {
             if width == .regular {
                 NavigationSplitView {
                     List(selection: $section) {
-                        HStack(spacing: 12) { LogoView(size: 44); Text(verbatim: "Orthodox Saints").font(.system(.title2, design: .serif).bold()) }.listRowBackground(Color.clear).accessibilityElement(children: .combine)
-                        ForEach(Section.allCases) { s in Label { Text(s.title).foregroundStyle(.white) } icon: { Image(systemName: s.symbol).foregroundStyle(Settings.shared.look().accent) }.tag(s).accessibilityIdentifier("go-\(s.rawValue)") }
+                        HStack(spacing: 12) { LogoView(size: 44); Text(verbatim: "Orthodox Saints").font(.system(.title2, design: .serif).bold()).foregroundStyle(Sky.ink) }.listRowBackground(Color.clear).accessibilityElement(children: .combine)
+                        ForEach(Section.allCases) { s in Label { Text(s.title).foregroundStyle(Sky.ink) } icon: { s.icon.foregroundStyle(Sky.gold) }.tag(s).accessibilityIdentifier("go-\(s.rawValue)") }
                     }
-                    .tint(Settings.shared.look().deep)          // the chosen row: gold and white on a dark pane
+                    .scrollContentBackground(.hidden).background { PlaceBackground() }
+                    .tint(Color(hex: 0xF3E2B6))          // the chosen row: a pale gold pane under navy text
                     .navigationSplitViewColumnWidth(min: 230, ideal: 260)
                 } detail: { stack(section ?? .today).id(section) }
             } else {
                 TabView(selection: Binding { section ?? .today } set: { section = $0 }) {
-                    ForEach(Section.allCases) { s in stack(s).tabItem { Label(s.title, systemImage: s.symbol) }.tag(s) }
+                    ForEach(Section.allCases) { s in stack(s).tabItem { Label { Text(s.title) } icon: { s.icon } }.tag(s) }
                 }
             }
         }
-        .preferredColorScheme(.dark)
         .environment(\.locale, Lang.shared.locale)
+        .environment(\.open, OpenSection { section = $0 })
         .environment(\.look, Settings.shared.look())
         .tint(Settings.shared.look().accent)
         .onOpenURL(perform: open)
@@ -54,13 +61,16 @@ struct RootView: View {
     private func stack(_ s: Section) -> some View {
         NavigationStack(path: path(s)) {
             Group {
-                switch s { case .today: TodayView(); case .saints: SaintsView(); case .holidays: HolidaysView(); case .calendar: CalendarView(); case .settings: SettingsView() }
+                switch s { case .today: TodayView(); case .saints: SaintsView(); case .calendar: CalendarView(); case .places: PlacesView(); case .settings: SettingsView() }
             }
             .navigationDestination(for: Route.self) { r in
                 switch r {
                 case .saint(let id): if let x = Seed.shared.saint(id) { SaintView(saint: x) }
                 case .place(let id): if let x = Seed.shared.place(id) { PlaceView(place: x) }
                 case .celebration(let id): if let x = Seed.shared.celebrations.first(where: { $0.id == id }) { CelebrationView(celebration: x) }
+                case .kind(let k): SaintsView(kind: k)
+                case .holidays: HolidaysView()
+                case .nameDays: NameDaysView()
                 }
             }
         }
@@ -69,6 +79,7 @@ struct RootView: View {
     private func open(_ url: URL) {
         guard url.scheme == "synaxari", let host = url.host() else { return }
         if host == "saint", let s = Seed.shared.saint(url.lastPathComponent) { section = .today; paths[.today] = [.saint(s.id)] }
+        else if host == "holidays" { section = .places; paths[.places] = [.holidays] }
         else if let s = Section(rawValue: host) { section = s; paths[s] = [] }
     }
 }
@@ -80,7 +91,7 @@ struct Page<Content: View>: View {
     var body: some View {
         ScrollView { LazyVStack(alignment: .leading, spacing: 16) { content }.padding(16).frame(maxWidth: 820).frame(maxWidth: .infinity) }
             .background { PlaceBackground() }
-            .foregroundStyle(.white)
+            .foregroundStyle(Sky.ink)
             .environment(\.look, look).tint(look.accent)
     }
 }
@@ -89,7 +100,7 @@ struct Heading: View {
     let text: String
     init(_ text: String) { self.text = text }
     @Environment(\.look) private var look
-    var body: some View { Text(text).font(.system(.title3, design: .serif).weight(.semibold)).foregroundStyle(look.accent).accessibilityAddTraits(.isHeader) }
+    var body: some View { Text(text).font(.system(.title3, design: .serif).weight(.semibold)).foregroundStyle(Sky.ink).accessibilityAddTraits(.isHeader) }
 }
 
 /// One line for a saint or a holiday.

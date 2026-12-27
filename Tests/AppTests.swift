@@ -53,13 +53,13 @@ final class AppBundleTests: XCTestCase {
     func testLicenceLogoAndExtensionsAreInTheApp() throws {
         let licence = try String(contentsOf: XCTUnwrap(Bundle.main.url(forResource: "LICENSE", withExtension: nil)), encoding: .utf8)
         XCTAssertTrue(licence.contains("GNU GENERAL PUBLIC LICENSE") && licence.contains("Version 3, 29 June 2007"))
-        for name in ["Logo", "LogoSmall"] { XCTAssertNotNil(UIImage(named: name), name) }
+        for name in ["Logo", "LogoSmall", "OrthodoxCross"] { XCTAssertNotNil(UIImage(named: name), name) }
         for path in ["PlugIns/SynaxariWidgets.appex", "Watch/SynaxariWatch.app/PlugIns/SynaxariWatchWidgets.appex"] { XCTAssertTrue(FileManager.default.fileExists(atPath: Bundle.main.bundleURL.appending(path: path).path), path) }
     }
     func testShippedDataIsCompleteInsideTheApp() { XCTAssertEqual(Seed.shared.problems(), []); XCTAssertGreaterThan(Seed.shared.saints.count, 50) }
     /// A symbol name with a typing error would show an empty circle.
     @MainActor func testEverySymbolExists() {
-        let names = Saint.Kind.allCases.map(Texts.symbol) + Celebration.Kind.allCases.map(Texts.symbol) + Synaxari.Section.allCases.map(\.symbol)
+        let names = Saint.Kind.allCases.map(Texts.symbol) + Celebration.Kind.allCases.map(Texts.symbol) + ["person.2.fill", "calendar", "building.columns.fill", "gearshape.fill", "magnifyingglass", "person.text.rectangle.fill", "flag.fill", "arrow.forward", "mappin.and.ellipse"]
         for n in Set(names) { XCTAssertNotNil(UIImage(systemName: n), n) }
     }
 }

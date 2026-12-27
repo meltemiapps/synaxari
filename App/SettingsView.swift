@@ -32,7 +32,7 @@ struct SettingsView: View {
                 LabeledContent(L("App version"), value: Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")
             }
             }
-            .listRowBackground(settings.look().deep.opacity(0.55))
+            .listRowBackground(Sky.glassTint.opacity(0.55))
         }
         .scrollContentBackground(.hidden).background { PlaceBackground() }
         .environment(\.look, settings.look())

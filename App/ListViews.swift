@@ -4,7 +4,9 @@ import SwiftUI
 import SynaxariCore
 
 struct SaintsView: View {
-    @State private var query = Query()
+    @State private var query: Query
+    /// A category from Today opens the list already filtered.
+    init(kind: Saint.Kind? = nil) { _query = State(initialValue: Query(saintKind: kind)) }
     var body: some View {
         let style = Settings.shared.style, year = Clock.today.year, found = query.saints(in: .shared, year: year, style: style)
         Page {
@@ -21,7 +23,7 @@ struct SaintsView: View {
                 .buttonStyle(.plain).accessibilityIdentifier("saint-\(s.id)")
             }
         }
-        .navigationTitle(L("Saints")).navigationBarTitleDisplayMode(.inline)
+        .navigationTitle(query.saintKind.map(Texts.kind) ?? L("Saints")).navigationBarTitleDisplayMode(.inline)
         .searchable(text: $query.text, placement: .navigationBarDrawer(displayMode: .always), prompt: L("Name or place"))
     }
 }
@@ -46,6 +48,55 @@ struct HolidaysView: View {
         }
         .navigationTitle(L("Holidays")).navigationBarTitleDisplayMode(.inline)
         .searchable(text: $query.text, placement: .navigationBarDrawer(displayMode: .always), prompt: L("Name or place"))
+    }
+}
+
+/// Every place in the app, Greece and Cyprus first, with the way to the holidays at the top.
+struct PlacesView: View {
+    @State private var text = ""
+    var body: some View {
+        let seed = Seed.shared, found = seed.places.filter { p in text.isEmpty || Query.fold(Texts.name(p) + " " + Lang.shared.country(p.country)).contains(Query.fold(text)) }
+        let countries = ["GR", "CY"] + Set(found.map(\.country)).subtracting(["GR", "CY"]).sorted { Lang.shared.country($0).localizedCompare(Lang.shared.country($1)) == .orderedAscending }
+        Page {
+            NavigationLink(value: Route.holidays) { Row(symbol: "flag.fill", title: L("Holidays"), detail: "\(Lang.shared.country("GR")) · \(Lang.shared.country("CY"))").glassCard(padding: 12, radius: 20) }.buttonStyle(.plain).accessibilityIdentifier("go-holidays")
+            Results(count: found.count)
+            ForEach(countries, id: \.self) { c in
+                let here = found.filter { $0.country == c }.sorted { Texts.name($0).localizedCompare(Texts.name($1)) == .orderedAscending }
+                if !here.isEmpty {
+                    VStack(alignment: .leading, spacing: 14) {
+                        Heading(Lang.shared.country(c))
+                        ForEach(here) { p in
+                            NavigationLink(value: Route.place(p.id)) { Row(symbol: "mappin.and.ellipse", title: Texts.name(p), detail: seed.saints(at: p).prefix(2).map(Texts.name).joined(separator: " · ")) }
+                                .buttonStyle(.plain).accessibilityIdentifier("place-\(p.id)")
+                        }
+                    }
+                    .glassCard()
+                }
+            }
+        }
+        .navigationTitle(L("Places")).navigationBarTitleDisplayMode(.inline)
+        .searchable(text: $text, placement: .navigationBarDrawer(displayMode: .always), prompt: L("Name or place"))
+    }
+}
+
+/// Names and the day each is celebrated, in the order of the coming days.
+struct NameDaysView: View {
+    @State private var text = ""
+    var body: some View {
+        let style = Settings.shared.style, lang = Lang.shared.code
+        let rows = Seed.shared.saints.compactMap { s -> (Saint, Day, [String])? in
+            let names = s.nameDays(lang); guard !names.isEmpty, let d = s.feasts.first?.date.next(from: Clock.today, style: style) else { return nil }
+            return text.isEmpty || Query.fold((names + [Texts.name(s)]).joined(separator: " ")).contains(Query.fold(text)) ? (s, d, names) : nil
+        }.sorted { $0.1 < $1.1 }
+        Page {
+            Results(count: rows.count)
+            ForEach(rows, id: \.0.id) { s, d, names in
+                NavigationLink(value: Route.saint(s.id)) { Row(symbol: Texts.symbol(s.kind), saint: s, title: names.joined(separator: ", "), detail: "\(Texts.medium(d)) · \(Texts.name(s))").glassCard(padding: 12, radius: 20) }
+                    .buttonStyle(.plain).accessibilityIdentifier("name-day-\(s.id)")
+            }
+        }
+        .navigationTitle(L("Name days")).navigationBarTitleDisplayMode(.inline)
+        .searchable(text: $text, placement: .navigationBarDrawer(displayMode: .always), prompt: L("Name or place"))
     }
 }
 

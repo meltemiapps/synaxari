@@ -57,7 +57,7 @@ struct FeastWidgetView: View {
             case .systemMedium: HStack(spacing: 16) { SaintBadge(saint: next?.saint, symbol: symbol, size: 84); VStack(alignment: .leading, spacing: 4) { headline(when, name, look); if let local { Divider(); line(local, look) } } }
             case .systemLarge:
                 VStack(alignment: .leading, spacing: 10) {
-                    HStack(spacing: 14) { LogoView(size: 56); headline(when, name, look) }
+                    HStack(spacing: 14) { SaintBadge(saint: next?.saint, symbol: symbol, size: 64); headline(when, name, look) }
                     if let s = next?.saint { Text(s.story(Lang.shared.code).first ?? "").font(.footnote).foregroundStyle(Color.soft).lineLimit(4) }
                     Divider()
                     Text(L("Coming up")).font(.caption.bold()).foregroundStyle(look.accent)
@@ -91,7 +91,7 @@ struct WidgetLook: ViewModifier {
         #if os(watchOS)
         case .accessoryCorner: content.containerBackground(.clear, for: .widget)
         #endif
-        default: content.foregroundStyle(.white).containerBackground(for: .widget) { look.gradient }
+        default: content.foregroundStyle(Sky.ink).containerBackground(for: .widget) { PlaceBackground().environment(\.look, look) }
         }
     }
 }
