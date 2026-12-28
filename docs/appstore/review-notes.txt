@@ -1,14 +1,14 @@
 SCREEN RECORDING
-Attached: recorded on a physical iPhone on the latest iOS with this build, starting from launch.
+Attached: recorded on a physical iPhone on the latest iOS with version 1.0.0, starting from launch. Version 1.1.0 changes only the look and navigation (new Aegean Sky design, new Today home, Places and Name days screens). The content and features are the same.
 
 1. PURPOSE AND AUDIENCE
 Orthodox Saints is a free, open-source (GNU GPLv3) guide to the saints of the Greek Orthodox Church and the holidays of Greece and Cyprus. It is for Orthodox Christians, Greeks and Cypriots at home and abroad, and anyone who wants to know who is celebrated today, when a name day falls, or which saint a town honours. Each saint has a story in Greek and English, feast days, linked places and patron towns, with sources linked on every page.
 
 2. HOW TO TEST
 No account or sign-in is needed, and the app asks for no permissions.
-1. Today: saint of the day, coming feasts and name days, and coming holidays. Tap a saint to open the story.
+1. Today: the Feast of the day card (tap "Read the life" to open the story), quick links to Calendar, Places, Name days and Holidays, four saint categories, and the coming feasts. The search button at the top opens Saints.
 2. Saints: search in Greek or English (try "Νικόλαος" or "Nicholas") and open a saint. Scroll to see the feasts (main feast first), places and sources. Tap a place, then "Show on Apple Maps" to see the map.
-3. Holidays: public holidays of Greece and Cyprus, liberation days and patron saint feasts; filter by month, country and type.
+3. Places: towns and sites by country. "Holidays" at the top lists the public holidays of Greece and Cyprus, liberation days and patron saint feasts; filter by month, country and type. Name days (from Today) lists names by their next date.
 4. Calendar: pick any date to see who is celebrated.
 5. Settings: language (24 EU languages), new or old church calendar, theme, privacy and licence.
 6. Widgets: search for Orthodox Saints in the Home Screen or Lock Screen widget gallery.
