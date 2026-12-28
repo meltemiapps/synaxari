@@ -1,6 +1,8 @@
 # Orthodox Saints
 
-**Coming soon to the App Store.** Website: [meltemiapps.co.uk/orthodox-saints](https://meltemiapps.co.uk/orthodox-saints/)
+<a href="https://apps.apple.com/app/id6849978279"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
+
+Website: [meltemiapps.co.uk/orthodox-saints](https://meltemiapps.co.uk/orthodox-saints/)
 
 The app is called Orthodox Saints on the App Store. Its code name, project and repository are Synaxari (Συναξάρι).
 
